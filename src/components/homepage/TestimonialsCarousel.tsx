@@ -9,7 +9,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
-import { TESTIMONIAL_AVATARS } from '@/constants';
+import { TESTIMONIALS } from '@/constants';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Quote } from 'lucide-react';
 export function TestimonialsCarousel() {
@@ -17,9 +17,7 @@ export function TestimonialsCarousel() {
   const plugin = React.useRef(
     Autoplay({ delay: 5000, stopOnInteraction: true })
   );
-  const rawItems = t('testimonials.items', { returnObjects: true });
-  const testimonialsContent = Array.isArray(rawItems) ? (rawItems as Array<{ quote: string; name: string; company: string }>) : [];
-  if (testimonialsContent.length === 0) return null;
+  const testimonialsContent = t('testimonials.items', { returnObjects: true }) as Array<{ quote: string; name: string; company: string }>;
   return (
     <section className="py-16 md:py-24 bg-background">
       <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -37,23 +35,23 @@ export function TestimonialsCarousel() {
           }}
         >
           <CarouselContent>
-            {testimonialsContent.map((testimonial, index) => (
+            {TESTIMONIALS.map((testimonial, index) => (
               <CarouselItem key={index}>
                 <div className="p-1">
                   <Card className="border-none shadow-none">
                     <CardContent className="flex flex-col items-center justify-center p-6 text-center space-y-6">
                       <Quote className="h-12 w-12 text-primary/20" />
                       <p className="text-lg md:text-xl font-medium text-foreground max-w-2xl">
-                        "{testimonial.quote}"
+                        "{testimonialsContent[index]?.quote || testimonial.quote}"
                       </p>
                       <div className="flex items-center gap-4 pt-4">
                         <Avatar className="h-12 w-12">
-                          <AvatarImage src={TESTIMONIAL_AVATARS[index]?.avatar} alt={testimonial.name} />
-                          <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
+                          <AvatarImage src={testimonial.avatar} alt={testimonialsContent[index]?.name || testimonial.name} />
+                          <AvatarFallback>{(testimonialsContent[index]?.name || testimonial.name).charAt(0)}</AvatarFallback>
                         </Avatar>
                         <div>
-                          <p className="font-semibold text-foreground">{testimonial.name}</p>
-                          <p className="text-sm text-muted-foreground">{testimonial.company}</p>
+                          <p className="font-semibold text-foreground">{testimonialsContent[index]?.name || testimonial.name}</p>
+                          <p className="text-sm text-muted-foreground">{testimonialsContent[index]?.company || testimonial.company}</p>
                         </div>
                       </div>
                     </CardContent>

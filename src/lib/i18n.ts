@@ -1,6 +1,7 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 import LanguageDetector from 'i18next-browser-languagedetector';
+// Import translation files from the correct src directory location
 import translationEN from '../locales/en/translation.json';
 import translationAR from '../locales/ar/translation.json';
 const resources = {
@@ -24,9 +25,6 @@ i18n
     },
     react: {
       useSuspense: false,
-    },
-    interpolation: {
-      escapeValue: false,
     },
   });
 export default i18n;

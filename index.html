@@ -1,30 +1,13 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React + TS</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script>
-        window.addEventListener('error', (event) => {
-          const isOurAppError = event.filename && event.filename.startsWith(window.location.origin);
-          if (isOurAppError) {
-            navigator.sendBeacon('/api/client-errors', JSON.stringify({
-              message: event.message,
-              url: window.location.href,
-              userAgent: navigator.userAgent,
-              source: event.filename,
-              lineno: event.lineno,
-              colno: event.colno,
-              stack: event.error ? event.error.stack : null,
-              timestamp: new Date().toISOString()
-            }));
-          }
-        }, true);
-    </script>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+	<head>
+		<meta charset="UTF-8" />
+		<link rel="icon" href="data:image/svg+xml,%3csvg viewBox='0 0 145 40' xmlns='http://www.w3.org/2000/svg'%3e%3cg fill='%231B8DCA'%3e%3crect x='0' y='2' width='16' height='16' rx='4' opacity='0.75'/%3e%3crect x='20' y='2' width='16' height='16' rx='4'/%3e%3crect x='0' y='22' width='16' height='16' rx='4'/%3e%3crect x='20' y='22' width='16' height='16' rx='4' opacity='0.75'/%3e%3c/g%3e%3ctext x='44' y='17' font-family='Inter, sans-serif' font-size='18' font-weight='bold' fill='currentColor'%3eConnect%3c/text%3e%3ctext x='44' y='37' font-family='Inter, sans-serif' font-size='18' font-weight='bold' fill='currentColor'%3eGrid%3c/text%3e%3c/svg%3e" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>ConnectGrid</title>
+	</head>
+	<body>
+		<div id="root"></div>
+		<script type="module" src="/src/main.tsx"></script>
+	</body>
 </html>

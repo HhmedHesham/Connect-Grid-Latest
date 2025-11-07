@@ -4,15 +4,15 @@ export function TermsOfServicePage() {
   return (
     <>
       <Seo
-        title="Terms of Service | Connect Grid"
-        description="Read the Terms of Service for using the Connect Grid website and engaging with our digital marketing services."
+        title="Terms of Service | ConnectGrid"
+        description="Read the Terms of Service for using the ConnectGrid website and engaging with our digital marketing services."
         canonical="https://connectgrid.com/terms-of-service"
       />
       <LegalPageLayout title="Terms of Service">
         <h2>1. Agreement to Terms</h2>
         <p>By using our website, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website.</p>
         <h2>2. Intellectual Property Rights</h2>
-        <p>The Site and its original content, features, and functionality are owned by Connect Grid and are protected by international copyright, trademark, patent, trade secret, and other intellectual property or proprietary rights laws.</p>
+        <p>The Site and its original content, features, and functionality are owned by ConnectGrid and are protected by international copyright, trademark, patent, trade secret, and other intellectual property or proprietary rights laws.</p>
         <h2>3. User Representations</h2>
         <p>By using the Site, you represent and warrant that:</p>
         <ul>
@@ -25,7 +25,7 @@ export function TermsOfServicePage() {
         <h2>5. Governing Law</h2>
         <p>These Terms shall be governed and construed in accordance with the laws of Saudi Arabia, without regard to its conflict of law provisions.</p>
         <h2>6. Contact Us</h2>
-        <p>In order to resolve a complaint regarding the Site or to receive further information regarding use of the Site, please contact us at: info@connect-grid.com</p>
+        <p>In order to resolve a complaint regarding the Site or to receive further information regarding use of the Site, please contact us at: contact@connect-grid.com</p>
       </LegalPageLayout>
     </>
   );
