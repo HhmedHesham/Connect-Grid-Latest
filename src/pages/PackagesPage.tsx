@@ -46,8 +46,8 @@ export function PackagesPage() {
   return (
     <>
       <Seo
-        title={t('packages.pageTitle')}
-        description={t('packages.pageSubtitle')}
+        title="Social Media Packages | Connect Grid"
+        description="Choose the perfect social media marketing package from Connect Grid to elevate your brand's online presence. Plans for all business sizes."
         canonical="https://connectgrid.com/packages"
         schema={schema}
       />

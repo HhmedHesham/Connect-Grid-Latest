@@ -38,7 +38,7 @@ export function ServiceDetailPage() {
     "serviceType": serviceTitle,
     "provider": {
       "@type": "Organization",
-      "name": "ConnectGrid"
+      "name": "Connect Grid"
     },
     "description": service.description,
     "name": serviceTitle
@@ -59,7 +59,7 @@ export function ServiceDetailPage() {
   return (
     <>
       <Seo
-        title={`${serviceTitle} | ConnectGrid Services`}
+        title={`${serviceTitle} | Connect Grid Services`}
         description={service.description}
         canonical={`https://connectgrid.com/services/${slug}`}
         schema={serviceSchema}

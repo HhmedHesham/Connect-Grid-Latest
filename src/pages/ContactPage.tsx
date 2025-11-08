@@ -56,7 +56,7 @@ export function ContactPage() {
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "ConnectGrid",
+    "name": "Connect Grid",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Olaya",
@@ -70,8 +70,8 @@ export function ContactPage() {
   return (
     <>
       <Seo
-        title="Contact Us | ConnectGrid"
-        description="Get in touch with ConnectGrid. Contact us for digital marketing services, inquiries, or to start your project today."
+        title="Contact Us | Connect Grid"
+        description="Get in touch with Connect Grid. Contact us for digital marketing services, inquiries, or to start your project today."
         canonical="https://connectgrid.com/contact"
         schema={localBusinessSchema}
       />

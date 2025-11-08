@@ -13,8 +13,8 @@ export function CaseStudiesListPage() {
   return (
     <>
       <Seo
-        title="Case Studies | ConnectGrid"
-        description="Explore our case studies to see how ConnectGrid has helped businesses achieve remarkable results through strategic digital marketing."
+        title="Case Studies | Connect Grid"
+        description="Explore our case studies to see how Connect Grid has helped businesses achieve remarkable results through strategic digital marketing."
         canonical="https://connectgrid.com/case-studies"
       />
       <PageHeader

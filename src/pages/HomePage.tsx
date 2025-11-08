@@ -8,7 +8,7 @@ export function HomePage() {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "ConnectGrid",
+    "name": "Connect Grid",
     "url": "https://connectgrid.com/",
     "logo": "https://connectgrid.com/logo.png", // Placeholder URL
     "contactPoint": {
@@ -33,8 +33,8 @@ export function HomePage() {
   return (
     <>
       <Seo
-        title="ConnectGrid"
-        description="ConnectGrid is a leading digital marketing agency specializing in SEO, PPC, social media, and content marketing to drive growth and deliver measurable results."
+        title="Connect Grid"
+        description="Connect Grid is a leading digital marketing agency specializing in SEO, PPC, social media, and content marketing to drive growth and deliver measurable results."
         keywords="digital marketing agency, seo services, ppc management, social media marketing, content marketing, marketing agencies"
         canonical="https://connectgrid.com/"
         schema={{

@@ -11,8 +11,8 @@ export function CareersPage() {
   return (
     <>
       <Helmet>
-        <title>Careers | ConnectGrid</title>
-        <meta name="description" content="Join the ConnectGrid team. Explore current job openings and learn about our company culture." />
+        <title>Careers | Connect Grid</title>
+        <meta name="description" content="Join the Connect Grid team. Explore current job openings and learn about our company culture." />
       </Helmet>
       <PageHeader
         title={t('careers.title')}

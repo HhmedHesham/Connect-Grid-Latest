@@ -43,11 +43,11 @@ export function CaseStudyDetailPage() {
     "image": caseStudyStatic.image,
     "author": {
       "@type": "Organization",
-      "name": "ConnectGrid"
+      "name": "Connect Grid"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "ConnectGrid",
+      "name": "Connect Grid",
       "logo": {
         "@type": "ImageObject",
         "url": "https://connectgrid.com/logo.png" // Placeholder
@@ -58,7 +58,7 @@ export function CaseStudyDetailPage() {
   return (
     <>
       <Seo
-        title={`${caseStudy.title} | ConnectGrid Case Study`}
+        title={`${caseStudy.title} | Connect Grid Case Study`}
         description={caseStudy.challenge}
         canonical={`https://connectgrid.com/case-studies/${slug}`}
         schema={articleSchema}

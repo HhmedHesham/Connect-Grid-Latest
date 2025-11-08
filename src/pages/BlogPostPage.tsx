@@ -40,7 +40,7 @@ export function BlogPostPage() {
     },
     "publisher": {
       "@type": "Organization",
-      "name": "ConnectGrid",
+      "name": "Connect Grid",
       "logo": {
         "@type": "ImageObject",
         "url": "https://connectgrid.com/logo.png" // Placeholder
@@ -58,7 +58,7 @@ export function BlogPostPage() {
   return (
     <>
       <Seo
-        title={`${post.title} | ConnectGrid Blog`}
+        title={`${post.title} | Connect Grid Blog`}
         description={post.excerpt}
         canonical={`https://connectgrid.com/blog/${slug}`}
         schema={articleSchema}

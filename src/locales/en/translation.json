@@ -13,7 +13,7 @@
   },
   "hero": {
     "title": "Driving Growth Through Digital Excellence",
-    "subtitle": "ConnectGrid is your strategic partner in navigating the digital landscape. We craft data-driven marketing solutions that deliver measurable results and accelerate your business growth.",
+    "subtitle": "Connect Grid is your strategic partner in navigating the digital landscape. We craft data-driven marketing solutions that deliver measurable results and accelerate your business growth.",
     "cta": "Get a Free Consultation"
   },
   "services": {
@@ -165,17 +165,17 @@
     "subtitle": "Trusted by businesses that demand results.",
     "items": [
       {
-        "quote": "ConnectGrid transformed our online presence. Their SEO strategy doubled our organic traffic in just three months. Highly recommended!",
+        "quote": "Connect Grid transformed our online presence. Their SEO strategy doubled our organic traffic in just three months. Highly recommended!",
         "name": "Sarah L.",
         "company": "CEO of InnovateTech"
       },
       {
-        "quote": "The social media campaigns crafted by ConnectGrid were phenomenal. Our engagement rates went through the roof, and we saw a direct impact on sales.",
+        "quote": "The social media campaigns crafted by Connect Grid were phenomenal. Our engagement rates went through the roof, and we saw a direct impact on sales.",
         "name": "Michael B.",
         "company": "Marketing Director at FashionForward"
       },
       {
-        "quote": "Working with ConnectGrid felt like having an in-house marketing team. They are responsive, data-driven, and truly care about our success.",
+        "quote": "Working with Connect Grid felt like having an in-house marketing team. They are responsive, data-driven, and truly care about our success.",
         "name": "Emily C.",
         "company": "Founder of EcoGoods"
       },
@@ -202,11 +202,11 @@
     "button": "Schedule a Call"
   },
   "footer": {
-    "description": "ConnectGrid is a full-service digital marketing agency dedicated to helping businesses grow.",
+    "description": "Connect Grid is a full-service digital marketing agency dedicated to helping businesses grow.",
     "quickLinks": "Quick Links",
     "contactInfo": "Contact Info",
     "address": "Saudi Arabia, Riyadh, Olaya",
-    "copyright": "© 2024 ConnectGrid. All rights reserved."
+    "copyright": "© 2024 Connect Grid. All rights reserved."
   },
   "breadcrumbs": {
     "home": "Home",
@@ -215,10 +215,10 @@
     "blog": "Blog"
   },
   "about": {
-    "pageTitle": "About ConnectGrid",
+    "pageTitle": "About Connect Grid",
     "pageSubtitle": "We are a passionate team of digital experts dedicated to helping businesses thrive in the online world.",
     "storyTitle": "Our Story",
-    "storyParagraph1": "Founded with the vision of creating a truly client-centric digital marketing agency, ConnectGrid was born from a desire to deliver not just services, but tangible results. We saw a gap in the market for a partner that combines creative flair with data-driven precision.",
+    "storyParagraph1": "Founded with the vision of creating a truly client-centric digital marketing agency, Connect Grid was born from a desire to deliver not just services, but tangible results. We saw a gap in the market for a partner that combines creative flair with data-driven precision.",
     "storyParagraph2": "Today, we are a full-service agency that helps brands of all sizes connect with their audiences, build meaningful relationships, and achieve sustainable growth. Our success is measured by the success of our clients.",
     "teamTitle": "Meet Our Leadership",
     "teamSubtitle": "The minds behind our success."
@@ -358,7 +358,7 @@
         "title": "E-commerce SEO Overhaul for InnovateTech",
         "category": "SEO & Content Marketing",
         "challenge": "InnovateTech, a growing e-commerce store for consumer electronics, was struggling with low organic visibility. Despite having great products, they were outranked by larger competitors for crucial keywords, leading to stagnant organic traffic and sales.",
-        "solution": "ConnectGrid conducted a comprehensive SEO audit, identifying technical issues, content gaps, and backlink opportunities. We implemented a multi-faceted strategy that included: a complete technical SEO fix, a keyword-driven content plan for the blog and product categories, and a targeted link-building campaign to build domain authority.",
+        "solution": "Connect Grid conducted a comprehensive SEO audit, identifying technical issues, content gaps, and backlink opportunities. We implemented a multi-faceted strategy that included: a complete technical SEO fix, a keyword-driven content plan for the blog and product categories, and a targeted link-building campaign to build domain authority.",
         "results": {
           "summary": "The campaign dramatically improved InnovateTech's search engine rankings, leading to a significant and sustainable increase in organic traffic and revenue.",
           "stats": [
@@ -388,7 +388,7 @@
         "title": "Brand Identity for EcoGoods Startup",
         "category": "Branding & Web Design",
         "challenge": "EcoGoods, a new startup offering sustainable home products, needed a brand identity and e-commerce website that would communicate their eco-friendly values and appeal to a conscious consumer base in a crowded market.",
-        "solution": "ConnectGrid created a complete brand identity, including a logo, color palette, and typography that reflected nature and sustainability. We then designed and developed a user-friendly Shopify website with a clean, minimalist aesthetic, focusing on storytelling and product transparency to build trust with customers.",
+        "solution": "Connect Grid created a complete brand identity, including a logo, color palette, and typography that reflected nature and sustainability. We then designed and developed a user-friendly Shopify website with a clean, minimalist aesthetic, focusing on storytelling and product transparency to build trust with customers.",
         "results": {
           "summary": "The new brand identity and website gave EcoGoods a professional and compelling market presence, contributing to a highly successful launch and strong initial sales.",
           "stats": [
@@ -455,7 +455,7 @@
   "careers": {
     "title": "Join Our Team",
     "subtitle": "We're looking for passionate, creative, and driven individuals to help us shape the future of digital marketing.",
-    "joinUsTitle": "Why Join ConnectGrid?",
+    "joinUsTitle": "Why Join Connect Grid?",
     "joinUsSubtitle": "Be part of a collaborative team that values innovation and growth.",
     "applyNow": "Apply Now"
   },

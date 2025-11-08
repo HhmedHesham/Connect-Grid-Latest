@@ -22,8 +22,8 @@ export function ServicesListPage() {
   return (
     <>
       <Seo
-        title="Our Services | ConnectGrid"
-        description="Explore the full range of digital marketing services offered by ConnectGrid, including SEO, PPC, social media management, and more."
+        title="Our Services | Connect Grid"
+        description="Explore the full range of digital marketing services offered by Connect Grid, including SEO, PPC, social media management, and more."
         canonical="https://connectgrid.com/services"
       />
       <PageHeader

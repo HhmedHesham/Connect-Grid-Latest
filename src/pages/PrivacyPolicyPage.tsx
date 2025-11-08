@@ -4,13 +4,13 @@ export function PrivacyPolicyPage() {
   return (
     <>
       <Seo
-        title="Privacy Policy | ConnectGrid"
-        description="Read the Privacy Policy for ConnectGrid to understand how we collect, use, and protect your personal information."
+        title="Privacy Policy | Connect Grid"
+        description="Read the Privacy Policy for Connect Grid to understand how we collect, use, and protect your personal information."
         canonical="https://connectgrid.com/privacy-policy"
       />
       <LegalPageLayout title="Privacy Policy">
         <h2>1. Introduction</h2>
-        <p>Welcome to ConnectGrid. We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website.</p>
+        <p>Welcome to Connect Grid. We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website.</p>
         <h2>2. Information We Collect</h2>
         <p>We may collect information about you in a variety of ways. The information we may collect on the Site includes:</p>
         <ul>

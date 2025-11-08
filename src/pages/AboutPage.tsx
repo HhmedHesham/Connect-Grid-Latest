@@ -22,8 +22,8 @@ export function AboutPage() {
   return (
     <>
       <Seo
-        title="About Us | ConnectGrid"
-        description="Learn about ConnectGrid's mission, values, and the expert team dedicated to driving digital marketing success for your business."
+        title="About Us | Connect Grid"
+        description="Learn about Connect Grid's mission, values, and the expert team dedicated to driving digital marketing success for your business."
         canonical="https://connectgrid.com/about"
       />
       <PageHeader
@@ -53,7 +53,7 @@ export function AboutPage() {
               viewport={{ once: true, amount: 0.5 }}
               transition={{ duration: 0.6 }}
             >
-              <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=1974&auto=format&fit=crop" alt="ConnectGrid Team" className="rounded-lg shadow-lg" />
+              <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=1974&auto=format&fit=crop" alt="Connect Grid Team" className="rounded-lg shadow-lg" />
             </motion.div>
           </div>
         </div>

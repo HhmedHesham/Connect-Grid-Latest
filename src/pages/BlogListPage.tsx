@@ -12,8 +12,8 @@ export function BlogListPage() {
   return (
     <>
       <Helmet>
-        <title>Blog | ConnectGrid</title>
-        <meta name="description" content="Insights, trends, and strategies from the world of digital marketing from the experts at ConnectGrid." />
+        <title>Blog | Connect Grid</title>
+        <meta name="description" content="Insights, trends, and strategies from the world of digital marketing from the experts at Connect Grid." />
       </Helmet>
       <PageHeader
         title={t('blog.title')}
