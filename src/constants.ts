@@ -43,37 +43,12 @@ export const HOMEPAGE_SERVICES = [
   { slug: 'content-marketing', icon: Paintbrush },
   { slug: 'web-design-development', icon: BarChart },
 ];
-export const TESTIMONIALS = [
-  {
-    quote: "ConnectGrid transformed our online presence. Their SEO strategy doubled our organic traffic in just three months. Highly recommended!",
-    name: "Sarah L.",
-    company: "CEO of InnovateTech",
-    avatar: "https://i.pravatar.cc/150?img=1",
-  },
-  {
-    quote: "The social media campaigns crafted by ConnectGrid were phenomenal. Our engagement rates went through the roof, and we saw a direct impact on sales.",
-    name: "Michael B.",
-    company: "Marketing Director at FashionForward",
-    avatar: "https://i.pravatar.cc/150?img=2",
-  },
-  {
-    quote: "Working with ConnectGrid felt like having an in-house marketing team. They are responsive, data-driven, and truly care about our success.",
-    name: "Emily C.",
-    company: "Founder of EcoGoods",
-    avatar: "https://i.pravatar.cc/150?img=3",
-  },
-  {
-    quote: "Their PPC expertise is unmatched. We saw a 200% ROI within the first month. They optimized our ad spend and delivered incredible results.",
-    name: "David R.",
-    company: "Owner of BuildRight Construction",
-    avatar: "https://i.pravatar.cc/150?img=4",
-  },
-  {
-    quote: "The new website they designed is not only beautiful but also highly functional. Our conversion rates have improved by 40% since the launch.",
-    name: "Jessica P.",
-    company: "Manager at The Gourmet Kitchen",
-    avatar: "https://i.pravatar.cc/150?img=5",
-  },
+export const TESTIMONIAL_AVATARS = [
+  { avatar: "https://i.pravatar.cc/150?img=1" },
+  { avatar: "https://i.pravatar.cc/150?img=2" },
+  { avatar: "https://i.pravatar.cc/150?img=3" },
+  { avatar: "https://i.pravatar.cc/150?img=4" },
+  { avatar: "https://i.pravatar.cc/150?img=5" },
 ];
 export const PORTFOLIO_ITEMS = [
   {

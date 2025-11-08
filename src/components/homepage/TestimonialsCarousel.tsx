@@ -9,7 +9,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
-import { TESTIMONIALS } from '@/constants';
+import { TESTIMONIAL_AVATARS } from '@/constants';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Quote } from 'lucide-react';
 export function TestimonialsCarousel() {
@@ -35,23 +35,23 @@ export function TestimonialsCarousel() {
           }}
         >
           <CarouselContent>
-            {TESTIMONIALS.map((testimonial, index) => (
+            {testimonialsContent.map((testimonial, index) => (
               <CarouselItem key={index}>
                 <div className="p-1">
                   <Card className="border-none shadow-none">
                     <CardContent className="flex flex-col items-center justify-center p-6 text-center space-y-6">
                       <Quote className="h-12 w-12 text-primary/20" />
                       <p className="text-lg md:text-xl font-medium text-foreground max-w-2xl">
-                        "{testimonialsContent[index]?.quote || testimonial.quote}"
+                        "{testimonial.quote}"
                       </p>
                       <div className="flex items-center gap-4 pt-4">
                         <Avatar className="h-12 w-12">
-                          <AvatarImage src={testimonial.avatar} alt={testimonialsContent[index]?.name || testimonial.name} />
-                          <AvatarFallback>{(testimonialsContent[index]?.name || testimonial.name).charAt(0)}</AvatarFallback>
+                          <AvatarImage src={TESTIMONIAL_AVATARS[index]?.avatar} alt={testimonial.name} />
+                          <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                         </Avatar>
                         <div>
-                          <p className="font-semibold text-foreground">{testimonialsContent[index]?.name || testimonial.name}</p>
-                          <p className="text-sm text-muted-foreground">{testimonialsContent[index]?.company || testimonial.company}</p>
+                          <p className="font-semibold text-foreground">{testimonial.name}</p>
+                          <p className="text-sm text-muted-foreground">{testimonial.company}</p>
                         </div>
                       </div>
                     </CardContent>
