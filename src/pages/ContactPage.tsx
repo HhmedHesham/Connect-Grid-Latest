@@ -35,17 +35,19 @@ export function ContactPage() {
   });
   const onSubmit = (values: z.infer<typeof formSchema>) => {
     if (!formRef.current) return;
-    const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID || 'service_connectgrid';
-    const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID || 'template_connectgrid';
     const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
     if (!publicKey || publicKey === 'YOUR_PUBLIC_KEY') {
-      console.warn("EmailJS public key is not configured. Falling back to console log for demo.");
-      console.log("Form Values:", values);
+      console.log("Demo Mode: Form Values:", values);
       toast.success(t('contact.successMessage'));
       form.reset();
       return;
     }
-    const promise = emailjs.sendForm(serviceId, templateId, formRef.current, publicKey);
+    const promise = emailjs.sendForm(
+      import.meta.env.VITE_EMAILJS_SERVICE_ID || 'service_connectgrid', 
+      import.meta.env.VITE_EMAILJS_TEMPLATE_ID || 'template_connectgrid', 
+      formRef.current, 
+      publicKey
+    );
     toast.promise(promise, {
       loading: 'Sending message...',
       success: () => {
@@ -59,21 +61,41 @@ export function ContactPage() {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Connect Grid",
+    "image": "https://connectgrid.com/logo.png",
+    "@id": "https://connectgrid.com",
+    "url": "https://connectgrid.com",
+    "telephone": CONTACT_DETAILS.phone,
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Olaya",
       "addressLocality": "Riyadh",
+      "addressRegion": "Riyadh Province",
       "addressCountry": "SA"
     },
-    "telephone": CONTACT_DETAILS.phone,
-    "email": CONTACT_DETAILS.email,
-    "url": "https://connectgrid.com/contact"
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 24.7136,
+      "longitude": 46.6753
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Sunday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    },
+    "sameAs": [
+      SOCIAL_LINKS.linkedin,
+      SOCIAL_LINKS.facebook,
+      SOCIAL_LINKS.instagram,
+      SOCIAL_LINKS.x
+    ]
   };
   return (
     <>
       <Seo
-        title="Contact Us | Connect Grid"
-        description="Get in touch with Connect Grid. Contact us for digital marketing services, inquiries, or to start your project today."
+        title="Contact Connect Grid | Digital Marketing Agency in Riyadh"
+        description="Ready to grow? Contact Riyadh's top marketing agency. Visit our Olaya office or send us a message to start your digital transformation today."
+        keywords="contact marketing agency Riyadh, marketing office Olaya, digital strategy consultation Riyadh"
         canonical="https://connectgrid.com/contact"
         schema={localBusinessSchema}
       />
@@ -100,7 +122,7 @@ export function ContactPage() {
                       <FormItem>
                         <FormLabel>{t('contact.formName')}</FormLabel>
                         <FormControl>
-                          <Input placeholder="John Doe" {...field} />
+                          <Input placeholder="Your Name" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -113,7 +135,7 @@ export function ContactPage() {
                       <FormItem>
                         <FormLabel>{t('contact.formEmail')}</FormLabel>
                         <FormControl>
-                          <Input placeholder="john.doe@example.com" {...field} />
+                          <Input placeholder="email@example.com" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -126,7 +148,7 @@ export function ContactPage() {
                       <FormItem>
                         <FormLabel>{t('contact.formCompany')}</FormLabel>
                         <FormControl>
-                          <Input placeholder="Your Company" {...field} />
+                          <Input placeholder="Company Name" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -139,7 +161,7 @@ export function ContactPage() {
                       <FormItem>
                         <FormLabel>{t('contact.formMessage')}</FormLabel>
                         <FormControl>
-                          <Textarea placeholder="How can we help you?" className="min-h-[150px]" {...field} />
+                          <Textarea placeholder="How can we help your business grow?" className="min-h-[150px]" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -163,7 +185,7 @@ export function ContactPage() {
                 <Card className="border-none shadow-sm bg-muted/50 dark:bg-card">
                   <CardContent className="p-6 flex items-start gap-4">
                     <div className="bg-primary/10 p-3 rounded-full text-primary">
-                      <Mail className="h-6 w-6" />
+                      <Mail className="h-6 w-6" aria-hidden="true" />
                     </div>
                     <div>
                       <h3 className="font-bold text-foreground">Email</h3>
@@ -174,7 +196,7 @@ export function ContactPage() {
                 <Card className="border-none shadow-sm bg-muted/50 dark:bg-card">
                   <CardContent className="p-6 flex items-start gap-4">
                     <div className="bg-primary/10 p-3 rounded-full text-primary">
-                      <Phone className="h-6 w-6" />
+                      <Phone className="h-6 w-6" aria-hidden="true" />
                     </div>
                     <div>
                       <h3 className="font-bold text-foreground">Phone</h3>
@@ -185,7 +207,7 @@ export function ContactPage() {
                 <Card className="border-none shadow-sm bg-muted/50 dark:bg-card">
                   <CardContent className="p-6 flex items-start gap-4">
                     <div className="bg-primary/10 p-3 rounded-full text-primary">
-                      <MapPin className="h-6 w-6" />
+                      <MapPin className="h-6 w-6" aria-hidden="true" />
                     </div>
                     <div>
                       <h3 className="font-bold text-foreground">Office</h3>
@@ -197,10 +219,10 @@ export function ContactPage() {
               <div className="pt-4">
                 <h3 className="font-bold text-foreground mb-4 uppercase tracking-wider text-xs">{t('contact.followUs')}</h3>
                 <div className="flex space-x-4 rtl:space-x-reverse">
-                  <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all"><Linkedin className="h-5 w-5" /></a>
-                  <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all"><Facebook className="h-5 w-5" /></a>
-                  <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all"><Instagram className="h-5 w-5" /></a>
-                  <a href={SOCIAL_LINKS.x} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all"><Twitter className="h-5 w-5" /></a>
+                  <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all" aria-label="LinkedIn"><Linkedin className="h-5 w-5" /></a>
+                  <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all" aria-label="Facebook"><Facebook className="h-5 w-5" /></a>
+                  <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all" aria-label="Instagram"><Instagram className="h-5 w-5" /></a>
+                  <a href={SOCIAL_LINKS.x} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all" aria-label="X (Twitter)"><Twitter className="h-5 w-5" /></a>
                 </div>
               </div>
             </motion.div>

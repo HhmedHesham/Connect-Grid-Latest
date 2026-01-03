@@ -26,28 +26,37 @@ interface Package {
 export function PackagesPage() {
   const { t } = useTranslation();
   const packages = t('packages.items', { returnObjects: true }) as Package[];
-  const offersSchema = packages.map(pkg => ({
-    "@type": "Offer",
-    "name": pkg.name,
-    "price": pkg.price.replace(/[$,]/g, ''),
-    "priceCurrency": "SAR",
-    "description": pkg.description,
-    "category": "Social Media Marketing"
-  }));
   const schema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "itemListElement": offersSchema.map((offer, index) => ({
+    "name": "Social Media Marketing Packages",
+    "numberOfItems": packages.length,
+    "itemListElement": packages.map((pkg, index) => ({
       "@type": "ListItem",
       "position": index + 1,
-      "item": offer
+      "item": {
+        "@type": "Product",
+        "name": pkg.name,
+        "description": pkg.description,
+        "brand": {
+          "@type": "Brand",
+          "name": "Connect Grid"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": pkg.price.replace(/[^0-9]/g, ''),
+          "priceCurrency": "SAR",
+          "availability": "https://schema.org/InStock"
+        }
+      }
     }))
   };
   return (
     <>
       <Seo
-        title="Social Media Packages | Connect Grid"
-        description="Choose the perfect social media marketing package from Connect Grid to elevate your brand's online presence. Plans for all business sizes."
+        title="Social Media Marketing Packages Riyadh | Connect Grid"
+        description="Transparent pricing for professional social media management in Riyadh. Choose a plan that fits your growth goals, from essential starts to enterprise dominance."
+        keywords="social media pricing Riyadh, marketing packages SA, instagram management cost, social media agency price"
         canonical="https://connectgrid.com/packages"
         schema={schema}
       />
@@ -128,27 +137,6 @@ export function PackagesPage() {
                 </Card>
               </motion.div>
             ))}
-          </div>
-          <div className="mt-16 text-center text-muted-foreground p-8 border-2 border-dashed rounded-lg">
-            <h3 className="text-2xl font-bold text-foreground mb-2">{t('packages.comparison.title')}</h3>
-            <p>{t('packages.comparison.subtitle')}</p>
-          </div>
-          <div className="mt-8 text-center text-muted-foreground p-8 border-2 border-dashed rounded-lg">
-            <h3 className="text-2xl font-bold text-foreground mb-2">{t('packages.faq.title')}</h3>
-            <p>{t('packages.faq.subtitle')}</p>
-          </div>
-        </div>
-      </section>
-      <section className="py-16 md:py-24 bg-muted dark:bg-background/50">
-        <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
-            <h2 className="text-3xl md:text-4xl font-bold text-text-primary dark:text-white">{t('packages.ctaSection.title')}</h2>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">{t('packages.ctaSection.subtitle')}</p>
-            <div className="mt-8">
-              <Button asChild size="lg" className="bg-primary hover:bg-primary-dark text-white rounded-full px-8 py-6 text-lg font-semibold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
-                <Link to="/contact">{t('packages.ctaSection.button')}</Link>
-              </Button>
-            </div>
           </div>
         </div>
       </section>

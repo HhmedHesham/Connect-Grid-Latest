@@ -22,8 +22,8 @@ export function ServiceDetailPage() {
   const { slug } = useParams<{ slug: string }>();
   const { t } = useTranslation();
   const serviceMeta = SERVICES.find(s => s.slug === slug);
-  const service = t(`services.details.${slug}`, { returnObjects: true }) as ServiceDetails;
-  if (!serviceMeta || typeof service !== 'object') {
+  const serviceData = t(`services.details.${slug}`, { returnObjects: true }) as ServiceDetails;
+  if (!serviceMeta || typeof serviceData !== 'object' || !serviceData.description) {
     return <Navigate to="/services" replace />;
   }
   const serviceTitle = t(`services.full.${serviceMeta.slug.replace(/-/g, '')}`);
@@ -38,10 +38,23 @@ export function ServiceDetailPage() {
     "serviceType": serviceTitle,
     "provider": {
       "@type": "Organization",
-      "name": "Connect Grid"
+      "name": "Connect Grid",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Riyadh",
+        "addressCountry": "SA"
+      }
     },
-    "description": service.description,
-    "name": serviceTitle
+    "areaServed": {
+      "@type": "City",
+      "name": "Riyadh"
+    },
+    "description": serviceData.description,
+    "name": serviceTitle,
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": `https://connectgrid.com/services/${slug}`
+    }
   };
   const timelineItemVariants = {
     hidden: (isRight: boolean) => ({
@@ -59,8 +72,8 @@ export function ServiceDetailPage() {
   return (
     <>
       <Seo
-        title={`${serviceTitle} | Connect Grid Services`}
-        description={service.description}
+        title={`${serviceTitle} Services in Riyadh | Connect Grid`}
+        description={serviceData.description}
         canonical={`https://connectgrid.com/services/${slug}`}
         schema={serviceSchema}
       />
@@ -82,7 +95,7 @@ export function ServiceDetailPage() {
               transition={{ duration: 0.5, delay: 0.1 }}
               className="mt-4 text-lg md:text-xl text-muted-foreground"
             >
-              {service.subtitle}
+              {serviceData.subtitle}
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -90,7 +103,7 @@ export function ServiceDetailPage() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="mt-6 text-lg text-muted-foreground"
             >
-              {service.description}
+              {serviceData.description}
             </motion.p>
           </div>
         </div>
@@ -106,7 +119,7 @@ export function ServiceDetailPage() {
             >
               <h2 className="text-3xl font-bold text-text-primary dark:text-white mb-8 text-center">{t('services.keyFeatures')}</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                {service.keyFeatures.map((feature, index) => (
+                {serviceData.keyFeatures.map((feature, index) => (
                   <div key={index} className="flex items-start space-x-3">
                     <CheckCircle className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
                     <p className="text-muted-foreground">{feature}</p>
@@ -117,9 +130,8 @@ export function ServiceDetailPage() {
             <section>
               <h2 className="text-3xl font-bold text-text-primary dark:text-white mb-12 text-center">{t('services.ourProcess')}</h2>
               <div className="relative">
-                {/* Vertical line */}
                 <div className="hidden md:block absolute left-1/2 -translate-x-1/2 top-0 w-0.5 h-full bg-border"></div>
-                {service.process.map((step, index) => {
+                {serviceData.process.map((step, index) => {
                   const isRight = index % 2 !== 0;
                   return (
                     <motion.div
@@ -145,12 +157,10 @@ export function ServiceDetailPage() {
                             </div>
                           </div>
                         </div>
-                        {/* Mobile step number */}
                         <div className="md:hidden flex items-center mt-4">
                            <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-base mr-4 flex-shrink-0">
                               {index + 1}
                            </div>
-                           <div className="w-full h-0.5 bg-border"></div>
                         </div>
                       </div>
                     </motion.div>
@@ -173,7 +183,7 @@ export function ServiceDetailPage() {
                 </CardHeader>
                 <CardContent>
                   <ul className="space-y-4">
-                    {service.benefits.map((benefit, index) => (
+                    {serviceData.benefits.map((benefit, index) => (
                       <li key={index} className="flex items-start">
                         <CheckCircle className="h-5 w-5 text-green-500 mr-3 flex-shrink-0 mt-1" />
                         <span className="text-muted-foreground">{benefit}</span>
@@ -182,8 +192,8 @@ export function ServiceDetailPage() {
                   </ul>
                 </CardContent>
               </Card>
-            </motion.div>
-          </aside>
+            </aside>
+          </div>
         </div>
       </div>
     </>

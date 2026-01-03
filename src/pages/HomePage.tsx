@@ -4,20 +4,33 @@ import { ServicesGrid } from '@/components/homepage/ServicesGrid';
 import { TestimonialsCarousel } from '@/components/homepage/TestimonialsCarousel';
 import { PortfolioSection } from '@/components/homepage/PortfolioSection';
 import { CtaSection } from '@/components/homepage/CtaSection';
+import { CONTACT_DETAILS } from '@/constants';
 export function HomePage() {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Connect Grid",
     "url": "https://connectgrid.com/",
-    "logo": "https://connectgrid.com/logo.png", // Placeholder URL
+    "logo": "https://connectgrid.com/logo.png",
+    "founder": "Mohammed Abu Khamseen",
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "+966-50-491-3826",
-      "contactType": "Customer Service"
+      "telephone": CONTACT_DETAILS.phone,
+      "contactType": "customer service",
+      "areaServed": "SA",
+      "availableLanguage": ["English", "Arabic"]
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Olaya",
+      "addressLocality": "Riyadh",
+      "addressRegion": "Riyadh Province",
+      "addressCountry": "SA"
     },
     "sameAs": [
-      "https://www.linkedin.com/company/connect-grid/"
+      "https://www.linkedin.com/company/connect-grid/",
+      "https://facebook.com/connectgrid",
+      "https://instagram.com/connectgrid"
     ]
   };
   const websiteSchema = {
@@ -33,10 +46,10 @@ export function HomePage() {
   return (
     <>
       <Seo
-        title="Connect Grid"
-        description="Connect Grid is a leading digital marketing agency specializing in SEO, PPC, social media, and content marketing to drive growth and deliver measurable results."
-        keywords="digital marketing agency, seo services, ppc management, social media marketing, content marketing, marketing agencies"
-        canonical="https://connectgrid.com/"
+        title="Connect Grid | Top Digital Marketing Agency in Riyadh"
+        description="Connect Grid drives growth with data-driven SEO, PPC, and social media marketing. Partner with Riyadh's leading agency for measurable digital excellence."
+        keywords="digital marketing agency Riyadh, SEO services Saudi Arabia, social media marketing Riyadh, marketing agency Olaya, PPC management SA"
+        type="website"
         schema={{
           "@context": "https://schema.org",
           "@graph": [organizationSchema, websiteSchema]

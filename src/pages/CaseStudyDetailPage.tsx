@@ -13,13 +13,20 @@ import { cn } from '@/lib/utils';
 export function CaseStudyDetailPage() {
   const { slug } = useParams<{ slug: string }>();
   const { t, i18n } = useTranslation();
-  const caseStudyStatic = slug ? (CASE_STUDIES_DETAILS as any)[slug] : undefined;
-  const caseStudy = t(`caseStudies.details.${slug}`, { returnObjects: true }) as any;
-  if (!caseStudyStatic || typeof caseStudy !== 'object') {
+  // Robust validation check
+  const slugKey = slug?.toLowerCase() || '';
+  const caseStudyStatic = CASE_STUDIES_DETAILS[slugKey];
+  const caseStudyTranslated = t(`caseStudies.details.${slugKey}`, { returnObjects: true }) as any;
+  // Debugging logs for production monitoring (will be stripped in some builds but useful here)
+  if (!caseStudyStatic || !caseStudyTranslated || typeof caseStudyTranslated !== 'object') {
+    console.error(`[SEO-FIX] Case study data missing for slug: ${slugKey}`, {
+      hasStatic: !!caseStudyStatic,
+      hasTranslation: !!caseStudyTranslated
+    });
     return <Navigate to="/case-studies" replace />;
   }
   const relatedProjects = Object.entries(CASE_STUDIES_DETAILS)
-    .filter(([s]) => s !== slug)
+    .filter(([s]) => s !== slugKey)
     .slice(0, 3)
     .map(([s, d]) => ({
       slug: s,
@@ -29,15 +36,41 @@ export function CaseStudyDetailPage() {
   const breadcrumbItems = [
     { label: t('breadcrumbs.home'), href: '/' },
     { label: t('breadcrumbs.caseStudies'), href: '/case-studies' },
-    { label: caseStudy.title },
+    { label: caseStudyTranslated.title },
   ];
   const isRtl = i18n.dir() === 'rtl';
+  const caseStudySchema = {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": caseStudyTranslated.title,
+    "description": caseStudyTranslated.challenge,
+    "image": caseStudyStatic.image,
+    "author": {
+      "@type": "Organization",
+      "name": "Connect Grid"
+    },
+    "about": {
+      "@type": "Thing",
+      "name": caseStudyTranslated.category
+    },
+    "mainEntity": {
+      "@type": "Action",
+      "name": "Digital Marketing Transformation",
+      "description": caseStudyTranslated.solution,
+      "result": {
+        "@type": "Thing",
+        "name": caseStudyTranslated.results?.summary
+      }
+    }
+  };
   return (
     <>
       <Seo
-        title={`${caseStudy.title} | Connect Grid Success`}
-        description={caseStudy.challenge}
-        canonical={`https://connectgrid.com/case-studies/${slug}`}
+        title={`${caseStudyTranslated.title} | Connect Grid Success Story`}
+        description={caseStudyTranslated.challenge}
+        image={caseStudyStatic.image}
+        type="article"
+        schema={caseStudySchema}
       />
       <section className="relative h-[60vh] md:h-[70vh] flex items-center overflow-hidden">
         <motion.div
@@ -48,8 +81,9 @@ export function CaseStudyDetailPage() {
         >
           <img
             src={caseStudyStatic.image}
-            alt={caseStudy.title}
+            alt={`${caseStudyTranslated.title} Showcase`}
             className="w-full h-full object-cover"
+            loading="eager"
           />
           <div className="absolute inset-0 bg-black/60 backdrop-blur-[2px]" />
         </motion.div>
@@ -63,10 +97,10 @@ export function CaseStudyDetailPage() {
               <Breadcrumbs items={breadcrumbItems} />
               <div className="mt-8">
                 <Badge className="mb-6 bg-primary text-white border-none text-sm px-5 py-1.5 rounded-full uppercase tracking-widest font-bold">
-                  {caseStudy.category}
+                  {caseStudyTranslated.category}
                 </Badge>
                 <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-tight">
-                  {caseStudy.title}
+                  {caseStudyTranslated.title}
                 </h1>
               </div>
             </motion.div>
@@ -93,7 +127,7 @@ export function CaseStudyDetailPage() {
                 </CardHeader>
                 <CardContent className="p-8 pt-4">
                   <p className="text-xl text-muted-foreground leading-relaxed">
-                    {caseStudy.challenge}
+                    {caseStudyTranslated.challenge}
                   </p>
                 </CardContent>
               </Card>
@@ -108,7 +142,7 @@ export function CaseStudyDetailPage() {
                 </CardHeader>
                 <CardContent className="p-8 pt-4">
                   <p className="text-xl text-muted-foreground leading-relaxed">
-                    {caseStudy.solution}
+                    {caseStudyTranslated.solution}
                   </p>
                 </CardContent>
               </Card>
@@ -119,7 +153,12 @@ export function CaseStudyDetailPage() {
               viewport={{ once: true }}
               className="rounded-3xl overflow-hidden shadow-2xl aspect-video"
             >
-              <img src={caseStudyStatic.image} alt="Project Highlight" className="w-full h-full object-cover" />
+              <img 
+                src={caseStudyStatic.image} 
+                alt={`${caseStudyTranslated.title} Result Visual`} 
+                className="w-full h-full object-cover" 
+                loading="lazy"
+              />
             </motion.div>
           </div>
           <aside className="lg:col-span-1">
@@ -133,10 +172,10 @@ export function CaseStudyDetailPage() {
                 </CardHeader>
                 <CardContent className="p-8 space-y-10">
                   <p className="text-lg font-medium leading-relaxed italic border-l-2 border-primary-light pl-4 rtl:border-l-0 rtl:border-r-2 rtl:pr-4">
-                    "{caseStudy.results?.summary}"
+                    "{caseStudyTranslated.results?.summary}"
                   </p>
                   <div className="grid grid-cols-1 gap-6">
-                    {caseStudy.stats?.map((stat: any, idx: number) => (
+                    {caseStudyTranslated.stats?.map((stat: any, idx: number) => (
                       <motion.div
                         key={idx}
                         initial={{ opacity: 0, x: 20 }}
@@ -155,7 +194,7 @@ export function CaseStudyDetailPage() {
                       {t('caseStudies.servicesProvided')}
                     </h4>
                     <div className="flex flex-wrap gap-2">
-                      {caseStudy.services.map((service: string) => (
+                      {caseStudyTranslated.services?.map((service: string) => (
                         <Badge key={service} variant="secondary" className="bg-white/10 text-white border-none px-4 py-1">
                           {service}
                         </Badge>
@@ -209,6 +248,7 @@ export function CaseStudyDetailPage() {
                       src={item.image}
                       alt={item.translated.title}
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                      loading="lazy"
                     />
                     <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all" />
                   </div>
