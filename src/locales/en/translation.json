@@ -9,7 +9,7 @@
     "careers": "Careers",
     "contact": "Contact",
     "letsTalk": "Let's Talk",
-    "language": "ال��ربية",
+    "language": "العربية",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service"
   },
@@ -23,6 +23,43 @@
     "title": "Driving Growth Through Digital Excellence",
     "subtitle": "Connect Grid is your strategic partner in navigating the digital landscape. We craft data-driven marketing solutions that deliver measurable results and accelerate your business growth.",
     "cta": "Get a Free Consultation"
+  },
+  "about": {
+    "pageTitle": "About Connect Grid",
+    "pageSubtitle": "Empowering brands to dominate the digital landscape through innovation and data-driven strategies.",
+    "storyTitle": "Our Story",
+    "storyParagraph1": "Founded with a vision to bridge the gap between technology and creative storytelling, Connect Grid has evolved into a powerhouse for digital transformation. We believe that every brand has a unique story that deserves to be told with precision and impact.",
+    "storyParagraph2": "Based in Riyadh, we combine local market insights with global digital standards to provide our clients with a competitive edge in the rapidly evolving Middle Eastern market. Our journey is defined by the success of the brands we elevate.",
+    "clientsTitle": "Our Clients",
+    "clientsSubtitle": "Trusted by industry leaders and ambitious startups alike.",
+    "teamTitle": "The Minds Behind the Grid",
+    "teamSubtitle": "Meet our team of digital architects, creative visionaries, and strategic thinkers."
+  },
+  "team": {
+    "title": "Our Team",
+    "subtitle": "The experts dedicated to your growth.",
+    "members": [
+      {
+        "name": "Mohammed Abu Khamseen",
+        "title": "CEO & Founder",
+        "bio": "Visionary leader with a passion for digital innovation and strategic growth."
+      },
+      {
+        "name": "Ahmed Hesham",
+        "title": "Chief Operations Officer",
+        "bio": "Expert in optimizing processes and ensuring operational excellence across all projects."
+      },
+      {
+        "name": "Hassan ElSayed",
+        "title": "Marketing Director",
+        "bio": "Creative strategist who crafts compelling campaigns that captivate audiences."
+      },
+      {
+        "name": "Omar AlKhateb",
+        "title": "Creative Director",
+        "bio": "The artistic force behind our stunning designs and impactful brand identities."
+      }
+    ]
   },
   "services": {
     "title": "Our Services",
@@ -46,13 +83,135 @@
       "conversionrateoptimization": "Conversion Rate Optimization"
     }
   },
+  "packages": {
+    "pageTitle": "Social Media Marketing Packages",
+    "pageSubtitle": "Choose a plan that fits your business scale and goals.",
+    "specialOffer": {
+      "title": "Limited Time Offer",
+      "description": "Get a free brand audit when you sign up for any 6-month commitment plan today!"
+    },
+    "comparison": {
+      "title": "Compare Plans",
+      "subtitle": "Find the perfect match for your social media presence."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Got questions? We have answers."
+    },
+    "ctaSection": {
+      "title": "Need a Custom Solution?",
+      "subtitle": "If our standard packages don't meet your needs, we can craft a bespoke strategy for your brand.",
+      "button": "Contact Us for a Quote"
+    },
+    "items": [
+      {
+        "name": "Essential Start",
+        "badge": "",
+        "price": "SR 2,999",
+        "currency": "",
+        "period": "/month",
+        "description": "Perfect for small businesses establishing their presence.",
+        "features": [
+          "2 Platforms Management",
+          "8 Custom Posts / Month",
+          "Basic Engagement",
+          "Monthly Report",
+          "1 Strategy Call"
+        ],
+        "commitment": {
+          "title": "6-Month Commitment",
+          "total": "SR 14,994",
+          "insteadOf": "SR 17,994",
+          "save": "Save SR 3,000"
+        },
+        "cta": "Get Started"
+      },
+      {
+        "name": "Growth Pro",
+        "badge": "Most Popular",
+        "price": "SR 5,999",
+        "currency": "",
+        "period": "/month",
+        "description": "Accelerate your brand with consistent, high-quality content.",
+        "features": [
+          "4 Platforms Management",
+          "15 Custom Posts / Month",
+          "Full Engagement Management",
+          "Ad Campaign Setup",
+          "Bi-Weekly Reporting"
+        ],
+        "commitment": {
+          "title": "6-Month Commitment",
+          "total": "SR 29,994",
+          "insteadOf": "SR 35,994",
+          "save": "Save SR 6,000"
+        },
+        "cta": "Scale Now"
+      },
+      {
+        "name": "Enterprise Elite",
+        "badge": "Best Value",
+        "price": "SR 9,999",
+        "currency": "",
+        "period": "/month",
+        "description": "Dominant social presence for market leaders.",
+        "features": [
+          "Unlimited Platforms",
+          "30+ Custom Posts / Month",
+          "Video Content Creation",
+          "Influencer Management",
+          "Dedicated Account Manager"
+        ],
+        "commitment": {
+          "title": "6-Month Commitment",
+          "total": "SR 49,995",
+          "insteadOf": "SR 59,994",
+          "save": "Save SR 9,999"
+        },
+        "cta": "Dominate Market"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Let's discuss how we can grow your business together.",
+    "formTitle": "Send us a Message",
+    "formName": "Full Name",
+    "formEmail": "Email Address",
+    "formCompany": "Company Name",
+    "formMessage": "Message",
+    "formSubmit": "Send Message",
+    "infoTitle": "Contact Information",
+    "successMessage": "Thank you! Your message has been sent successfully. We will get back to you soon.",
+    "errorMessage": "Sorry, something went wrong. Please try again or contact us via phone."
+  },
   "blog": {
     "title": "Our Blog",
     "subtitle": "Insights, trends, and strategies from the world of digital marketing.",
     "by": "By",
     "readMore": "Read More",
     "readTime": "min read",
-    "share": "Share this post"
+    "share": "Share this post",
+    "posts": {
+      "the-ultimate-guide-to-seo-in-2024": {
+        "title": "The Ultimate Guide to SEO in 2024",
+        "author": "Hassan ElSayed",
+        "date": "2024-05-15",
+        "excerpt": "Search Engine Optimization is constantly evolving. In this guide, we break down the most critical ranking factors and strategies you need to know to dominate the SERPs in 2024."
+      },
+      "5-social-media-trends-to-watch": {
+        "title": "5 Social Media Trends Your Business Can't Ignore",
+        "author": "Omar AlKhateb",
+        "date": "2024-05-10",
+        "excerpt": "From the rise of AI-driven content to the dominance of short-form video, we explore the top 5 social media trends that will shape marketing strategies this year."
+      },
+      "ppc-vs-seo-which-is-right-for-you": {
+        "title": "PPC vs. SEO: Which Is Right for Your Business?",
+        "author": "Ahmed Hesham",
+        "date": "2024-05-01",
+        "excerpt": "A common dilemma for marketers is choosing between PPC and SEO. Both are powerful, but they serve different purposes. We break down the pros and cons to help you decide."
+      }
+    }
   },
   "caseStudies": {
     "listTitle": "Our Success Stories",
@@ -61,261 +220,7 @@
     "solution": "The Solution",
     "results": "The Results",
     "servicesProvided": "Services Provided",
-    "filterAll": "All Projects",
-    "details": {
-      "elaf-dental-center": {
-        "title": "Elaf Dental & Aesthetic Center",
-        "category": "Digital Marketing",
-        "challenge": "Elaf Dental faced intense competition in Riyadh's healthcare sector, suffering from low digital visibility and difficulty in acquiring high-value patients for aesthetic procedures.",
-        "solution": "We engineered a multi-channel digital strategy centered on 'Patient Trust' and 'Aesthetic Mastery'. This included high-end visual storytelling, targeted PPC campaigns, and a robust SEO overhaul to dominate local medical searches.",
-        "results": {
-          "summary": "Achieved a paradigm shift in brand perception, leading to record-breaking patient bookings and an expansive reach across the Saudi capital.",
-          "stats": [
-            { "value": "45%", "label": "Appt. Increase" },
-            { "value": "2M+", "label": "Impression" }
-          ]
-        },
-        "services": ["Digital Marketing", "Graphic Design", "Social Media"]
-      },
-      "caber-design": {
-        "title": "Caber Solutions",
-        "category": "Graphic Design",
-        "challenge": "Caber Solutions needed to launch a new line of technical industrial products but lacked the high-fidelity visual assets required to communicate precision and reliability to B2B clients.",
-        "solution": "Our creative team developed a comprehensive visual design language. We crafted detailed technical infographics, 3D-styled product visualizations, and a sleek marketing collateral suite that emphasized engineering excellence.",
-        "results": {
-          "summary": "The visual overhaul facilitated a successful market entry, with 100% of the initial product batch secured by pre-launch orders.",
-          "stats": [
-            { "value": "100%", "label": "Approval" },
-            { "value": "30+", "label": "Assets" }
-          ]
-        },
-        "services": ["Graphic Design", "Brand Collateral"]
-      },
-      "arwad-branding": {
-        "title": "Arwad Trading",
-        "category": "Graphic Design",
-        "challenge": "As a legacy trading firm, Arwad was perceived as 'outdated' by a new generation of partners. They needed to modernize their image without losing the trust built over decades.",
-        "solution": "We executed a 'Heritage Modernization' project. We refined their traditional elements into a clean, minimalist graphic system applicable to everything from social media banners to fleet liveries.",
-        "results": {
-          "summary": "The refresh revitalized partner engagement and improved brand recall by 85% among target industry segments.",
-          "stats": [
-            { "value": "85%", "label": "Brand Recall" },
-            { "value": "Pro", "label": "Finish" }
-          ]
-        },
-        "services": ["Graphic Design", "Brand Refresh"]
-      },
-      "accurate-system": {
-        "title": "Accurate System Tech",
-        "category": "Website",
-        "challenge": "Accurate Systems had a powerful SaaS product but a dated, non-responsive website that failed to convert technical decision-makers and lacked clear user journeys.",
-        "solution": "We built a high-performance, developer-centric website. It featured interactive product demos, a streamlined lead-generation funnel, and an optimized technical SEO foundation for the tech sector.",
-        "results": {
-          "summary": "The new digital storefront transformed their sales process, turning passive visitors into qualified enterprise leads with an 80% increase in conversion.",
-          "stats": [
-            { "value": "80%", "label": "New Leads" },
-            { "value": "99.9%", "label": "Uptime" }
-          ]
-        },
-        "services": ["Website", "Digital Marketing", "UI/UX Design"]
-      },
-      "abu-al-ward-phone": {
-        "title": "Abu Al Ward Phone",
-        "category": "Digital Marketing",
-        "challenge": "The retail mobile market is highly fragmented. Abu Al Ward needed to stand out as the premium choice in a sea of discount-focused competitors.",
-        "solution": "We implemented a 'Lifestyle-First' social strategy. Instead of just selling specs, we sold the experience of the latest tech through high-energy video content and community-driven engagement campaigns.",
-        "results": {
-          "summary": "Tripled monthly sales inquiries and built one of the most engaged local tech communities on Instagram and TikTok.",
-          "stats": [
-            { "value": "300%", "label": "ROI" },
-            { "value": "50k", "label": "Followers" }
-          ]
-        },
-        "services": ["Digital Marketing", "Video Content", "Social Media"]
-      },
-      "dr-ihab-elsharkawy": {
-        "title": "Dr. Ihab Elsharkawy Clinic",
-        "category": "Branding",
-        "challenge": "Dr. Ihab required a professional identity that bridged the gap between academic expertise and clinical care, serving patients across both physical and digital touchpoints.",
-        "solution": "We developed a 'Trust-Centric' medical brand identity. This included a sophisticated logo system, a patient-friendly mobile app interface, and a targeted content marketing strategy.",
-        "results": {
-          "summary": "Successfully established a premium medical presence that resonates with elite patients and professional peers alike.",
-          "stats": [
-            { "value": "Omni", "label": "Presence" },
-            { "value": "10k+", "label": "Leads" }
-          ]
-        },
-        "services": ["Branding", "Digital Marketing", "Web Development"]
-      },
-      "devok-branding": {
-        "title": "Devok Luxury",
-        "category": "Branding",
-        "challenge": "Devok entered the luxury market needing a brand that felt established and exclusive from day one, targeting ultra-high-net-worth individuals.",
-        "solution": "Crafted a 'Minimalist Luxury' identity system using premium typography and a bespoke color palette that communicates elegance and exclusivity.",
-        "results": {
-          "summary": "The brand was lauded for its sophisticated appeal, immediately positioning the client as a peer to global luxury houses.",
-          "stats": [
-            { "value": "Elite", "label": "Positioning" },
-            { "value": "Iconic", "label": "Feel" }
-          ]
-        },
-        "services": ["Branding", "Visual Identity"]
-      },
-      "abo-ali-group": {
-        "title": "Abo Ali Group",
-        "category": "Branding",
-        "challenge": "Managing multiple subsidiaries with disjointed identities, Abo Ali Group suffered from brand dilution and internal operational confusion.",
-        "solution": "We created a 'Modular Group Identity' that allowed individual companies to have unique characters while remaining clearly part of the powerful parent group.",
-        "results": {
-          "summary": "Unified the corporate vision and strengthened the group's market power by presenting a single, formidable brand front.",
-          "stats": [
-            { "value": "Unified", "label": "Vision" },
-            { "value": "Legacy", "label": "Build" }
-          ]
-        },
-        "services": ["Branding", "Corporate Strategy"]
-      },
-      "damcon-identity": {
-        "title": "Damcon Construction",
-        "category": "Branding",
-        "challenge": "Damcon needed to transition from small residential projects to major urban infrastructure bids, requiring a brand that screamed 'Scale' and 'Stability'.",
-        "solution": "Developed an 'Architectural Branding' system. We used bold, industrial aesthetics combined with precision-grid layouts to convey engineering mastery and massive scale.",
-        "results": {
-          "summary": "The new identity played a key role in Damcon securing three major governmental infrastructure contracts within six months.",
-          "stats": [
-            { "value": "Urban", "label": "Edge" },
-            { "value": "Bold", "label": "Presence" }
-          ]
-        },
-        "services": ["Branding", "Visual Identity"]
-      },
-      "astiri-luxury": {
-        "title": "Astiri Lifestyle",
-        "category": "Branding",
-        "challenge": "Astiri needed a fashion-forward identity for their boutique launch in a trendy district, needing to attract style-conscious millennials.",
-        "solution": "Implemented an 'Editorial Branding' approach, treating every brand touchpoint like a page from a high-end fashion magazine, using vogue-inspired typography.",
-        "results": {
-          "summary": "The store launch was a social media sensation, with the branding itself becoming a key part of the customer's unboxing experience.",
-          "stats": [
-            { "value": "Vogue", "label": "Style" },
-            { "value": "Rare", "label": "Design" }
-          ]
-        },
-        "services": ["Branding", "Packaging Design"]
-      },
-      "bareq-pixel": {
-        "title": "Bareq Pixel",
-        "category": "Branding",
-        "challenge": "A digital agency itself, Bareq Pixel needed an identity that was more than just 'modern'—it needed to demonstrate their own creative and technical capabilities.",
-        "solution": "We designed a 'Dynamic Digital' identity. The logo and brand elements were built on a responsive grid that adapts and moves, showcasing their digital-first DNA.",
-        "results": {
-          "summary": "Achieved instant industry recognition and set a new standard for creative agency branding in the region.",
-          "stats": [
-            { "value": "Sharp", "label": "Look" },
-            { "value": "Vivid", "label": "Colors" }
-          ]
-        },
-        "services": ["Branding", "Motion Design"]
-      },
-      "al-sebha-stones": {
-        "title": "Al Sebha Stones",
-        "category": "Website",
-        "challenge": "A traditional stone-crafting business with high-quality products but no way to showcase them to international interior designers and architects.",
-        "solution": "Built a 'Digital Showroom'. We focused on high-resolution product photography and a search system that allows architects to filter by texture, color, and origin.",
-        "results": {
-          "summary": "Opened doors to the international market, with overseas inquiries now accounting for 40% of their total business.",
-          "stats": [
-            { "value": "Classic", "label": "Web" },
-            { "value": "Direct", "label": "Sales" }
-          ]
-        },
-        "services": ["Website", "SEO", "Photography"]
-      },
-      "wahj-al-shamal": {
-        "title": "Wahj Al Shamal",
-        "category": "Website",
-        "challenge": "This high-end automotive center had a premium physical facility but a digital presence that didn't match the level of luxury their cars demanded.",
-        "solution": "Developed a 'Luxury Concierge' website. We implemented a streamlined booking engine and a visual gallery that showcases automotive perfection with ultra-clean UI.",
-        "results": {
-          "summary": "Enhanced the customer booking journey and increased the average service value by attracting more high-end luxury vehicle owners.",
-          "stats": [
-            { "value": "Luxe", "label": "Web" },
-            { "value": "Clean", "label": "UI" }
-          ]
-        },
-        "services": ["Website", "Branding", "Booking System"]
-      },
-      "al-tarek-industries": {
-        "title": "Al Tarek Food Industries",
-        "category": "Digital Marketing",
-        "challenge": "Al Tarek needed to increase B2B distribution across the GCC while educating potential partners on their unique industrial manufacturing standards.",
-        "solution": "Executed a 'B2B Authority' campaign. We used LinkedIn and industry-specific portals to publish high-value whitepapers and factory-floor video insights.",
-        "results": {
-          "summary": "Expanded their distributor network to three new countries and established the CEO as a key industry thought leader.",
-          "stats": [
-            { "value": "B2B", "label": "Reach" },
-            { "value": "Market", "label": "Lead" }
-          ]
-        },
-        "services": ["Digital Marketing", "Content Strategy"]
-      },
-      "flexi-car-rental": {
-        "title": "Flexi Car Rental",
-        "category": "Website",
-        "challenge": "The car rental process is often tedious and slow. Flexi wanted to disrupt the market with a 'Rent in 3 Clicks' promise.",
-        "solution": "Engineered a 'Speed-First' mobile web app. We optimized every micro-interaction and integrated a fast identity verification system for instant rentals.",
-        "results": {
-          "summary": "Achieved a 200% increase in mobile-direct bookings and a significant reduction in customer support calls during the rental process.",
-          "stats": [
-            { "value": "200%", "label": "Bookings" },
-            { "value": "Mobile", "label": "First" }
-          ]
-        },
-        "services": ["Website", "Branding", "UI/UX"]
-      },
-      "reem-al-sidra": {
-        "title": "Reem Al Sidra",
-        "category": "Branding",
-        "challenge": "A luxury residence that needed to stand out in Riyadh's crowded real estate market by appealing to a sense of heritage, family, and modern grace.",
-        "solution": "Created a 'Heritage-Chic' identity. We utilized floral motifs from the Sidra tree and a soft, welcoming color palette to convey comfort and cultural pride.",
-        "results": {
-          "summary": "The residence achieved 100% occupancy within months of launch, with the brand becoming a symbol of grace in the local district.",
-          "stats": [
-            { "value": "Floral", "label": "Theme" },
-            { "value": "Grace", "label": "Style" }
-          ]
-        },
-        "services": ["Branding", "Creative Design"]
-      },
-      "shifaa-medical-center": {
-        "title": "Shifaa Medical Center",
-        "category": "Branding",
-        "challenge": "Shifaa needed to rebrand to reflect their new state-of-the-art facilities while maintaining their reputation for compassionate, community-focused care.",
-        "solution": "Designed a 'Compassionate Clinical' brand. We combined clinical blue tones with soft, organic shapes to represent both high-tech care and human warmth.",
-        "results": {
-          "summary": "Unified the clinic's internal culture and improved patient trust metrics significantly across all departments.",
-          "stats": [
-            { "value": "Vital", "label": "Trust" },
-            { "value": "Safe", "label": "Feel" }
-          ]
-        },
-        "services": ["Branding", "Signage Design"]
-      },
-      "crepe-juice-branding": {
-        "title": "Crepe & Juice",
-        "category": "Branding",
-        "challenge": "An F&B startup needing a vibrant, energetic brand that could scale effectively from a single food truck to a national franchise model.",
-        "solution": "Developed a 'High-Energy' visual system. Bold, appetizing colors and playful typography were used to create a brand that is instantly recognizable on busy streets.",
-        "results": {
-          "summary": "Successfully scaled to 10 locations in the first year, with the branding cited as a primary factor in attracting franchise partners.",
-          "stats": [
-            { "value": "Tasty", "label": "Design" },
-            { "value": "Vibrant", "label": "Colors" }
-          ]
-        },
-        "services": ["Branding", "Interior Concept"]
-      }
-    }
+    "filterAll": "All Projects"
   },
   "footer": {
     "description": "Connect Grid is a full-service digital marketing agency dedicated to helping businesses grow.",
@@ -354,5 +259,12 @@
         "company": "Future Ventures"
       }
     ]
+  },
+  "careers": {
+    "title": "Careers",
+    "subtitle": "Join our growing team of digital experts.",
+    "joinUsTitle": "Work with Us",
+    "joinUsSubtitle": "We are always looking for talented individuals to join our mission.",
+    "applyNow": "Apply Now"
   }
 }

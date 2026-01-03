@@ -8,6 +8,8 @@ import { Breadcrumbs } from '@/components/shared/Breadcrumbs';
 import { CASE_STUDIES_DETAILS } from '@/constants';
 import { Seo } from '@/components/shared/Seo';
 import { Target, Sparkles, BarChart2, ArrowLeft, ChevronRight } from 'lucide-react';
+import { Logo } from '@/components/Logo';
+import { cn } from '@/lib/utils';
 export function CaseStudyDetailPage() {
   const { slug } = useParams<{ slug: string }>();
   const { t, i18n } = useTranslation();
@@ -40,15 +42,15 @@ export function CaseStudyDetailPage() {
       />
       {/* Hero Section */}
       <section className="relative h-[60vh] md:h-[70vh] flex items-center overflow-hidden">
-        <motion.div 
+        <motion.div
           initial={{ scale: 1.1 }}
           animate={{ scale: 1 }}
           transition={{ duration: 1.5 }}
           className="absolute inset-0 z-0"
         >
-          <img 
-            src={caseStudyStatic.image} 
-            alt={caseStudy.title} 
+          <img
+            src={caseStudyStatic.image}
+            alt={caseStudy.title}
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/60 backdrop-blur-[2px]" />
@@ -131,7 +133,7 @@ export function CaseStudyDetailPage() {
               <Card className="border-none bg-text-primary dark:bg-card text-white dark:text-foreground rounded-3xl overflow-hidden shadow-glass">
                 <CardHeader className="p-8 pb-4">
                   <CardTitle className="flex items-center gap-3 text-2xl">
-                    <BarChart2 className="h-8 w-8 text-primary-light" /> 
+                    <BarChart2 className="h-8 w-8 text-primary-light" />
                     {t('caseStudies.results')}
                   </CardTitle>
                 </CardHeader>
@@ -141,7 +143,7 @@ export function CaseStudyDetailPage() {
                   </p>
                   <div className="grid grid-cols-1 gap-6">
                     {caseStudyStatic.staticStats?.map((stat: any, idx: number) => (
-                      <motion.div 
+                      <motion.div
                         key={idx}
                         initial={{ opacity: 0, x: 20 }}
                         whileInView={{ opacity: 1, x: 0 }}
@@ -211,10 +213,10 @@ export function CaseStudyDetailPage() {
               >
                 <Link to={`/case-studies/${item.slug}`} className="group block">
                   <div className="relative aspect-video rounded-3xl overflow-hidden mb-6 shadow-soft">
-                    <img 
-                      src={item.image} 
-                      alt={item.translated.title} 
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
+                    <img
+                      src={item.image}
+                      alt={item.translated.title}
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                     />
                     <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all" />
                   </div>
