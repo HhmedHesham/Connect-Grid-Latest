@@ -14,6 +14,14 @@ import {
   LineChart,
   Target,
 } from 'lucide-react';
+export const CONTACT_DETAILS = {
+  email: "info@connect-grid.com",
+  phone: "+966504913826",
+  phoneFormatted: "+966 50 491 3826",
+  whatsapp: "https://wa.me/966504913826",
+  calendly: "https://calendly.com/heshama7793/30min",
+  address: "Saudi Arabia, Riyadh, Olaya",
+};
 export const NAV_LINKS = [
   { href: '/#our-work', key: 'ourWork' },
   { href: '/case-studies', key: 'caseStudies' },
@@ -78,7 +86,7 @@ export const SOCIAL_LINKS = {
 };
 export const TEAM_MEMBERS = [
   {
-    name: "Hisham Ar-Rassy",
+    name: "Mohammed Abu Khamseen",
     title: "CEO & Founder",
     avatar: "https://i.pravatar.cc/150?img=11",
     bio: "Visionary leader with a passion for digital innovation and strategic growth.",
@@ -102,145 +110,21 @@ export const TEAM_MEMBERS = [
     bio: "The artistic force behind our stunning designs and impactful brand identities.",
   },
 ];
-export const SERVICES_DETAILS = {
-  'digital-marketing-strategy': {
-    title: 'Digital Marketing Strategy',
-    subtitle: 'A Roadmap to Your Digital Success',
-    description: 'We develop comprehensive, data-driven digital marketing strategies tailored to your unique business goals. Our strategic plans provide a clear roadmap for sustainable growth, ensuring every marketing effort is aligned and effective.',
-    keyFeatures: ['Market & Competitor Analysis', 'Audience Persona Development', 'Multi-Channel Funnel Strategy', 'KPI & Goal Setting', 'Budget Allocation Planning', 'Performance Measurement Framework'],
-    benefits: ['Achieve cohesive marketing efforts across all channels.', 'Maximize ROI with targeted and efficient campaigns.', 'Gain a clear understanding of your target audience.', 'Make informed decisions based on robust data and analytics.'],
-    process: [
-      { title: 'Discovery & Goal Setting', description: 'We start by understanding your business, objectives, and challenges.' },
-      { title: 'Research & Analysis', description: 'In-depth analysis of your market, competitors, and audience.' },
-      { title: 'Strategy Formulation', description: 'Crafting a tailored, actionable strategy with clear milestones.' },
-      { title: 'Implementation & Optimization', description: 'Executing the plan and continuously optimizing for best results.' },
-    ],
-  },
-  'social-media-management': {
-    title: 'Social Media Management',
-    subtitle: 'Building and Engaging Your Online Community',
-    description: 'Our team creates and manages high-impact social media campaigns that build brand awareness, foster engagement, and drive conversions. We handle everything from content creation to community management, turning your social channels into powerful marketing assets.',
-    keyFeatures: ['Content Creation & Curation', 'Community Engagement', 'Social Media Advertising', 'Influencer Marketing', 'Platform-Specific Strategies', 'Analytics & Reporting'],
-    benefits: ['Increase brand loyalty and customer engagement.', 'Reach a wider, more targeted audience.', 'Drive website traffic and generate qualified leads.', 'Gain valuable insights into customer behavior and preferences.'],
-    process: [
-      { title: 'Platform Audit & Strategy', description: 'Analyzing your current presence and defining a path forward.' },
-      { title: 'Content Calendar Creation', description: 'Planning engaging and relevant content for your audience.' },
-      { title: 'Execution & Engagement', description: 'Posting content and actively engaging with your community.' },
-      { title: 'Reporting & Refinement', description: 'Analyzing performance and refining the strategy for growth.' },
-    ],
-  },
-  'search-engine-optimization': {
-    title: 'Search Engine Optimization (SEO)',
-    subtitle: 'Climb the Ranks, Drive Organic Traffic',
-    description: 'Boost your visibility on search engines and attract high-quality organic traffic. Our SEO services cover all aspects of optimization, from technical audits and on-page content to link building and local SEO, ensuring you rank for the keywords that matter most.',
-    keyFeatures: ['Technical SEO Audit', 'Keyword Research & Strategy', 'On-Page & Off-Page SEO', 'Content Optimization', 'Link Building', 'Local SEO'],
-    benefits: ['Achieve higher rankings in search results.', 'Increase organic, high-intent website traffic.', 'Build long-term brand authority and credibility.', 'Generate a sustainable stream of leads and sales.'],
-    process: [
-      { title: 'SEO Audit & Keyword Research', description: 'Identifying opportunities and foundational keywords.' },
-      { title: 'On-Page Optimization', description: 'Optimizing site structure, content, and meta tags.' },
-      { title: 'Content & Link Building', description: 'Creating valuable content and earning authoritative backlinks.' },
-      { title: 'Performance Tracking', description: 'Monitoring rankings, traffic, and conversions to guide strategy.' },
-    ],
-  },
-  'pay-per-click-advertising': {
-    title: 'Pay-Per-Click Advertising (PPC)',
-    subtitle: 'Instant Traffic, Measurable Results',
-    description: 'Get immediate visibility and drive targeted traffic to your website with our expert PPC management services. We create, manage, and optimize campaigns across Google Ads, Bing, and social media platforms to maximize your return on ad spend.',
-    keyFeatures: ['Campaign Strategy & Setup', 'Keyword Management', 'Ad Copywriting & A/B Testing', 'Landing Page Optimization', 'Conversion Tracking', 'Performance Reporting'],
-    benefits: ['Generate leads and sales quickly.', 'Control your budget with precision.', 'Reach customers at the exact moment they are searching.', 'Gain valuable data on keywords and customer behavior.'],
-    process: [
-      { title: 'Strategy & Account Setup', description: 'Defining campaign goals and structuring the ad account.' },
-      { title: 'Campaign Launch', description: 'Creating ads and landing pages, then launching the campaign.' },
-      { title: 'Monitoring & Optimization', description: 'Continuously tracking performance and making data-driven adjustments.' },
-      { title: 'Reporting', description: 'Providing clear, concise reports on campaign performance and ROI.' },
-    ],
-  },
-  'content-marketing': {
-    title: 'Content Marketing',
-    subtitle: 'Engage, Educate, and Convert',
-    description: 'Fuel your marketing funnel with high-quality, relevant content that attracts your target audience and builds trust. From blog posts and case studies to videos and infographics, we create content that positions you as an industry leader.',
-    keyFeatures: ['Content Strategy', 'Blog & Article Writing', 'Video & Visual Content', 'Ebooks & Whitepapers', 'Content Distribution', 'Performance Analysis'],
-    benefits: ['Attract and retain a clearly defined audience.', 'Establish brand authority and thought leadership.', 'Improve SEO rankings and organic traffic.', 'Nurture leads through the sales funnel.'],
-    process: [
-      { title: 'Strategy & Topic Ideation', description: 'Planning content that aligns with business goals and audience needs.' },
-      { title: 'Content Creation', description: 'Producing high-quality, engaging content in various formats.' },
-      { title: 'Distribution & Promotion', description: 'Ensuring your content reaches the right audience on the right channels.' },
-      { title: 'Measurement & ROI', description: 'Tracking content performance and its impact on business objectives.' },
-    ],
-  },
-  'email-marketing': {
-    title: 'Email Marketing',
-    subtitle: 'Directly Connecting with Your Audience',
-    description: 'Nurture leads and build lasting customer relationships with targeted email marketing campaigns. We design, write, and manage everything from newsletters to complex automation sequences that drive engagement and revenue.',
-    keyFeatures: ['Campaign Strategy', 'Email Design & Copywriting', 'List Segmentation', 'Marketing Automation', 'A/B Testing', 'Analytics & Reporting'],
-    benefits: ['Achieve one of the highest ROIs in digital marketing.', 'Build direct relationships with your customers.', 'Drive repeat business and increase customer lifetime value.', 'Deliver personalized messages at scale.'],
-    process: [
-      { title: 'Strategy & List Growth', description: 'Defining goals and implementing strategies to grow your email list.' },
-      { title: 'Campaign Development', description: 'Designing and writing compelling email campaigns and automations.' },
-      { title: 'Deployment & Testing', description: 'Sending campaigns and A/B testing for optimal performance.' },
-      { title: 'Analysis & Optimization', description: 'Reviewing results to continuously improve future campaigns.' },
-    ],
-  },
-  'web-design-development': {
-    title: 'Web Design & Development',
-    subtitle: 'Your Digital Storefront, Perfected',
-    description: 'We design and build beautiful, responsive, and high-performing websites that provide an exceptional user experience and convert visitors into customers. Our focus is on creating a perfect blend of aesthetics and functionality.',
-    keyFeatures: ['UI/UX Design', 'Responsive Web Development', 'E-commerce Solutions', 'Content Management Systems (CMS)', 'Performance Optimization', 'Website Maintenance'],
-    benefits: ['Make a powerful first impression with a professional design.', 'Provide a seamless experience across all devices.', 'Increase conversion rates with a user-centric design.', 'Easily manage and update your website content.'],
-    process: [
-      { title: 'Discovery & Planning', description: 'Understanding your needs and planning the site architecture.' },
-      { title: 'Design & Prototyping', description: 'Creating wireframes and visual designs for your approval.' },
-      { title: 'Development & CMS Integration', description: 'Building the website with clean, efficient code.' },
-      { title: 'Launch & Training', description: 'Deploying the site and training your team on how to use it.' },
-    ],
-  },
-  'brand-identity-design': {
-    title: 'Brand Identity & Design',
-    subtitle: 'Crafting a Memorable Brand Presence',
-    description: 'Your brand is more than just a logo. We develop comprehensive brand identities that communicate your values and resonate with your target audience. From logo design to brand guidelines, we create a cohesive and powerful brand presence.',
-    keyFeatures: ['Logo Design', 'Color Palette & Typography', 'Brand Guidelines', 'Marketing Collateral Design', 'Visual Style Development', 'Brand Messaging'],
-    benefits: ['Stand out from the competition with a unique identity.', 'Build brand recognition and trust.', 'Ensure consistency across all marketing materials.', 'Create an emotional connection with your audience.'],
-    process: [
-      { title: 'Brand Workshop', description: 'Defining your brand’s mission, vision, and values.' },
-      { title: 'Concept Development', description: 'Exploring visual directions and creating initial concepts.' },
-      { title: 'Design Refinement', description: 'Developing the chosen concept into a full brand identity system.' },
-      { title: 'Guideline Creation', description: 'Creating a comprehensive brand book for consistent application.' },
-    ],
-  },
-  'analytics-reporting': {
-    title: 'Analytics & Reporting',
-    subtitle: 'Turning Data into Actionable Insights',
-    description: 'Make smarter marketing decisions with our analytics and reporting services. We set up advanced tracking, analyze performance data, and deliver clear, actionable reports that reveal what’s working and where to improve.',
-    keyFeatures: ['Analytics Implementation', 'Custom Dashboards', 'Conversion Tracking', 'Data Analysis & Insights', 'Performance Reporting', 'Attribution Modeling'],
-    benefits: ['Understand your marketing ROI with clarity.', 'Identify opportunities for growth and optimization.', 'Gain a deep understanding of your customer journey.', 'Align your marketing efforts with business outcomes.'],
-    process: [
-      { title: 'Setup & Configuration', description: 'Implementing and configuring analytics tools for accurate data collection.' },
-      { title: 'Data Analysis', description: 'Digging into the data to identify trends, patterns, and insights.' },
-      { title: 'Dashboard Creation', description: 'Building custom dashboards for easy, at-a-glance performance monitoring.' },
-      { title: 'Reporting & Recommendations', description: 'Delivering regular reports with actionable recommendations.' },
-    ],
-  },
-  'conversion-rate-optimization': {
-    title: 'Conversion Rate Optimization (CRO)',
-    subtitle: 'Maximizing the Value of Your Traffic',
-    description: 'Turn more of your website visitors into customers. Our CRO services use a data-driven approach of testing and analysis to improve your website’s user experience and increase conversion rates, maximizing the value of every visitor.',
-    keyFeatures: ['User Behavior Analysis', 'A/B & Multivariate Testing', 'Landing Page Optimization', 'Funnel Analysis', 'Heatmap & Session Recording', 'UX/UI Improvements'],
-    benefits: ['Increase leads, sales, and revenue from your existing traffic.', 'Improve your website’s user experience.', 'Gain valuable insights into visitor behavior.', 'Achieve a higher return on your marketing spend.'],
-    process: [
-      { title: 'Data Analysis & Research', description: 'Analyzing user data to identify conversion barriers.' },
-      { title: 'Hypothesis & Test Planning', description: 'Formulating data-backed hypotheses for A/B testing.' },
-      { title: 'Test Implementation', description: 'Designing, developing, and launching tests on your website.' },
-      { title: 'Analysis & Iteration', description: 'Analyzing test results and iterating for continuous improvement.' },
-    ],
-  },
-};
+export const CLIENT_LOGOS = [
+  { name: "InnovateTech", logo: "https://images.unsplash.com/photo-1560179707-f14e90ef3623?q=80&w=2073&auto=format&fit=crop&bg=white" },
+  { name: "TechSolutions", logo: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=2070&auto=format&fit=crop&bg=white" },
+  { name: "EcoGoods", logo: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=2070&auto=format&fit=crop&bg=white" },
+  { name: "FashionForward", logo: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1999&auto=format&fit=crop&bg=white" },
+  { name: "BuildRight", logo: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop&bg=white" },
+  { name: "GourmetKitchen", logo: "https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=2074&auto=format&fit=crop&bg=white" },
+];
 export const CASE_STUDIES_DETAILS = {
   'ecommerce-seo-overhaul': {
     title: "E-commerce SEO Overhaul for InnovateTech",
     category: "SEO & Content Marketing",
     image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop",
     challenge: "InnovateTech, a growing e-commerce store for consumer electronics, was struggling with low organic visibility. Despite having great products, they were outranked by larger competitors for crucial keywords, leading to stagnant organic traffic and sales.",
-    solution: "ConnectGrid conducted a comprehensive SEO audit, identifying technical issues, content gaps, and backlink opportunities. We implemented a multi-faceted strategy that included: a complete technical SEO fix, a keyword-driven content plan for the blog and product categories, and a targeted link-building campaign to build domain authority.",
+    solution: "Connect Grid conducted a comprehensive SEO audit, identifying technical issues, content gaps, and backlink opportunities. We implemented a multi-faceted strategy that included: a complete technical SEO fix, a keyword-driven content plan for the blog and product categories, and a targeted link-building campaign to build domain authority.",
     results: {
       summary: "The campaign dramatically improved InnovateTech's search engine rankings, leading to a significant and sustainable increase in organic traffic and revenue.",
       stats: [
@@ -272,7 +156,7 @@ export const CASE_STUDIES_DETAILS = {
     category: "Branding & Web Design",
     image: "https://images.unsplash.com/photo-1559028006-44a3a5f031d8?q=80&w=1935&auto=format&fit=crop",
     challenge: "EcoGoods, a new startup offering sustainable home products, needed a brand identity and e-commerce website that would communicate their eco-friendly values and appeal to a conscious consumer base in a crowded market.",
-    solution: "ConnectGrid created a complete brand identity, including a logo, color palette, and typography that reflected nature and sustainability. We then designed and developed a user-friendly Shopify website with a clean, minimalist aesthetic, focusing on storytelling and product transparency to build trust with customers.",
+    solution: "Connect Grid created a complete brand identity, including a logo, color palette, and typography that reflected nature and sustainability. We then designed and developed a user-friendly Shopify website with a clean, minimalist aesthetic, focusing on storytelling and product transparency to build trust with customers.",
     results: {
       summary: "The new brand identity and website gave EcoGoods a professional and compelling market presence, contributing to a highly successful launch and strong initial sales.",
       stats: [

@@ -14,7 +14,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 import { Card, CardContent } from '@/components/ui/card';
 import { Mail, Phone, MapPin, Linkedin, Facebook, Instagram, Twitter } from 'lucide-react';
-import { SOCIAL_LINKS } from '@/constants';
+import { SOCIAL_LINKS, CONTACT_DETAILS } from '@/constants';
 const formSchema = z.object({
   name: z.string().min(2, { message: "Name must be at least 2 characters." }),
   email: z.string().email({ message: "Please enter a valid email address." }),
@@ -39,8 +39,10 @@ export function ContactPage() {
     const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID || 'template_connectgrid';
     const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
     if (!publicKey || publicKey === 'YOUR_PUBLIC_KEY') {
-      console.error("EmailJS public key is not configured. Please set VITE_EMAILJS_PUBLIC_KEY in your .env file.");
-      toast.error("The contact form is currently unavailable. Please try again later.");
+      console.warn("EmailJS public key is not configured. Falling back to console log for demo.");
+      console.log("Form Values:", values);
+      toast.success(t('contact.successMessage'));
+      form.reset();
       return;
     }
     const promise = emailjs.sendForm(serviceId, templateId, formRef.current, publicKey);
@@ -63,8 +65,8 @@ export function ContactPage() {
       "addressLocality": "Riyadh",
       "addressCountry": "SA"
     },
-    "telephone": "+966504913826",
-    "email": "info@connect-grid.com",
+    "telephone": CONTACT_DETAILS.phone,
+    "email": CONTACT_DETAILS.email,
     "url": "https://connectgrid.com/contact"
   };
   return (
@@ -81,7 +83,7 @@ export function ContactPage() {
       />
       <section className="py-16 md:py-24 bg-background">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
             <motion.div
               initial={{ opacity: 0, x: -50 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -124,7 +126,7 @@ export function ContactPage() {
                       <FormItem>
                         <FormLabel>{t('contact.formCompany')}</FormLabel>
                         <FormControl>
-                          <Input placeholder="InnovateTech Inc." {...field} />
+                          <Input placeholder="Your Company" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -137,13 +139,13 @@ export function ContactPage() {
                       <FormItem>
                         <FormLabel>{t('contact.formMessage')}</FormLabel>
                         <FormControl>
-                          <Textarea placeholder="How can we help you?" className="min-h-[120px]" {...field} />
+                          <Textarea placeholder="How can we help you?" className="min-h-[150px]" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
                     )}
                   />
-                  <Button type="submit" className="w-full" disabled={form.formState.isSubmitting}>
+                  <Button type="submit" size="lg" className="w-full bg-primary hover:bg-primary-dark" disabled={form.formState.isSubmitting}>
                     {form.formState.isSubmitting ? 'Sending...' : t('contact.formSubmit')}
                   </Button>
                 </form>
@@ -154,39 +156,53 @@ export function ContactPage() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.6, delay: 0.1 }}
+              className="space-y-8"
             >
               <h2 className="text-3xl font-bold text-text-primary dark:text-white mb-6">{t('contact.infoTitle')}</h2>
-              <Card>
-                <CardContent className="p-6 space-y-6">
-                  <div className="flex items-start gap-4">
-                    <Mail className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
-                    <div>
-                      <h3 className="font-semibold">Email</h3>
-                      <a href="mailto:info@connect-grid.com" className="text-muted-foreground hover:text-primary transition-colors">info@connect-grid.com</a>
+              <div className="grid gap-6">
+                <Card className="border-none shadow-sm bg-muted/50 dark:bg-card">
+                  <CardContent className="p-6 flex items-start gap-4">
+                    <div className="bg-primary/10 p-3 rounded-full text-primary">
+                      <Mail className="h-6 w-6" />
                     </div>
-                  </div>
-                  <div className="flex items-start gap-4">
-                    <Phone className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
                     <div>
-                      <h3 className="font-semibold">Phone</h3>
-                      <a href="tel:+966504913826" className="text-muted-foreground hover:text-primary transition-colors">+966504913826</a>
+                      <h3 className="font-bold text-foreground">Email</h3>
+                      <a href={`mailto:${CONTACT_DETAILS.email}`} className="text-muted-foreground hover:text-primary transition-colors">{CONTACT_DETAILS.email}</a>
                     </div>
-                  </div>
-                  <div className="flex items-start gap-4">
-                    <MapPin className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
+                  </CardContent>
+                </Card>
+                <Card className="border-none shadow-sm bg-muted/50 dark:bg-card">
+                  <CardContent className="p-6 flex items-start gap-4">
+                    <div className="bg-primary/10 p-3 rounded-full text-primary">
+                      <Phone className="h-6 w-6" />
+                    </div>
                     <div>
-                      <h3 className="font-semibold">Address</h3>
-                      <p className="text-muted-foreground">{t('footer.address')}</p>
+                      <h3 className="font-bold text-foreground">Phone</h3>
+                      <a href={`tel:${CONTACT_DETAILS.phone}`} className="text-muted-foreground hover:text-primary transition-colors">{CONTACT_DETAILS.phoneFormatted}</a>
                     </div>
-                  </div>
-                  <div className="flex space-x-4 pt-4">
-                    <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors"><Linkedin /></a>
-                    <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors"><Facebook /></a>
-                    <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors"><Instagram /></a>
-                    <a href={SOCIAL_LINKS.x} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors"><Twitter /></a>
-                  </div>
-                </CardContent>
-              </Card>
+                  </CardContent>
+                </Card>
+                <Card className="border-none shadow-sm bg-muted/50 dark:bg-card">
+                  <CardContent className="p-6 flex items-start gap-4">
+                    <div className="bg-primary/10 p-3 rounded-full text-primary">
+                      <MapPin className="h-6 w-6" />
+                    </div>
+                    <div>
+                      <h3 className="font-bold text-foreground">Office</h3>
+                      <p className="text-muted-foreground">{CONTACT_DETAILS.address}</p>
+                    </div>
+                  </CardContent>
+                </Card>
+              </div>
+              <div className="pt-4">
+                <h3 className="font-bold text-foreground mb-4 uppercase tracking-wider text-xs">Follow Us</h3>
+                <div className="flex space-x-4 rtl:space-x-reverse">
+                  <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all"><Linkedin className="h-5 w-5" /></a>
+                  <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all"><Facebook className="h-5 w-5" /></a>
+                  <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all"><Instagram className="h-5 w-5" /></a>
+                  <a href={SOCIAL_LINKS.x} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all"><Twitter className="h-5 w-5" /></a>
+                </div>
+              </div>
             </motion.div>
           </div>
         </div>

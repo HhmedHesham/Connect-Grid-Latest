@@ -2,22 +2,24 @@ import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { Seo } from '@/components/shared/Seo';
 import { PageHeader } from '@/components/shared/PageHeader';
-import { TEAM_MEMBERS } from '@/constants';
+import { TEAM_MEMBERS, CLIENT_LOGOS } from '@/constants';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 export function AboutPage() {
   const { t } = useTranslation();
   const teamMembersContent = t('team.members', { returnObjects: true }) as Array<{ name: string; title: string; bio: string }>;
-  const cardVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: (i: number) => ({
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
       opacity: 1,
-      y: 0,
       transition: {
-        delay: i * 0.15,
-        duration: 0.5,
+        staggerChildren: 0.1,
       },
-    }),
+    },
+  };
+  const itemVariants = {
+    hidden: { opacity: 0, y: 20 },
+    visible: { opacity: 1, y: 0 },
   };
   return (
     <>
@@ -30,61 +32,95 @@ export function AboutPage() {
         title={t('about.pageTitle')}
         subtitle={t('about.pageSubtitle')}
       />
+      {/* Story Section */}
       <section className="py-16 md:py-24 bg-background">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
             <motion.div
-              initial={{ opacity: 0, x: -20 }}
+              initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, amount: 0.5 }}
-              transition={{ duration: 0.6 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
             >
-              <h2 className="text-3xl font-bold text-text-primary dark:text-white mb-4">{t('about.storyTitle')}</h2>
-              <p className="text-muted-foreground mb-4">
-                {t('about.storyParagraph1')}
-              </p>
-              <p className="text-muted-foreground">
-                {t('about.storyParagraph2')}
-              </p>
+              <h2 className="text-3xl md:text-4xl font-bold text-text-primary dark:text-white mb-6">
+                {t('about.storyTitle')}
+              </h2>
+              <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
+                <p>{t('about.storyParagraph1')}</p>
+                <p>{t('about.storyParagraph2')}</p>
+              </div>
             </motion.div>
             <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true, amount: 0.5 }}
-              transition={{ duration: 0.6 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+              className="relative"
             >
-              <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=1974&auto=format&fit=crop" alt="Connect Grid Team" className="rounded-lg shadow-lg" />
+              <div className="absolute -inset-4 bg-primary/10 rounded-2xl blur-2xl"></div>
+              <img 
+                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=1974&auto=format&fit=crop" 
+                alt="Connect Grid Team" 
+                className="relative rounded-2xl shadow-2xl aspect-[4/3] object-cover" 
+              />
             </motion.div>
           </div>
         </div>
       </section>
-      <section className="py-16 md:py-24 bg-muted dark:bg-background/50">
+      {/* Clients Section */}
+      <section className="py-16 md:py-24 bg-muted/30">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold text-text-primary dark:text-white">{t('about.clientsTitle')}</h2>
+            <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">{t('about.clientsSubtitle')}</p>
+          </div>
+          <motion.div 
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center"
+          >
+            {CLIENT_LOGOS.map((client, index) => (
+              <motion.div key={index} variants={itemVariants} className="group">
+                <div className="bg-white dark:bg-card p-6 rounded-xl border border-transparent group-hover:border-primary/20 transition-all duration-300 group-hover:shadow-lg flex items-center justify-center grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 h-32">
+                  <img src={client.logo} alt={client.name} className="max-h-full max-w-full object-contain" />
+                </div>
+              </motion.div>
+            ))}
+          </motion.div>
+        </div>
+      </section>
+      {/* Team Section */}
+      <section className="py-16 md:py-24 bg-background">
+        <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-text-primary dark:text-white">{t('about.teamTitle')}</h2>
-            <p className="mt-4 text-lg text-muted-foreground">{t('about.teamSubtitle')}</p>
+            <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">{t('about.teamSubtitle')}</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {TEAM_MEMBERS.map((member, index) => (
               <motion.div
                 key={member.name}
-                custom={index}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, amount: 0.3 }}
-                variants={cardVariants}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
               >
-                <Card className="text-center h-full hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
-                  <CardHeader className="items-center">
-                    <Avatar className="w-24 h-24 mb-4">
-                      <AvatarImage src={member.avatar} alt={teamMembersContent[index]?.name || member.name} />
-                      <AvatarFallback>{(teamMembersContent[index]?.name || member.name).split(' ').map(n => n[0]).join('')}</AvatarFallback>
-                    </Avatar>
-                    <CardTitle className="text-lg font-semibold">{teamMembersContent[index]?.name || member.name}</CardTitle>
-                    <p className="text-sm text-primary">{teamMembersContent[index]?.title || member.title}</p>
+                <Card className="text-center h-full hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 border-none bg-muted/50 dark:bg-card shadow-sm">
+                  <CardHeader className="items-center pb-2">
+                    <div className="relative mb-6">
+                      <div className="absolute inset-0 bg-primary/20 rounded-full blur-xl group-hover:blur-2xl transition-all duration-300"></div>
+                      <Avatar className="w-28 h-28 border-4 border-background relative">
+                        <AvatarImage src={member.avatar} alt={teamMembersContent[index]?.name || member.name} />
+                        <AvatarFallback>{(teamMembersContent[index]?.name || member.name).split(' ').map(n => n[0]).join('')}</AvatarFallback>
+                      </Avatar>
+                    </div>
+                    <CardTitle className="text-xl font-bold">{teamMembersContent[index]?.name || member.name}</CardTitle>
+                    <p className="text-sm font-semibold text-primary uppercase tracking-wider">{teamMembersContent[index]?.title || member.title}</p>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-sm text-muted-foreground">{teamMembersContent[index]?.bio || member.bio}</p>
+                    <p className="text-sm text-muted-foreground leading-relaxed">{teamMembersContent[index]?.bio || member.bio}</p>
                   </CardContent>
                 </Card>
               </motion.div>

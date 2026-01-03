@@ -9,7 +9,9 @@
     "careers": "Careers",
     "contact": "Contact",
     "letsTalk": "Let's Talk",
-    "language": "العربية"
+    "language": "العربية",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service"
   },
   "hero": {
     "title": "Driving Growth Through Digital Excellence",
@@ -206,7 +208,7 @@
     "quickLinks": "Quick Links",
     "contactInfo": "Contact Info",
     "address": "Saudi Arabia, Riyadh, Olaya",
-    "copyright": "© 2024 Connect Grid. All rights reserved."
+    "copyright": "© 2025 Connect Grid. All rights reserved."
   },
   "breadcrumbs": {
     "home": "Home",
@@ -221,7 +223,9 @@
     "storyParagraph1": "Founded with the vision of creating a truly client-centric digital marketing agency, Connect Grid was born from a desire to deliver not just services, but tangible results. We saw a gap in the market for a partner that combines creative flair with data-driven precision.",
     "storyParagraph2": "Today, we are a full-service agency that helps brands of all sizes connect with their audiences, build meaningful relationships, and achieve sustainable growth. Our success is measured by the success of our clients.",
     "teamTitle": "Meet Our Leadership",
-    "teamSubtitle": "The minds behind our success."
+    "teamSubtitle": "The minds behind our success.",
+    "clientsTitle": "Trusted Partners",
+    "clientsSubtitle": "We've had the privilege of working with amazing companies across various industries."
   },
   "team": {
     "members": [

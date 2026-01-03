@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link, NavLink } from 'react-router-dom';
+import { NavHashLink } from 'react-router-hash-link';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Sun, Moon, ChevronDown, MessageSquare } from 'lucide-react';
@@ -12,7 +13,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { useTheme } from '@/hooks/use-theme';
-import { NAV_LINKS, SERVICES } from '@/constants';
+import { NAV_LINKS, SERVICES, CONTACT_DETAILS } from '@/constants';
 import { cn } from '@/lib/utils';
 export function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -31,41 +32,62 @@ export function Header() {
   }, []);
   const navLinkClasses = "text-sm font-medium transition-colors hover:text-primary";
   const activeNavLinkClasses = "text-primary font-bold";
-  const navItems = (
+  const navItems = (isMobile = false) => (
     <>
-      <DropdownMenu>
-        <DropdownMenuTrigger className={cn(navLinkClasses, "flex items-center gap-1 outline-none")}>
-          {t('nav.services')} <ChevronDown className="h-4 w-4" />
-        </DropdownMenuTrigger>
-        <AnimatePresence>
-          <DropdownMenuContent asChild>
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95, y: -10 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.95, y: -10 }}
-              transition={{ duration: 0.2 }}
-              className="w-56"
-            >
+      {isMobile ? (
+        <div className="flex flex-col gap-4">
+          <p className="text-xs font-bold text-muted-foreground uppercase tracking-wider">{t('nav.services')}</p>
+          <div className="grid grid-cols-1 gap-2 pl-2 border-l">
+            {SERVICES.slice(0, 6).map((service) => (
+              <Link
+                key={service.slug}
+                to={`/services/${service.slug}`}
+                onClick={() => setIsOpen(false)}
+                className="text-sm py-1 hover:text-primary"
+              >
+                {t(`services.full.${service.slug.replace(/-/g, '')}`)}
+              </Link>
+            ))}
+            <Link to="/services" onClick={() => setIsOpen(false)} className="text-sm py-1 text-primary font-semibold">
+              {t('services.learnMore')}...
+            </Link>
+          </div>
+        </div>
+      ) : (
+        <DropdownMenu>
+          <DropdownMenuTrigger className={cn(navLinkClasses, "flex items-center gap-1 outline-none")}>
+            {t('nav.services')} <ChevronDown className="h-4 w-4" />
+          </DropdownMenuTrigger>
+          <DropdownMenuContent className="w-64 p-2 shadow-xl border-primary/10">
+            <div className="grid gap-1">
               {SERVICES.map((service) => (
                 <DropdownMenuItem key={service.slug} asChild>
-                  <Link to={`/services/${service.slug}`}>
+                  <Link to={`/services/${service.slug}`} className="cursor-pointer">
                     {t(`services.full.${service.slug.replace(/-/g, '')}`)}
                   </Link>
                 </DropdownMenuItem>
               ))}
-            </motion.div>
+            </div>
           </DropdownMenuContent>
-        </AnimatePresence>
-      </DropdownMenu>
-      {NAV_LINKS.map((link) => (
-        <NavLink
-          key={link.key}
-          to={link.href}
-          className={({ isActive }) => cn(navLinkClasses, isActive && link.href !== '/#our-work' && activeNavLinkClasses)}
-        >
-          {t(`nav.${link.key}`)}
-        </NavLink>
-      ))}
+        </DropdownMenu>
+      )}
+      {NAV_LINKS.map((link) => {
+        const isHash = link.href.includes('#');
+        const Component = isHash ? NavHashLink : NavLink;
+        return (
+          <Component
+            key={link.key}
+            to={link.href}
+            smooth
+            onClick={() => setIsOpen(false)}
+            className={({ isActive }: { isActive: boolean }) => 
+              cn(navLinkClasses, isActive && !isHash && activeNavLinkClasses)
+            }
+          >
+            {t(`nav.${link.key}`)}
+          </Component>
+        );
+      })}
     </>
   );
   return (
@@ -74,11 +96,11 @@ export function Header() {
       isScrolled ? "bg-background/90 backdrop-blur-md border-b shadow-sm" : "bg-transparent"
     )}>
       <div className="container mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link to="/" className="flex items-center">
+        <Link to="/" className="flex items-center" onClick={() => setIsOpen(false)}>
           <Logo className="h-10 md:h-12 w-auto text-foreground transition-transform hover:scale-105 duration-300" />
         </Link>
         <nav className="hidden md:flex items-center gap-8">
-          {navItems}
+          {navItems()}
         </nav>
         <div className="flex items-center gap-2">
           <Button variant="ghost" size="icon" onClick={toggleTheme} className="hidden md:inline-flex rounded-full">
@@ -87,12 +109,12 @@ export function Header() {
           <Button variant="ghost" onClick={() => changeLanguage(i18n.language === 'en' ? 'ar' : 'en')} className="hidden md:inline-flex text-sm font-semibold rounded-full px-4">
             {t('nav.language')}
           </Button>
-          <a href="https://wa.me/966504913826" target="_blank" rel="noopener noreferrer">
-            <Button variant="ghost" size="icon" className="hidden md:inline-flex text-green-500 hover:text-green-600 rounded-full">
+          <a href={CONTACT_DETAILS.whatsapp} target="_blank" rel="noopener noreferrer" className="hidden md:inline-flex">
+            <Button variant="ghost" size="icon" className="text-green-500 hover:text-green-600 rounded-full">
               <MessageSquare className="h-5 w-5" />
             </Button>
           </a>
-          <a href="https://calendly.com/heshama7793/30min" target="_blank" rel="noopener noreferrer" className="hidden lg:block ml-2">
+          <a href={CONTACT_DETAILS.calendly} target="_blank" rel="noopener noreferrer" className="hidden lg:block ml-2">
             <Button className="bg-primary hover:bg-primary-dark text-white rounded-full px-8 h-11 font-bold shadow-md hover:shadow-lg transition-all">
               {t('nav.letsTalk')}
             </Button>
@@ -110,25 +132,25 @@ export function Header() {
             exit={{ opacity: 0, height: 0 }}
             className="md:hidden bg-background border-t overflow-hidden shadow-xl"
           >
-            <div className="flex flex-col space-y-4 p-6">
-              {navItems}
-              <div className="flex flex-col gap-4 pt-6 border-t mt-4">
+            <div className="flex flex-col space-y-6 p-6">
+              {navItems(true)}
+              <div className="flex flex-col gap-4 pt-6 border-t">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-4">
                     <Button variant="outline" size="icon" onClick={toggleTheme} className="rounded-full">
                       {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
                     </Button>
-                    <Button variant="outline" onClick={() => changeLanguage(i18n.language === 'en' ? 'ar' : 'en')} className="text-sm font-semibold rounded-full">
+                    <Button variant="outline" onClick={() => { changeLanguage(i18n.language === 'en' ? 'ar' : 'en'); setIsOpen(false); }} className="text-sm font-semibold rounded-full">
                       {t('nav.language')}
                     </Button>
                   </div>
-                  <a href="https://wa.me/966504913826" target="_blank" rel="noopener noreferrer">
+                  <a href={CONTACT_DETAILS.whatsapp} target="_blank" rel="noopener noreferrer">
                     <Button variant="outline" size="icon" className="text-green-500 rounded-full">
                       <MessageSquare className="h-5 w-5" />
                     </Button>
                   </a>
                 </div>
-                <a href="https://calendly.com/heshama7793/30min" target="_blank" rel="noopener noreferrer">
+                <a href={CONTACT_DETAILS.calendly} target="_blank" rel="noopener noreferrer">
                   <Button className="w-full bg-primary hover:bg-primary-dark text-white rounded-full py-6 font-bold text-lg">
                     {t('nav.letsTalk')}
                   </Button>
