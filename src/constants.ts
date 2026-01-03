@@ -63,48 +63,48 @@ export const PORTFOLIO_ITEMS = [
     slug: "elaf-dental-center",
     title: "Elaf Dental & Aesthetic Center",
     category: "Digital Marketing",
-    image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/4g9whMzF/Elaf-Dental-Aesthetic-Center.webp",
     link: "/case-studies/elaf-dental-center",
   },
   {
     slug: "accurate-system",
     title: "Accurate System Tech",
     category: "Website",
-    image: "https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/bRB9Cd71/Accurate-Systems.webp",
     link: "/case-studies/accurate-system",
   },
   {
     slug: "dr-ihab-elsharkawy",
     title: "Dr. Ihab Elsharkawy Clinic",
     category: "Branding",
-    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/BVb3KMcY/Dr-Ihab-Elsharkawy.webp",
     link: "/case-studies/dr-ihab-elsharkawy",
   },
   {
     slug: "shifaa-medical-center",
     title: "Shifaa Medical Center",
     category: "Branding",
-    image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=2053&auto=format&fit=crop",
+    image: "https://i.ibb.co/svjkDR4V/Shifaa-Medical-Center.webp",
     link: "/case-studies/shifaa-medical-center",
   },
   {
     slug: "crepe-juice-branding",
     title: "Crepe & Juice",
     category: "Branding",
-    image: "https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/HpD08y5M/Crepe-Juice.webp",
     link: "/case-studies/crepe-juice-branding",
   },
   {
     slug: "flexi-car-rental",
     title: "Flexi Car Rental",
     category: "Website",
-    image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/RpGk4qwg/Flexi-Car.webp",
     link: "/case-studies/flexi-car-rental",
   },
 ];
-export const CASE_STUDIES_DETAILS = {
+export const CASE_STUDIES_DETAILS: Record<string, any> = {
   'elaf-dental-center': {
-    image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/4g9whMzF/Elaf-Dental-Aesthetic-Center.webp",
     staticStats: [
       { value: "45%", label: "Patient Growth" },
       { value: "2M+", label: "Social Reach" },
@@ -112,7 +112,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'caber-design': {
-    image: "https://images.unsplash.com/photo-1572044162444-ad60f128bde2?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/h190Z86b/Caber.webp",
     staticStats: [
       { value: "100%", label: "Satisfaction" },
       { value: "30+", label: "Assets" },
@@ -120,7 +120,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'arwad-branding': {
-    image: "https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=2071&auto=format&fit=crop",
+    image: "https://i.ibb.co/5XrwjT5F/Arwad.webp",
     staticStats: [
       { value: "New", label: "Identity" },
       { value: "85%", label: "Recall" },
@@ -128,7 +128,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'accurate-system': {
-    image: "https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/bRB9Cd71/Accurate-Systems.webp",
     staticStats: [
       { value: "80%", label: "Lead Gen" },
       { value: "99.9%", label: "Uptime" },
@@ -136,7 +136,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'abu-al-ward-phone': {
-    image: "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/XwkHNNK/Abu-elward-Phone.webp",
     staticStats: [
       { value: "300%", label: "Inquiries" },
       { value: "50k", label: "Followers" },
@@ -144,7 +144,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'dr-ihab-elsharkawy': {
-    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/BVb3KMcY/Dr-Ihab-Elsharkawy.webp",
     staticStats: [
       { value: "Omni", label: "Presence" },
       { value: "10k+", label: "Leads" },
@@ -152,7 +152,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'devok-branding': {
-    image: "https://images.unsplash.com/photo-1603302576837-37561b2e2302?q=80&w=2068&auto=format&fit=crop",
+    image: "https://i.ibb.co/hJ3jYSM1/Devok.webp",
     staticStats: [
       { value: "Iconic", label: "Design" },
       { value: "Solid", label: "Foundation" },
@@ -160,7 +160,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'abo-ali-group': {
-    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop",
+    image: "https://i.ibb.co/NgqNZ6k2/Abo-Ali-Group.webp",
     staticStats: [
       { value: "Unified", label: "Identity" },
       { value: "Legacy", label: "Build" },
@@ -168,7 +168,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'damcon-identity': {
-    image: "https://images.unsplash.com/photo-1503387762-592dea58ef21?q=80&w=2031&auto=format&fit=crop",
+    image: "https://i.ibb.co/VcDNV4KQ/Damcon.webp",
     staticStats: [
       { value: "Bold", label: "Presence" },
       { value: "Strong", label: "Vibe" },
@@ -176,7 +176,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'astiri-luxury': {
-    image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/XkX61btT/Astiri.webp",
     staticStats: [
       { value: "Premium", label: "Appeal" },
       { value: "Vogue", label: "Style" },
@@ -184,7 +184,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'bareq-pixel': {
-    image: "https://images.unsplash.com/photo-1614850523296-d8c1af93d400?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/7tKNSWbs/Bareq-Pixel.webp",
     staticStats: [
       { value: "Digital", label: "First" },
       { value: "Vivid", label: "Colors" },
@@ -192,7 +192,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'al-sebha-stones': {
-    image: "https://images.unsplash.com/photo-1544411047-c491e34a2450?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/0pWSjBpM/Al-Sebha-Stones.webp",
     staticStats: [
       { value: "Classic", label: "Web" },
       { value: "Direct", label: "Sales" },
@@ -200,7 +200,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'wahj-al-shamal': {
-    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=2083&auto=format&fit=crop",
+    image: "https://i.ibb.co/bR130G8J/Wahj-Al-Shamal.webp",
     staticStats: [
       { value: "Luxe", label: "Web" },
       { value: "High", label: "Class" },
@@ -208,7 +208,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'al-tarek-industries': {
-    image: "https://images.unsplash.com/photo-1518063319789-7217e6706b04?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/gb6Qgg0r/Al-Tarek-Food-Industries.webp",
     staticStats: [
       { value: "B2B", label: "Reach" },
       { value: "Steady", label: "Growth" },
@@ -216,7 +216,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'flexi-car-rental': {
-    image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/RpGk4qwg/Flexi-Car.webp",
     staticStats: [
       { value: "Booking+", label: "200%" },
       { value: "Mobile", label: "First" },
@@ -224,7 +224,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'reem-al-sidra': {
-    image: "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/xS061Kd8/Reem-Al-Sidra.webp",
     staticStats: [
       { value: "Floral", label: "Theme" },
       { value: "Grace", label: "Style" },
@@ -232,7 +232,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'shifaa-medical-center': {
-    image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=2053&auto=format&fit=crop",
+    image: "https://i.ibb.co/svjkDR4V/Shifaa-Medical-Center.webp",
     staticStats: [
       { value: "Vital", label: "Trust" },
       { value: "Safe", label: "Feel" },
@@ -240,7 +240,7 @@ export const CASE_STUDIES_DETAILS = {
     ]
   },
   'crepe-juice-branding': {
-    image: "https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/HpD08y5M/Crepe-Juice.webp",
     staticStats: [
       { value: "Tasty", label: "Design" },
       { value: "Vibrant", label: "Colors" },
@@ -288,7 +288,7 @@ export const CLIENT_LOGOS = [
   { name: "BuildRight", logo: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop&bg=white" },
   { name: "GourmetKitchen", logo: "https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=2074&auto=format&fit=crop&bg=white" },
 ];
-export const BLOG_POSTS = {
+export const BLOG_POSTS: Record<string, any> = {
   'the-ultimate-guide-to-seo-in-2024': {
     title: 'The Ultimate Guide to SEO in 2024',
     author: 'Hassan ElSayed',

@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import { NavHashLink } from 'react-router-hash-link';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -20,6 +20,7 @@ export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const { t, i18n } = useTranslation();
   const { isDark, toggleTheme } = useTheme();
+  const location = useLocation();
   const changeLanguage = (lng: string) => {
     i18n.changeLanguage(lng);
   };
@@ -32,12 +33,19 @@ export function Header() {
   }, []);
   const navLinkClasses = "text-sm font-medium transition-colors hover:text-primary";
   const activeNavLinkClasses = "text-primary font-bold";
+  const getIsActive = (href: string) => {
+    if (href.includes('#')) {
+      const [path, hash] = href.split('#');
+      return location.pathname === path && location.hash === `#${hash}`;
+    }
+    return location.pathname === href;
+  };
   const navItems = (isMobile = false) => (
     <>
       {isMobile ? (
         <div className="flex flex-col gap-4">
           <p className="text-xs font-bold text-muted-foreground uppercase tracking-wider">{t('nav.services')}</p>
-          <div className="grid grid-cols-1 gap-2 pl-2 border-l">
+          <div className="grid grid-cols-1 gap-2 pl-2 border-l rtl:border-l-0 rtl:border-r">
             {SERVICES.slice(0, 6).map((service) => (
               <Link
                 key={service.slug}
@@ -73,15 +81,15 @@ export function Header() {
       )}
       {NAV_LINKS.map((link) => {
         const isHash = link.href.includes('#');
+        const active = getIsActive(link.href);
         if (isHash) {
           return (
             <NavHashLink
               key={link.key}
               to={link.href}
+              smooth
               onClick={() => setIsOpen(false)}
-              className={({ isActive }) =>
-                cn(navLinkClasses, isActive && activeNavLinkClasses)
-              }
+              className={cn(navLinkClasses, active && activeNavLinkClasses)}
             >
               {t(`nav.${link.key}`)}
             </NavHashLink>
@@ -92,9 +100,7 @@ export function Header() {
             key={link.key}
             to={link.href}
             onClick={() => setIsOpen(false)}
-            className={({ isActive }) =>
-              cn(navLinkClasses, isActive && activeNavLinkClasses)
-            }
+            className={cn(navLinkClasses, active && activeNavLinkClasses)}
           >
             {t(`nav.${link.key}`)}
           </NavLink>

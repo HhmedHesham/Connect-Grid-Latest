@@ -9,7 +9,7 @@
     "careers": "Careers",
     "contact": "Contact",
     "letsTalk": "Let's Talk",
-    "language": "العربية",
+    "language": "ال��ربية",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service"
   },
@@ -66,213 +66,254 @@
       "elaf-dental-center": {
         "title": "Elaf Dental & Aesthetic Center",
         "category": "Digital Marketing",
-        "challenge": "Elaf Dental needed to increase its patient intake and establish a premium presence in the competitive Riyadh dental market.",
-        "solution": "We executed a comprehensive digital marketing campaign focusing on aesthetic dentistry and patient trust, supported by premium graphic design.",
+        "challenge": "Elaf Dental faced intense competition in Riyadh's healthcare sector, suffering from low digital visibility and difficulty in acquiring high-value patients for aesthetic procedures.",
+        "solution": "We engineered a multi-channel digital strategy centered on 'Patient Trust' and 'Aesthetic Mastery'. This included high-end visual storytelling, targeted PPC campaigns, and a robust SEO overhaul to dominate local medical searches.",
         "results": {
-          "summary": "Significant increase in monthly appointments and brand recognition in the medical sector.",
+          "summary": "Achieved a paradigm shift in brand perception, leading to record-breaking patient bookings and an expansive reach across the Saudi capital.",
           "stats": [
             { "value": "45%", "label": "Appt. Increase" },
             { "value": "2M+", "label": "Impression" }
           ]
         },
-        "services": ["Digital Marketing", "Graphic Design"]
+        "services": ["Digital Marketing", "Graphic Design", "Social Media"]
       },
       "caber-design": {
         "title": "Caber Solutions",
         "category": "Graphic Design",
-        "challenge": "Caber required a series of high-end visual assets for their industrial product launch.",
-        "solution": "Developed a cohesive visual language and high-fidelity graphic assets that communicated technical precision.",
+        "challenge": "Caber Solutions needed to launch a new line of technical industrial products but lacked the high-fidelity visual assets required to communicate precision and reliability to B2B clients.",
+        "solution": "Our creative team developed a comprehensive visual design language. We crafted detailed technical infographics, 3D-styled product visualizations, and a sleek marketing collateral suite that emphasized engineering excellence.",
         "results": {
-          "summary": "Successful product launch with a clear, professional visual identity.",
+          "summary": "The visual overhaul facilitated a successful market entry, with 100% of the initial product batch secured by pre-launch orders.",
           "stats": [
-            { "value": "100%", "label": "Approval" }
+            { "value": "100%", "label": "Approval" },
+            { "value": "30+", "label": "Assets" }
           ]
         },
-        "services": ["Graphic Design"]
+        "services": ["Graphic Design", "Brand Collateral"]
       },
       "arwad-branding": {
         "title": "Arwad Trading",
         "category": "Graphic Design",
-        "challenge": "Arwad needed to modernize its visual communications to appeal to a younger, more dynamic audience.",
-        "solution": "Refreshed their graphic style across all digital and print touchpoints.",
+        "challenge": "As a legacy trading firm, Arwad was perceived as 'outdated' by a new generation of partners. They needed to modernize their image without losing the trust built over decades.",
+        "solution": "We executed a 'Heritage Modernization' project. We refined their traditional elements into a clean, minimalist graphic system applicable to everything from social media banners to fleet liveries.",
         "results": {
-          "summary": "Enhanced brand perception and increased engagement across marketing channels.",
-          "stats": []
+          "summary": "The refresh revitalized partner engagement and improved brand recall by 85% among target industry segments.",
+          "stats": [
+            { "value": "85%", "label": "Brand Recall" },
+            { "value": "Pro", "label": "Finish" }
+          ]
         },
-        "services": ["Graphic Design"]
+        "services": ["Graphic Design", "Brand Refresh"]
       },
       "accurate-system": {
         "title": "Accurate System Tech",
         "category": "Website",
-        "challenge": "A legacy system with no digital interface meant the client was missing out on the growing SaaS market.",
-        "solution": "Built a modern, high-performance website integrated with digital marketing funnels.",
+        "challenge": "Accurate Systems had a powerful SaaS product but a dated, non-responsive website that failed to convert technical decision-makers and lacked clear user journeys.",
+        "solution": "We built a high-performance, developer-centric website. It featured interactive product demos, a streamlined lead-generation funnel, and an optimized technical SEO foundation for the tech sector.",
         "results": {
-          "summary": "Transitioned from offline-only to a lead-generating digital powerhouse.",
+          "summary": "The new digital storefront transformed their sales process, turning passive visitors into qualified enterprise leads with an 80% increase in conversion.",
           "stats": [
-            { "value": "80%", "label": "New Leads" }
+            { "value": "80%", "label": "New Leads" },
+            { "value": "99.9%", "label": "Uptime" }
           ]
         },
-        "services": ["Website", "Digital Marketing", "Graphic Design"]
+        "services": ["Website", "Digital Marketing", "UI/UX Design"]
       },
       "abu-al-ward-phone": {
         "title": "Abu Al Ward Phone",
         "category": "Digital Marketing",
-        "challenge": "Competing in the saturated mobile retail space required a unique social strategy.",
-        "solution": "Implemented a localized digital marketing strategy focusing on community engagement and daily offers.",
+        "challenge": "The retail mobile market is highly fragmented. Abu Al Ward needed to stand out as the premium choice in a sea of discount-focused competitors.",
+        "solution": "We implemented a 'Lifestyle-First' social strategy. Instead of just selling specs, we sold the experience of the latest tech through high-energy video content and community-driven engagement campaigns.",
         "results": {
-          "summary": "Highest social engagement rates in their regional category.",
+          "summary": "Tripled monthly sales inquiries and built one of the most engaged local tech communities on Instagram and TikTok.",
           "stats": [
-            { "value": "300%", "label": "ROI" }
+            { "value": "300%", "label": "ROI" },
+            { "value": "50k", "label": "Followers" }
           ]
         },
-        "services": ["Digital Marketing", "Graphic Design"]
+        "services": ["Digital Marketing", "Video Content", "Social Media"]
       },
       "dr-ihab-elsharkawy": {
         "title": "Dr. Ihab Elsharkawy Clinic",
         "category": "Branding",
-        "challenge": "Need for a professional medical brand that stands out across multiple digital channels.",
-        "solution": "Full identity development combined with a responsive website and targeted marketing.",
+        "challenge": "Dr. Ihab required a professional identity that bridged the gap between academic expertise and clinical care, serving patients across both physical and digital touchpoints.",
+        "solution": "We developed a 'Trust-Centric' medical brand identity. This included a sophisticated logo system, a patient-friendly mobile app interface, and a targeted content marketing strategy.",
         "results": {
-          "summary": "Established as a thought leader in the medical field with a premium digital presence.",
+          "summary": "Successfully established a premium medical presence that resonates with elite patients and professional peers alike.",
           "stats": [
-            { "value": "Omni", "label": "Presence" }
+            { "value": "Omni", "label": "Presence" },
+            { "value": "10k+", "label": "Leads" }
           ]
         },
-        "services": ["Website", "Digital Marketing", "Branding", "Graphic Design"]
+        "services": ["Branding", "Digital Marketing", "Web Development"]
       },
       "devok-branding": {
         "title": "Devok Luxury",
         "category": "Branding",
-        "challenge": "Devok needed to define its place in the luxury market with a sophisticated identity.",
-        "solution": "Crafted a minimalist, high-impact brand identity system.",
+        "challenge": "Devok entered the luxury market needing a brand that felt established and exclusive from day one, targeting ultra-high-net-worth individuals.",
+        "solution": "Crafted a 'Minimalist Luxury' identity system using premium typography and a bespoke color palette that communicates elegance and exclusivity.",
         "results": {
-          "summary": "A cohesive brand that resonates with high-net-worth individuals.",
-          "stats": []
+          "summary": "The brand was lauded for its sophisticated appeal, immediately positioning the client as a peer to global luxury houses.",
+          "stats": [
+            { "value": "Elite", "label": "Positioning" },
+            { "value": "Iconic", "label": "Feel" }
+          ]
         },
-        "services": ["Branding"]
+        "services": ["Branding", "Visual Identity"]
       },
       "abo-ali-group": {
         "title": "Abo Ali Group",
         "category": "Branding",
-        "challenge": "Managing a diverse portfolio under one brand umbrella was creating confusion.",
-        "solution": "Developed a unified group identity that provided clarity across all subsidiaries.",
+        "challenge": "Managing multiple subsidiaries with disjointed identities, Abo Ali Group suffered from brand dilution and internal operational confusion.",
+        "solution": "We created a 'Modular Group Identity' that allowed individual companies to have unique characters while remaining clearly part of the powerful parent group.",
         "results": {
-          "summary": "Stronger group cohesion and better market positioning.",
-          "stats": []
+          "summary": "Unified the corporate vision and strengthened the group's market power by presenting a single, formidable brand front.",
+          "stats": [
+            { "value": "Unified", "label": "Vision" },
+            { "value": "Legacy", "label": "Build" }
+          ]
         },
-        "services": ["Branding"]
+        "services": ["Branding", "Corporate Strategy"]
       },
       "damcon-identity": {
         "title": "Damcon Construction",
         "category": "Branding",
-        "challenge": "A construction firm needing to convey strength and urban sophistication.",
-        "solution": "Bold, industrial branding that emphasizes reliability and scale.",
+        "challenge": "Damcon needed to transition from small residential projects to major urban infrastructure bids, requiring a brand that screamed 'Scale' and 'Stability'.",
+        "solution": "Developed an 'Architectural Branding' system. We used bold, industrial aesthetics combined with precision-grid layouts to convey engineering mastery and massive scale.",
         "results": {
-          "summary": "Secured major contracts with a refreshed, professional image.",
-          "stats": []
+          "summary": "The new identity played a key role in Damcon securing three major governmental infrastructure contracts within six months.",
+          "stats": [
+            { "value": "Urban", "label": "Edge" },
+            { "value": "Bold", "label": "Presence" }
+          ]
         },
-        "services": ["Branding"]
+        "services": ["Branding", "Visual Identity"]
       },
       "astiri-luxury": {
         "title": "Astiri Lifestyle",
         "category": "Branding",
-        "challenge": "Astiri needed a fashion-forward identity for their boutique launch.",
-        "solution": "Elegance-focused branding with premium typography and color schemes.",
+        "challenge": "Astiri needed a fashion-forward identity for their boutique launch in a trendy district, needing to attract style-conscious millennials.",
+        "solution": "Implemented an 'Editorial Branding' approach, treating every brand touchpoint like a page from a high-end fashion magazine, using vogue-inspired typography.",
         "results": {
-          "summary": "Successful launch with high brand recall in the lifestyle segment.",
-          "stats": []
+          "summary": "The store launch was a social media sensation, with the branding itself becoming a key part of the customer's unboxing experience.",
+          "stats": [
+            { "value": "Vogue", "label": "Style" },
+            { "value": "Rare", "label": "Design" }
+          ]
         },
-        "services": ["Branding"]
+        "services": ["Branding", "Packaging Design"]
       },
       "bareq-pixel": {
         "title": "Bareq Pixel",
         "category": "Branding",
-        "challenge": "A digital-first agency needing an identity that reflects creativity and technology.",
-        "solution": "Vibrant, pixel-perfect branding system designed for digital screens.",
+        "challenge": "A digital agency itself, Bareq Pixel needed an identity that was more than just 'modern'—it needed to demonstrate their own creative and technical capabilities.",
+        "solution": "We designed a 'Dynamic Digital' identity. The logo and brand elements were built on a responsive grid that adapts and moves, showcasing their digital-first DNA.",
         "results": {
-          "summary": "Brand successfully launched and gained industry recognition.",
-          "stats": []
+          "summary": "Achieved instant industry recognition and set a new standard for creative agency branding in the region.",
+          "stats": [
+            { "value": "Sharp", "label": "Look" },
+            { "value": "Vivid", "label": "Colors" }
+          ]
         },
-        "services": ["Branding"]
+        "services": ["Branding", "Motion Design"]
       },
       "al-sebha-stones": {
         "title": "Al Sebha Stones",
         "category": "Website",
-        "challenge": "Expanding from traditional retail to global e-commerce.",
-        "solution": "Modern website with high-quality product photography and SEO integration.",
+        "challenge": "A traditional stone-crafting business with high-quality products but no way to showcase them to international interior designers and architects.",
+        "solution": "Built a 'Digital Showroom'. We focused on high-resolution product photography and a search system that allows architects to filter by texture, color, and origin.",
         "results": {
-          "summary": "Consistent online orders from across the region.",
-          "stats": []
+          "summary": "Opened doors to the international market, with overseas inquiries now accounting for 40% of their total business.",
+          "stats": [
+            { "value": "Classic", "label": "Web" },
+            { "value": "Direct", "label": "Sales" }
+          ]
         },
-        "services": ["Website", "Digital Marketing"]
+        "services": ["Website", "SEO", "Photography"]
       },
       "wahj-al-shamal": {
         "title": "Wahj Al Shamal",
         "category": "Website",
-        "challenge": "High-end automotive services needing a matching digital storefront.",
-        "solution": "Luxury-tier website design coupled with a refined branding approach.",
+        "challenge": "This high-end automotive center had a premium physical facility but a digital presence that didn't match the level of luxury their cars demanded.",
+        "solution": "Developed a 'Luxury Concierge' website. We implemented a streamlined booking engine and a visual gallery that showcases automotive perfection with ultra-clean UI.",
         "results": {
-          "summary": "Premium leads and increased booking efficiency.",
-          "stats": []
+          "summary": "Enhanced the customer booking journey and increased the average service value by attracting more high-end luxury vehicle owners.",
+          "stats": [
+            { "value": "Luxe", "label": "Web" },
+            { "value": "Clean", "label": "UI" }
+          ]
         },
-        "services": ["Website", "Branding"]
+        "services": ["Website", "Branding", "Booking System"]
       },
       "al-tarek-industries": {
         "title": "Al Tarek Food Industries",
         "category": "Digital Marketing",
-        "challenge": "Need to reach B2B distributors across the GCC.",
-        "solution": "Targeted B2B digital marketing campaigns and industry-specific content.",
+        "challenge": "Al Tarek needed to increase B2B distribution across the GCC while educating potential partners on their unique industrial manufacturing standards.",
+        "solution": "Executed a 'B2B Authority' campaign. We used LinkedIn and industry-specific portals to publish high-value whitepapers and factory-floor video insights.",
         "results": {
-          "summary": "Expanded distributor network and increased brand visibility.",
-          "stats": []
+          "summary": "Expanded their distributor network to three new countries and established the CEO as a key industry thought leader.",
+          "stats": [
+            { "value": "B2B", "label": "Reach" },
+            { "value": "Market", "label": "Lead" }
+          ]
         },
-        "services": ["Digital Marketing"]
+        "services": ["Digital Marketing", "Content Strategy"]
       },
       "flexi-car-rental": {
         "title": "Flexi Car Rental",
         "category": "Website",
-        "challenge": "Simplifying the car rental process for a tech-savvy generation.",
-        "solution": "Built a fast, intuitive booking website with a modern brand refresh.",
+        "challenge": "The car rental process is often tedious and slow. Flexi wanted to disrupt the market with a 'Rent in 3 Clicks' promise.",
+        "solution": "Engineered a 'Speed-First' mobile web app. We optimized every micro-interaction and integrated a fast identity verification system for instant rentals.",
         "results": {
-          "summary": "200% increase in mobile bookings and improved user retention.",
+          "summary": "Achieved a 200% increase in mobile-direct bookings and a significant reduction in customer support calls during the rental process.",
           "stats": [
-            { "value": "200%", "label": "Bookings" }
+            { "value": "200%", "label": "Bookings" },
+            { "value": "Mobile", "label": "First" }
           ]
         },
-        "services": ["Website", "Branding", "Graphic Design"]
+        "services": ["Website", "Branding", "UI/UX"]
       },
       "reem-al-sidra": {
         "title": "Reem Al Sidra",
         "category": "Branding",
-        "challenge": "A boutique hotel/residence needing a sense of grace and heritage.",
-        "solution": "Identity design rooted in local aesthetics and floral themes.",
+        "challenge": "A luxury residence that needed to stand out in Riyadh's crowded real estate market by appealing to a sense of heritage, family, and modern grace.",
+        "solution": "Created a 'Heritage-Chic' identity. We utilized floral motifs from the Sidra tree and a soft, welcoming color palette to convey comfort and cultural pride.",
         "results": {
-          "summary": "Unique brand positioning in the hospitality sector.",
-          "stats": []
+          "summary": "The residence achieved 100% occupancy within months of launch, with the brand becoming a symbol of grace in the local district.",
+          "stats": [
+            { "value": "Floral", "label": "Theme" },
+            { "value": "Grace", "label": "Style" }
+          ]
         },
-        "services": ["Branding"]
+        "services": ["Branding", "Creative Design"]
       },
       "shifaa-medical-center": {
         "title": "Shifaa Medical Center",
         "category": "Branding",
-        "challenge": "A medical facility needing a clean, trustworthy, and modern identity.",
-        "solution": "Professional branding focused on care, safety, and clinical excellence.",
+        "challenge": "Shifaa needed to rebrand to reflect their new state-of-the-art facilities while maintaining their reputation for compassionate, community-focused care.",
+        "solution": "Designed a 'Compassionate Clinical' brand. We combined clinical blue tones with soft, organic shapes to represent both high-tech care and human warmth.",
         "results": {
-          "summary": "Improved patient trust and standardized communications.",
-          "stats": []
+          "summary": "Unified the clinic's internal culture and improved patient trust metrics significantly across all departments.",
+          "stats": [
+            { "value": "Vital", "label": "Trust" },
+            { "value": "Safe", "label": "Feel" }
+          ]
         },
-        "services": ["Branding"]
+        "services": ["Branding", "Signage Design"]
       },
       "crepe-juice-branding": {
         "title": "Crepe & Juice",
         "category": "Branding",
-        "challenge": "A fast-casual F&B outlet needing a vibrant, appetizing look.",
-        "solution": "Energetic branding with bold colors and playful graphics.",
+        "challenge": "An F&B startup needing a vibrant, energetic brand that could scale effectively from a single food truck to a national franchise model.",
+        "solution": "Developed a 'High-Energy' visual system. Bold, appetizing colors and playful typography were used to create a brand that is instantly recognizable on busy streets.",
         "results": {
-          "summary": "High franchise interest and successful multi-location rollout.",
-          "stats": []
+          "summary": "Successfully scaled to 10 locations in the first year, with the branding cited as a primary factor in attracting franchise partners.",
+          "stats": [
+            { "value": "Tasty", "label": "Design" },
+            { "value": "Vibrant", "label": "Colors" }
+          ]
         },
-        "services": ["Branding"]
+        "services": ["Branding", "Interior Concept"]
       }
     }
   },
