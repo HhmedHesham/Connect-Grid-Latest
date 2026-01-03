@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
 import { Breadcrumbs } from '@/components/shared/Breadcrumbs';
 import { CASE_STUDIES_DETAILS } from '@/constants';
 import { Seo } from '@/components/shared/Seo';
@@ -19,10 +20,10 @@ export function CaseStudyDetailPage() {
   const relatedProjects = Object.entries(CASE_STUDIES_DETAILS)
     .filter(([s]) => s !== slug)
     .slice(0, 3)
-    .map(([s, d]) => ({ 
-      slug: s, 
-      ...d, 
-      translated: t(`caseStudies.details.${s}`, { returnObjects: true }) as any 
+    .map(([s, d]) => ({
+      slug: s,
+      ...d,
+      translated: t(`caseStudies.details.${s}`, { returnObjects: true }) as any
     }));
   const breadcrumbItems = [
     { label: t('breadcrumbs.home'), href: '/' },
@@ -60,7 +61,7 @@ export function CaseStudyDetailPage() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-16">
           {/* Main Content */}
           <div className="lg:col-span-2 space-y-20">
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -68,7 +69,7 @@ export function CaseStudyDetailPage() {
             >
               <img src={caseStudyStatic.image} alt={caseStudy.title} className="w-full h-full object-cover" />
             </motion.div>
-            <motion.section 
+            <motion.section
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -82,7 +83,7 @@ export function CaseStudyDetailPage() {
                 {caseStudy.challenge}
               </p>
             </motion.section>
-            <motion.section 
+            <motion.section
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}

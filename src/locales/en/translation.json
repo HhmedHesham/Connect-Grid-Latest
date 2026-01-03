@@ -9,9 +9,15 @@
     "careers": "Careers",
     "contact": "Contact",
     "letsTalk": "Let's Talk",
-    "language": "العربي��",
+    "language": "العربية",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service"
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "services": "Services",
+    "caseStudies": "Case Studies",
+    "blog": "Blog"
   },
   "hero": {
     "title": "Driving Growth Through Digital Excellence",
@@ -39,6 +45,14 @@
       "analyticsreporting": "Analytics & Reporting",
       "conversionrateoptimization": "Conversion Rate Optimization"
     }
+  },
+  "blog": {
+    "title": "Our Blog",
+    "subtitle": "Insights, trends, and strategies from the world of digital marketing.",
+    "by": "By",
+    "readMore": "Read More",
+    "readTime": "min read",
+    "share": "Share this post"
   },
   "caseStudies": {
     "listTitle": "Our Success Stories",
