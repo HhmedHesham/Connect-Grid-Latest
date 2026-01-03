@@ -1,5 +1,5 @@
-import { Link } from 'react-router-dom';
-import { NavHashLink } from 'react-router-hash-link';
+import { Link, useLocation } from 'react-router-dom';
+import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import { Linkedin, Facebook, Instagram, Twitter } from 'lucide-react';
@@ -7,7 +7,24 @@ import { Logo } from '@/components/Logo';
 import { NAV_LINKS, SOCIAL_LINKS, CONTACT_DETAILS } from '@/constants';
 export function Footer() {
   const { t } = useTranslation();
+  const location = useLocation();
   const currentYear = new Date().getFullYear();
+
+  const scrollToHash = useCallback((hash: string) => {
+    const element = document.querySelector(hash);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }, []);
+
+  const isActive = (href: string): boolean => {
+    const linkPath = href.split('#')[0];
+    const linkHash = href.split('#')[1];
+    return (
+      location.pathname === linkPath &&
+      (!linkHash || location.hash === `#${linkHash}`)
+    );
+  };
   return (
     <motion.footer
       initial={{ opacity: 0, y: 50 }}
@@ -43,15 +60,27 @@ export function Footer() {
             <ul className="space-y-3">
               {NAV_LINKS.map((link) => {
                 const isHash = link.href.includes('#');
+                const linkActive = isActive(link.href);
+                const handleClick = (e: React.MouseEvent) => {
+                  if (isHash && link.href.split('#')[0] === location.pathname) {
+                    e.preventDefault();
+                    const hash = link.href.split('#')[1];
+                    if (hash) {
+                      scrollToHash(`#${hash}`);
+                    }
+                  }
+                };
+
                 if (isHash) {
                   return (
                     <li key={link.key}>
-                      <NavHashLink 
-                        to={link.href} 
-                        className={({ isActive }) => `text-sm text-muted-foreground hover:text-primary transition-colors ${isActive ? 'text-primary font-bold' : ''}`}
+                      <Link
+                        to={link.href}
+                        onClick={handleClick}
+                        className={`text-sm text-muted-foreground hover:text-primary transition-colors ${linkActive ? 'text-primary font-bold' : ''}`}
                       >
                         {t(`nav.${link.key}`)}
-                      </NavHashLink>
+                      </Link>
                     </li>
                   );
                 }
