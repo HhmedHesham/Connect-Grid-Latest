@@ -60,24 +60,194 @@ export const TESTIMONIAL_AVATARS = [
 ];
 export const PORTFOLIO_ITEMS = [
   {
-    title: "E-commerce SEO Overhaul",
-    category: "SEO & Content Marketing",
-    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop",
-    link: "/case-studies/ecommerce-seo-overhaul",
+    slug: "elaf-dental-center",
+    title: "Elaf Dental & Aesthetic Center",
+    category: "Digital Marketing",
+    image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2070&auto=format&fit=crop",
+    link: "/case-studies/elaf-dental-center",
   },
   {
-    title: "B2B Social Media Campaign",
-    category: "Social Media Management",
-    image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=1974&auto=format&fit=crop",
-    link: "/case-studies/b2b-social-media-campaign",
+    slug: "accurate-system",
+    title: "Accurate System Tech",
+    category: "Website",
+    image: "https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2070&auto=format&fit=crop",
+    link: "/case-studies/accurate-system",
   },
   {
-    title: "Brand Identity for a Startup",
-    category: "Branding & Web Design",
-    image: "https://images.unsplash.com/photo-1559028006-44a3a5f031d8?q=80&w=1935&auto=format&fit=crop",
-    link: "/case-studies/brand-identity-for-startup",
+    slug: "dr-ihab-elsharkawy",
+    title: "Dr. Ihab Elsharkawy Clinic",
+    category: "Branding",
+    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop",
+    link: "/case-studies/dr-ihab-elsharkawy",
+  },
+  {
+    slug: "shifaa-medical-center",
+    title: "Shifaa Medical Center",
+    category: "Branding",
+    image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=2053&auto=format&fit=crop",
+    link: "/case-studies/shifaa-medical-center",
+  },
+  {
+    slug: "crepe-juice-branding",
+    title: "Crepe & Juice",
+    category: "Branding",
+    image: "https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=2070&auto=format&fit=crop",
+    link: "/case-studies/crepe-juice-branding",
+  },
+  {
+    slug: "flexi-car-rental",
+    title: "Flexi Car Rental",
+    category: "Website",
+    image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=80&w=2070&auto=format&fit=crop",
+    link: "/case-studies/flexi-car-rental",
   },
 ];
+export const CASE_STUDIES_DETAILS = {
+  'elaf-dental-center': {
+    image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2070&auto=format&fit=crop",
+    staticStats: [
+      { value: "45%", label: "Patient Growth" },
+      { value: "2M+", label: "Social Reach" },
+      { value: "15%", label: "Conv. Rate" }
+    ]
+  },
+  'caber-design': {
+    image: "https://images.unsplash.com/photo-1572044162444-ad60f128bde2?q=80&w=2070&auto=format&fit=crop",
+    staticStats: [
+      { value: "100%", label: "Satisfaction" },
+      { value: "30+", label: "Assets" },
+      { value: "2x", label: "Speed" }
+    ]
+  },
+  'arwad-branding': {
+    image: "https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=2071&auto=format&fit=crop",
+    staticStats: [
+      { value: "New", label: "Identity" },
+      { value: "85%", label: "Recall" },
+      { value: "Pro", label: "Finish" }
+    ]
+  },
+  'accurate-system': {
+    image: "https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2070&auto=format&fit=crop",
+    staticStats: [
+      { value: "80%", label: "Lead Gen" },
+      { value: "99.9%", label: "Uptime" },
+      { value: "Fast", label: "Load" }
+    ]
+  },
+  'abu-al-ward-phone': {
+    image: "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=2070&auto=format&fit=crop",
+    staticStats: [
+      { value: "300%", label: "Inquiries" },
+      { value: "50k", label: "Followers" },
+      { value: "Top", label: "Share" }
+    ]
+  },
+  'dr-ihab-elsharkawy': {
+    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop",
+    staticStats: [
+      { value: "Omni", label: "Presence" },
+      { value: "10k+", label: "Leads" },
+      { value: "Modern", label: "Brand" }
+    ]
+  },
+  'devok-branding': {
+    image: "https://images.unsplash.com/photo-1603302576837-37561b2e2302?q=80&w=2068&auto=format&fit=crop",
+    staticStats: [
+      { value: "Iconic", label: "Design" },
+      { value: "Solid", label: "Foundation" },
+      { value: "Elite", label: "Feel" }
+    ]
+  },
+  'abo-ali-group': {
+    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop",
+    staticStats: [
+      { value: "Unified", label: "Identity" },
+      { value: "Legacy", label: "Build" },
+      { value: "Trust", label: "Up" }
+    ]
+  },
+  'damcon-identity': {
+    image: "https://images.unsplash.com/photo-1503387762-592dea58ef21?q=80&w=2031&auto=format&fit=crop",
+    staticStats: [
+      { value: "Bold", label: "Presence" },
+      { value: "Strong", label: "Vibe" },
+      { value: "Urban", label: "Edge" }
+    ]
+  },
+  'astiri-luxury': {
+    image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2070&auto=format&fit=crop",
+    staticStats: [
+      { value: "Premium", label: "Appeal" },
+      { value: "Vogue", label: "Style" },
+      { value: "Rare", label: "Design" }
+    ]
+  },
+  'bareq-pixel': {
+    image: "https://images.unsplash.com/photo-1614850523296-d8c1af93d400?q=80&w=2070&auto=format&fit=crop",
+    staticStats: [
+      { value: "Digital", label: "First" },
+      { value: "Vivid", label: "Colors" },
+      { value: "Sharp", label: "Look" }
+    ]
+  },
+  'al-sebha-stones': {
+    image: "https://images.unsplash.com/photo-1544411047-c491e34a2450?q=80&w=2070&auto=format&fit=crop",
+    staticStats: [
+      { value: "Classic", label: "Web" },
+      { value: "Direct", label: "Sales" },
+      { value: "Legacy", label: "Site" }
+    ]
+  },
+  'wahj-al-shamal': {
+    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=2083&auto=format&fit=crop",
+    staticStats: [
+      { value: "Luxe", label: "Web" },
+      { value: "High", label: "Class" },
+      { value: "Clean", label: "UI" }
+    ]
+  },
+  'al-tarek-industries': {
+    image: "https://images.unsplash.com/photo-1518063319789-7217e6706b04?q=80&w=2070&auto=format&fit=crop",
+    staticStats: [
+      { value: "B2B", label: "Reach" },
+      { value: "Steady", label: "Growth" },
+      { value: "Market", label: "Lead" }
+    ]
+  },
+  'flexi-car-rental': {
+    image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=80&w=2070&auto=format&fit=crop",
+    staticStats: [
+      { value: "Booking+", label: "200%" },
+      { value: "Mobile", label: "First" },
+      { value: "Easy", label: "UX" }
+    ]
+  },
+  'reem-al-sidra': {
+    image: "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=2070&auto=format&fit=crop",
+    staticStats: [
+      { value: "Floral", label: "Theme" },
+      { value: "Grace", label: "Style" },
+      { value: "Fresh", label: "Identity" }
+    ]
+  },
+  'shifaa-medical-center': {
+    image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=2053&auto=format&fit=crop",
+    staticStats: [
+      { value: "Vital", label: "Trust" },
+      { value: "Safe", label: "Feel" },
+      { value: "Clear", label: "Comm" }
+    ]
+  },
+  'crepe-juice-branding': {
+    image: "https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=2070&auto=format&fit=crop",
+    staticStats: [
+      { value: "Tasty", label: "Design" },
+      { value: "Vibrant", label: "Colors" },
+      { value: "Fast", label: "Recall" }
+    ]
+  }
+};
 export const SOCIAL_LINKS = {
   linkedin: "https://www.linkedin.com/company/connect-grid/",
   facebook: "#",
@@ -118,56 +288,6 @@ export const CLIENT_LOGOS = [
   { name: "BuildRight", logo: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop&bg=white" },
   { name: "GourmetKitchen", logo: "https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=2074&auto=format&fit=crop&bg=white" },
 ];
-export const CASE_STUDIES_DETAILS = {
-  'ecommerce-seo-overhaul': {
-    title: "E-commerce SEO Overhaul for InnovateTech",
-    category: "SEO & Content Marketing",
-    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop",
-    challenge: "InnovateTech, a growing e-commerce store for consumer electronics, was struggling with low organic visibility. Despite having great products, they were outranked by larger competitors for crucial keywords, leading to stagnant organic traffic and sales.",
-    solution: "Connect Grid conducted a comprehensive SEO audit, identifying technical issues, content gaps, and backlink opportunities. We implemented a multi-faceted strategy that included: a complete technical SEO fix, a keyword-driven content plan for the blog and product categories, and a targeted link-building campaign to build domain authority.",
-    results: {
-      summary: "The campaign dramatically improved InnovateTech's search engine rankings, leading to a significant and sustainable increase in organic traffic and revenue.",
-      stats: [
-        { value: "120%", label: "Increase in Organic Traffic" },
-        { value: "75%", label: "Increase in Organic Revenue" },
-        { value: "Top 3", label: "Ranking for 50+ Keywords" },
-      ],
-    },
-    services: ['Search Engine Optimization (SEO)', 'Content Marketing', 'Digital Marketing Strategy'],
-  },
-  'b2b-social-media-campaign': {
-    title: "B2B Social Media Campaign for TechSolutions",
-    category: "Social Media Management",
-    image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=1974&auto=format&fit=crop",
-    challenge: "TechSolutions, a B2B software provider, wanted to leverage LinkedIn to generate high-quality leads. Their existing social media presence was inconsistent and failed to engage their target audience of C-level executives and IT managers.",
-    solution: "We developed a sophisticated LinkedIn strategy focused on thought leadership. This involved creating and sharing in-depth articles, case studies, and video content. We also launched a targeted LinkedIn Ads campaign aimed at key decision-makers, using precise audience segmentation and compelling ad copy.",
-    results: {
-      summary: "The campaign successfully positioned TechSolutions as an industry leader on LinkedIn, resulting in a substantial increase in qualified leads and a lower cost-per-acquisition.",
-      stats: [
-        { value: "300%", label: "Increase in LinkedIn Engagement" },
-        { value: "4x", label: "More Marketing Qualified Leads" },
-        { value: "40%", label: "Decrease in Cost-Per-Lead" },
-      ],
-    },
-    services: ['Social Media Management', 'Pay-Per-Click Advertising (PPC)', 'Content Marketing'],
-  },
-  'brand-identity-for-startup': {
-    title: "Brand Identity for EcoGoods Startup",
-    category: "Branding & Web Design",
-    image: "https://images.unsplash.com/photo-1559028006-44a3a5f031d8?q=80&w=1935&auto=format&fit=crop",
-    challenge: "EcoGoods, a new startup offering sustainable home products, needed a brand identity and e-commerce website that would communicate their eco-friendly values and appeal to a conscious consumer base in a crowded market.",
-    solution: "Connect Grid created a complete brand identity, including a logo, color palette, and typography that reflected nature and sustainability. We then designed and developed a user-friendly Shopify website with a clean, minimalist aesthetic, focusing on storytelling and product transparency to build trust with customers.",
-    results: {
-      summary: "The new brand identity and website gave EcoGoods a professional and compelling market presence, contributing to a highly successful launch and strong initial sales.",
-      stats: [
-        { value: "500+", label: "Pre-launch Signups" },
-        { value: "3.5%", label: "E-commerce Conversion Rate" },
-        { value: "25%", label: "Higher Average Order Value" },
-      ],
-    },
-    services: ['Brand Identity & Design', 'Web Design & Development', 'Digital Marketing Strategy'],
-  },
-};
 export const BLOG_POSTS = {
   'the-ultimate-guide-to-seo-in-2024': {
     title: 'The Ultimate Guide to SEO in 2024',

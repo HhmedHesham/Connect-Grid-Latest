@@ -73,19 +73,30 @@ export function Header() {
       )}
       {NAV_LINKS.map((link) => {
         const isHash = link.href.includes('#');
-        const Component = isHash ? NavHashLink : NavLink;
+        if (isHash) {
+          return (
+            <NavHashLink
+              key={link.key}
+              to={link.href}
+              smooth
+              onClick={() => setIsOpen(false)}
+              className={cn(navLinkClasses)}
+            >
+              {t(`nav.${link.key}`)}
+            </NavHashLink>
+          );
+        }
         return (
-          <Component
+          <NavLink
             key={link.key}
             to={link.href}
-            smooth
             onClick={() => setIsOpen(false)}
-            className={({ isActive }: { isActive: boolean }) => 
-              cn(navLinkClasses, isActive && !isHash && activeNavLinkClasses)
+            className={({ isActive }) =>
+              cn(navLinkClasses, isActive && activeNavLinkClasses)
             }
           >
             {t(`nav.${link.key}`)}
-          </Component>
+          </NavLink>
         );
       })}
     </>
