@@ -91,9 +91,17 @@
     ]
   },
   "portfolio": {
-    "title": "Related Projects"
+    "title": "Related Projects",
+    "subtitle": "Explore our portfolio of successful projects across industries.",
+    "viewCaseStudy": "View Case Study",
+    "viewAll": "View All Case Studies"
   },
   "caseStudies": {
+    "listTitle": "Case Studies",
+    "listSubtitle": "Browse through our portfolio of 18+ successful digital transformations, branding excellence, and marketing growth stories.",
+    "filterAll": "All",
+    "noResults": "No case studies found.",
+    "clearFilters": "Clear Filters",
     "challenge": "The Challenge",
     "solution": "Our Solution",
     "results": "Results",
@@ -203,6 +211,36 @@
           {"value": "4.8/5", "label": "Customer Rating"}
         ],
         "services": ["Brand Identity", "Packaging Design", "Social Media", "Content Marketing"]
+      },
+      "arwad-branding": {
+        "title": "Arwad Branding",
+        "category": "Brand Identity",
+        "challenge": "Arwad required a commercial identity reflecting Saudi heritage with a modern touch.",
+        "solution": "Crafted heritage-inspired identity with modern digital applications and comprehensive marketing campaign.",
+        "results": {
+          "summary": "450% sales increase, 75K followers, Best Brand Identity Award 2024."
+        },
+        "stats": [
+          {"value": "450%", "label": "Sales Growth"},
+          {"value": "75K", "label": "Followers"},
+          {"value": "1", "label": "Design Award"}
+        ],
+        "services": ["Brand Identity", "Graphic Design", "Digital Marketing", "Packaging"]
+      },
+      "abu-al-ward-phone": {
+        "title": "Abu Al Ward Phone",
+        "category": "Product Branding",
+        "challenge": "Developing compelling brand identity for new mobile phone entrant in saturated market.",
+        "solution": "Strategic branding including logo, packaging, and multi-channel launch campaign.",
+        "results": {
+          "summary": "200% market penetration growth in first quarter."
+        },
+        "stats": [
+          {"value": "200%", "label": "Market Growth"},
+          {"value": "50K", "label": "Units Sold"},
+          {"value": "4.7/5", "label": "Rating"}
+        ],
+        "services": ["Product Branding", "Packaging Design", "Digital Launch", "Market Research"]
       }
     }
   }
