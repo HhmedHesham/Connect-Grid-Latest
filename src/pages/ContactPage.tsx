@@ -64,7 +64,7 @@ export function ContactPage() {
       "addressCountry": "SA"
     },
     "telephone": "+966504913826",
-    "email": "contact@connect-grid.com",
+    "email": "info@connect-grid.com",
     "url": "https://connectgrid.com/contact"
   };
   return (
@@ -162,7 +162,7 @@ export function ContactPage() {
                     <Mail className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
                     <div>
                       <h3 className="font-semibold">Email</h3>
-                      <a href="mailto:contact@connect-grid.com" className="text-muted-foreground hover:text-primary transition-colors">contact@connect-grid.com</a>
+                      <a href="mailto:info@connect-grid.com" className="text-muted-foreground hover:text-primary transition-colors">info@connect-grid.com</a>
                     </div>
                   </div>
                   <div className="flex items-start gap-4">

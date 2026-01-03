@@ -49,7 +49,7 @@ export function Footer() {
           <div>
             <h3 className="font-semibold text-foreground mb-4">{t('footer.contactInfo')}</h3>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><a href="mailto:contact@connect-grid.com" className="hover:text-primary transition-colors">contact@connect-grid.com</a></li>
+              <li><a href="mailto:info@connect-grid.com" className="hover:text-primary transition-colors">info@connect-grid.com</a></li>
               <li><a href="tel:+966504913826" className="hover:text-primary transition-colors">+966504913826</a></li>
               <li>{t('footer.address')}</li>
             </ul>

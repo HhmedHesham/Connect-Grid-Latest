@@ -29,7 +29,7 @@ export function PrivacyPolicyPage() {
         <h2>5. Security of Your Information</h2>
         <p>We use administrative, technical, and physical security measures to help protect your personal information. While we have taken reasonable steps to secure the personal information you provide to us, please be aware that despite our efforts, no security measures are perfect or impenetrable, and no method of data transmission can be guaranteed against any interception or other type of misuse.</p>
         <h2>6. Contact Us</h2>
-        <p>If you have questions or comments about this Privacy Policy, please contact us at: contact@connect-grid.com</p>
+        <p>If you have questions or comments about this Privacy Policy, please contact us at: info@connect-grid.com</p>
       </LegalPageLayout>
     </>
   );

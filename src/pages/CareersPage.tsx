@@ -50,7 +50,7 @@ export function CareersPage() {
                     </div>
                     <div className="md:text-right">
                       <Button asChild>
-                        <a href="mailto:contact@connect-grid.com">{t('careers.applyNow')}</a>
+                        <a href="mailto:info@connect-grid.com">{t('careers.applyNow')}</a>
                       </Button>
                     </div>
                   </CardHeader>

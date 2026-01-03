@@ -30,7 +30,7 @@ export function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
   const navLinkClasses = "text-sm font-medium transition-colors hover:text-primary";
-  const activeNavLinkClasses = "text-primary";
+  const activeNavLinkClasses = "text-primary font-bold";
   const navItems = (
     <>
       <DropdownMenu>
@@ -71,33 +71,33 @@ export function Header() {
   return (
     <header className={cn(
       "sticky top-0 z-50 w-full transition-all duration-300",
-      isScrolled ? "bg-background/80 backdrop-blur-sm border-b" : "bg-transparent"
+      isScrolled ? "bg-background/90 backdrop-blur-md border-b shadow-sm" : "bg-transparent"
     )}>
-      <div className="container mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="container mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center">
-          <Logo className="h-12 w-auto text-foreground" />
+          <Logo className="h-10 md:h-12 w-auto text-foreground transition-transform hover:scale-105 duration-300" />
         </Link>
-        <nav className="hidden md:flex items-center gap-6">
+        <nav className="hidden md:flex items-center gap-8">
           {navItems}
         </nav>
         <div className="flex items-center gap-2">
-          <Button variant="ghost" size="icon" onClick={toggleTheme} className="hidden md:inline-flex">
+          <Button variant="ghost" size="icon" onClick={toggleTheme} className="hidden md:inline-flex rounded-full">
             {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
           </Button>
-          <Button variant="ghost" onClick={() => changeLanguage(i18n.language === 'en' ? 'ar' : 'en')} className="hidden md:inline-flex text-sm font-medium">
+          <Button variant="ghost" onClick={() => changeLanguage(i18n.language === 'en' ? 'ar' : 'en')} className="hidden md:inline-flex text-sm font-semibold rounded-full px-4">
             {t('nav.language')}
           </Button>
           <a href="https://wa.me/966504913826" target="_blank" rel="noopener noreferrer">
-            <Button variant="ghost" size="icon" className="hidden md:inline-flex text-green-500 hover:text-green-600">
+            <Button variant="ghost" size="icon" className="hidden md:inline-flex text-green-500 hover:text-green-600 rounded-full">
               <MessageSquare className="h-5 w-5" />
             </Button>
           </a>
-          <a href="https://calendly.com/heshama7793/30min" target="_blank" rel="noopener noreferrer" className="hidden lg:block">
-            <Button className="bg-primary hover:bg-primary-dark text-white rounded-full px-6">
+          <a href="https://calendly.com/heshama7793/30min" target="_blank" rel="noopener noreferrer" className="hidden lg:block ml-2">
+            <Button className="bg-primary hover:bg-primary-dark text-white rounded-full px-8 h-11 font-bold shadow-md hover:shadow-lg transition-all">
               {t('nav.letsTalk')}
             </Button>
           </a>
-          <Button variant="ghost" size="icon" className="md:hidden" onClick={() => setIsOpen(!isOpen)}>
+          <Button variant="ghost" size="icon" className="md:hidden rounded-full" onClick={() => setIsOpen(!isOpen)}>
             {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </Button>
         </div>
@@ -105,29 +105,31 @@ export function Header() {
       <AnimatePresence>
         {isOpen && (
           <motion.div
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
-            className="md:hidden bg-background border-t"
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: 'auto' }}
+            exit={{ opacity: 0, height: 0 }}
+            className="md:hidden bg-background border-t overflow-hidden shadow-xl"
           >
-            <div className="flex flex-col space-y-4 p-4">
+            <div className="flex flex-col space-y-4 p-6">
               {navItems}
-              <div className="flex items-center justify-between pt-4 border-t">
-                <div className="flex items-center gap-2">
-                  <Button variant="ghost" size="icon" onClick={toggleTheme}>
-                    {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
-                  </Button>
-                  <Button variant="ghost" onClick={() => changeLanguage(i18n.language === 'en' ? 'ar' : 'en')} className="text-sm font-medium">
-                    {t('nav.language')}
-                  </Button>
+              <div className="flex flex-col gap-4 pt-6 border-t mt-4">
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-4">
+                    <Button variant="outline" size="icon" onClick={toggleTheme} className="rounded-full">
+                      {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+                    </Button>
+                    <Button variant="outline" onClick={() => changeLanguage(i18n.language === 'en' ? 'ar' : 'en')} className="text-sm font-semibold rounded-full">
+                      {t('nav.language')}
+                    </Button>
+                  </div>
                   <a href="https://wa.me/966504913826" target="_blank" rel="noopener noreferrer">
-                    <Button variant="ghost" size="icon" className="text-green-500 hover:text-green-600">
+                    <Button variant="outline" size="icon" className="text-green-500 rounded-full">
                       <MessageSquare className="h-5 w-5" />
                     </Button>
                   </a>
                 </div>
                 <a href="https://calendly.com/heshama7793/30min" target="_blank" rel="noopener noreferrer">
-                  <Button className="bg-primary hover:bg-primary-dark text-white rounded-full px-6">
+                  <Button className="w-full bg-primary hover:bg-primary-dark text-white rounded-full py-6 font-bold text-lg">
                     {t('nav.letsTalk')}
                   </Button>
                 </a>

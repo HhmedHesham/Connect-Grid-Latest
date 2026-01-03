@@ -25,7 +25,7 @@ export function TermsOfServicePage() {
         <h2>5. Governing Law</h2>
         <p>These Terms shall be governed and construed in accordance with the laws of Saudi Arabia, without regard to its conflict of law provisions.</p>
         <h2>6. Contact Us</h2>
-        <p>In order to resolve a complaint regarding the Site or to receive further information regarding use of the Site, please contact us at: contact@connect-grid.com</p>
+        <p>In order to resolve a complaint regarding the Site or to receive further information regarding use of the Site, please contact us at: info@connect-grid.com</p>
       </LegalPageLayout>
     </>
   );
