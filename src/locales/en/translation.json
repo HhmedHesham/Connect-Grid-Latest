@@ -1,4 +1,9 @@
 {
+  "hero": {
+    "title": "Transform Your Business with Data-Driven Digital Marketing",
+    "subtitle": "Connect Grid delivers measurable growth through strategic SEO, PPC, social media management, and innovative web solutions. Partner with Riyadh's leading digital agency.",
+    "cta": "Start Your Free Strategy Session"
+  },
   "nav": {
     "services": "Services",
     "ourWork": "Our Work",
@@ -12,6 +17,18 @@
     "language": "العربية",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service"
+  },
+  "services": {
+    "title": "Our Core Services",
+    "subtitle": "Comprehensive digital solutions designed to accelerate your business growth and maximize ROI",
+    "full": {
+      "digitalmarketingstrategy": "Digital Marketing Strategy",
+      "socialmediamanagement": "Social Media Management",
+      "searchengineoptimization": "Search Engine Optimization (SEO)",
+      "payperclickadvertising": "Pay-Per-Click Advertising (PPC)",
+      "contentmarketing": "Content Marketing",
+      "webdesigndevelopment": "Web Design & Development"
+    }
   },
   "footer": {
     "description": "Connect Grid is a full-service digital marketing agency dedicated to helping businesses grow through data-driven strategies.",
