@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
@@ -13,18 +13,17 @@ import { cn } from '@/lib/utils';
 export function CaseStudiesListPage() {
   const { t } = useTranslation();
   const [activeFilter, setActiveFilter] = useState('All');
-  const categories = [
-    'All',
-    'Branding',
-    'Digital Marketing',
-    'Graphic Design',
-    'Website'
-  ];
+  
   const caseStudies = Object.entries(CASE_STUDIES_DETAILS).map(([slug, data]) => ({
     slug,
     ...data,
     translated: t(`caseStudies.details.${slug}`, { returnObjects: true }) as any
   }));
+
+  const categories = useMemo(() => {
+    const catSet = new Set(caseStudies.map((item) => item.translated?.category).filter(Boolean));
+    return ['All', ...Array.from(catSet).sort()];
+  }, [caseStudies]);
   const filteredStudies = activeFilter === 'All'
     ? caseStudies
     : caseStudies.filter(item => item.translated.category === activeFilter);

@@ -1,6 +1,5 @@
-import { useState, useEffect } from 'react';
-import { Link, NavLink, useLocation } from 'react-router-dom';
-import { NavHashLink } from 'react-router-hash-link';
+import { useState, useEffect, useCallback } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Sun, Moon, ChevronDown, MessageSquare } from 'lucide-react';
@@ -21,6 +20,14 @@ export function Header() {
   const { t, i18n } = useTranslation();
   const { isDark, toggleTheme } = useTheme();
   const location = useLocation();
+
+  const scrollToHash = useCallback((hashHref: string) => {
+    const hash = hashHref.split('#')[1];
+    if (hash) {
+      const element = document.getElementById(hash);
+      element?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }, []);
   const changeLanguage = (lng: string) => {
     i18n.changeLanguage(lng);
   };
@@ -72,32 +79,29 @@ export function Header() {
         </DropdownMenu>
       )}
       {NAV_LINKS.map((link) => {
-        const isHash = link.href.includes('#');
-        if (isHash) {
-          return (
-            <NavHashLink
-              key={link.key}
-              to={link.href}
-              onClick={() => setIsOpen(false)}
-              className={({ isActive }) =>
-                cn(navLinkClasses, isActive ? "text-primary font-bold" : "")
-              }
-            >
-              {t(`nav.${link.key}`)}
-            </NavHashLink>
-          );
-        }
+        const linkPath = link.href.split('#')[0];
+        const linkHash = link.href.includes('#') ? link.href.split('#')[1] : null;
+        const isActive = location.pathname === linkPath && (!linkHash || location.hash === '#' + linkHash);
+        const handleClick = (e: React.MouseEvent) => {
+          setIsOpen(false);
+          if (linkPath === location.pathname && linkHash) {
+            e.preventDefault();
+            scrollToHash(link.href);
+          }
+        };
+
         return (
-          <NavLink
+          <Link
             key={link.key}
             to={link.href}
-            onClick={() => setIsOpen(false)}
-            className={({ isActive }) =>
-              cn(navLinkClasses, isActive ? "text-primary font-bold" : "")
-            }
+            onClick={handleClick}
+            className={cn(
+              navLinkClasses,
+              isActive && "text-primary font-bold"
+            )}
           >
             {t(`nav.${link.key}`)}
-          </NavLink>
+          </Link>
         );
       })}
     </>
