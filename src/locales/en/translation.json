@@ -282,5 +282,36 @@
     "contactInfo": "Contact Info",
     "address": "Saudi Arabia, Riyadh, Olaya",
     "copyright": "© 2025 Connect Grid. All rights reserved."
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Trusted by businesses that demand results.",
+    "items": [
+      {
+        "quote": "Connect Grid transformed our online presence and drove incredible growth for our business.",
+        "name": "Ahmed Khalil",
+        "company": "GrowthTech Co."
+      },
+      {
+        "quote": "Outstanding service and results that exceeded our expectations every time!",
+        "name": "Layla Ahmed",
+        "company": "Innovate Solutions"
+      },
+      {
+        "quote": "Professional team with deep expertise in digital marketing strategies.",
+        "name": "Omar Saleh",
+        "company": "Elite Brands"
+      },
+      {
+        "quote": "From strategy to execution, Connect Grid delivers excellence consistently.",
+        "name": "Fatima Noor",
+        "company": "Digital Dynamics"
+      },
+      {
+        "quote": "The best partner for scaling our business online effectively.",
+        "name": "Khalid Mansour",
+        "company": "Future Ventures"
+      }
+    ]
   }
 }

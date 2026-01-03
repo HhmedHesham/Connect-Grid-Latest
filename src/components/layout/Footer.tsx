@@ -43,12 +43,23 @@ export function Footer() {
             <ul className="space-y-3">
               {NAV_LINKS.map((link) => {
                 const isHash = link.href.includes('#');
-                const Component = isHash ? NavHashLink : Link;
+                if (isHash) {
+                  return (
+                    <li key={link.key}>
+                      <NavHashLink 
+                        to={link.href} 
+                        className={({ isActive }) => `text-sm text-muted-foreground hover:text-primary transition-colors ${isActive ? 'text-primary font-bold' : ''}`}
+                      >
+                        {t(`nav.${link.key}`)}
+                      </NavHashLink>
+                    </li>
+                  );
+                }
                 return (
                   <li key={link.key}>
-                    <Component smooth to={link.href} className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                    <Link to={link.href} className="text-sm text-muted-foreground hover:text-primary transition-colors">
                       {t(`nav.${link.key}`)}
-                    </Component>
+                    </Link>
                   </li>
                 );
               })}

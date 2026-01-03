@@ -78,9 +78,10 @@ export function Header() {
             <NavHashLink
               key={link.key}
               to={link.href}
-              smooth
               onClick={() => setIsOpen(false)}
-              className={cn(navLinkClasses)}
+              className={({ isActive }) =>
+                cn(navLinkClasses, isActive && activeNavLinkClasses)
+              }
             >
               {t(`nav.${link.key}`)}
             </NavHashLink>
