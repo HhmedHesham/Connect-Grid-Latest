@@ -41,5 +41,36 @@
     "services": "Services",
     "blog": "Blog",
     "caseStudies": "Case Studies"
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Trusted by businesses that demand results.",
+    "items": [
+      {
+        "quote": "ConnectGrid transformed our digital presence and drove 300% growth in patient bookings within 6 months!",
+        "name": "Dr. Sarah Al-Mansour",
+        "company": "Elaf Dental Center"
+      },
+      {
+        "quote": "Outstanding branding that elevated our luxury perfume line to new heights.",
+        "name": "Aisha Rahman",
+        "company": "Astiri Luxury"
+      },
+      {
+        "quote": "Their SEO expertise turned our website into a lead generation machine.",
+        "name": "Omar Khalid",
+        "company": "Accurate System"
+      },
+      {
+        "quote": "Creative designs that perfectly captured our brand identity.",
+        "name": "Fatima Ahmed",
+        "company": "Caber Design"
+      },
+      {
+        "quote": "Social media campaigns that exploded our online engagement!",
+        "name": "Khaled Nasser",
+        "company": "Flexi Car Rental"
+      }
+    ]
   }
 }
