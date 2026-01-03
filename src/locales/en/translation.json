@@ -72,5 +72,121 @@
         "company": "Flexi Car Rental"
       }
     ]
+  },
+  "portfolio": {
+    "title": "Related Projects"
+  },
+  "caseStudies": {
+    "challenge": "The Challenge",
+    "solution": "Our Solution",
+    "results": "Results",
+    "servicesProvided": "Services Provided",
+    "details": {
+      "elaf-dental-center": {
+        "title": "Elaf Dental Center",
+        "category": "Digital Marketing",
+        "challenge": "Limited online visibility, low patient bookings, and ineffective digital marketing presence in a competitive healthcare market.",
+        "solution": "Comprehensive digital marketing strategy including SEO, social media management, and targeted PPC campaigns.",
+        "results": {
+          "summary": "Transformed digital presence and drove 300% growth in patient bookings within 6 months!"
+        },
+        "stats": [
+          {"value": "300%", "label": "Booking Growth"},
+          {"value": "12K", "label": "Monthly Visitors"},
+          {"value": "85%", "label": "Conversion Rate"}
+        ],
+        "services": ["SEO", "Social Media", "PPC", "Content Marketing"]
+      },
+      "accurate-system": {
+        "title": "Accurate System",
+        "category": "Website/SEO",
+        "challenge": "Poor website performance, low search rankings, and insufficient lead generation from organic traffic.",
+        "solution": "Complete website redesign with technical SEO optimization and content strategy overhaul.",
+        "results": {
+          "summary": "Turned website into a lead generation machine through expert SEO."
+        },
+        "stats": [
+          {"value": "450%", "label": "Organic Traffic"},
+          {"value": "127", "label": "New Leads/Month"},
+          {"value": "1st", "label": "Google Ranking"}
+        ],
+        "services": ["SEO", "Web Design", "Content Marketing", "Analytics"]
+      },
+      "caber-design": {
+        "title": "Caber Design",
+        "category": "Design",
+        "challenge": "Inconsistent brand identity across platforms and lack of modern visual appeal.",
+        "solution": "Complete brand identity redesign including logo, website, and marketing materials.",
+        "results": {
+          "summary": "Creative designs that perfectly captured our brand identity."
+        },
+        "stats": [
+          {"value": "67%", "label": "Engagement Increase"},
+          {"value": "200K", "label": "Brand Impressions"},
+          {"value": "95%", "label": "Client Satisfaction"}
+        ],
+        "services": ["Brand Identity", "Web Design", "UI/UX Design", "Graphics"]
+      },
+      "flexi-car-rental": {
+        "title": "Flexi Car Rental",
+        "category": "Website",
+        "challenge": "Outdated booking platform, poor mobile experience, and low conversion rates.",
+        "solution": "Modern website redesign with integrated booking system and mobile-first approach.",
+        "results": {
+          "summary": "Exploded online engagement through social media and website optimization."
+        },
+        "stats": [
+          {"value": "280%", "label": "Booking Increase"},
+          {"value": "24/7", "label": "Online Bookings"},
+          {"value": "4.9/5", "label": "User Rating"}
+        ],
+        "services": ["Web Design", "Social Media", "Conversion Optimization", "PPC"]
+      },
+      "dr-ihab-elsharkawy": {
+        "title": "Dr. Ihab ElSharkawy",
+        "category": "Branding",
+        "challenge": "Lack of professional brand identity and poor differentiation in competitive medical field.",
+        "solution": "Premium branding package including logo design, brand guidelines, and marketing collateral.",
+        "results": {
+          "summary": "Established premium medical brand positioning across all touchpoints."
+        },
+        "stats": [
+          {"value": "175%", "label": "Patient Inquiries"},
+          {"value": "100%", "label": "Brand Recognition"},
+          {"value": "5x", "label": "Referral Rate"}
+        ],
+        "services": ["Brand Identity", "Logo Design", "Marketing Materials", "Web Design"]
+      },
+      "shifaa-medical-center": {
+        "title": "Shifaa Medical Center",
+        "category": "Branding",
+        "challenge": "Fragmented brand messaging and lack of trust-building visual identity.",
+        "solution": "Comprehensive healthcare branding solution with patient-focused design system.",
+        "results": {
+          "summary": "Built trust and authority through cohesive medical branding."
+        },
+        "stats": [
+          {"value": "240%", "label": "Appointment Growth"},
+          {"value": "92%", "label": "Patient Retention"},
+          {"value": "15K", "label": "Social Followers"}
+        ],
+        "services": ["Brand Identity", "Social Media", "Content Marketing", "Web Design"]
+      },
+      "crepe-juice-branding": {
+        "title": "Crepe Juice Branding",
+        "category": "Branding",
+        "challenge": "No established brand identity for new beverage product launch.",
+        "solution": "Complete product branding including packaging, logo, and launch campaign.",
+        "results": {
+          "summary": "Created irresistible brand identity for premium beverage launch."
+        },
+        "stats": [
+          {"value": "50K", "label": "Units Sold"},
+          {"value": "350%", "label": "Social Engagement"},
+          {"value": "4.8/5", "label": "Customer Rating"}
+        ],
+        "services": ["Brand Identity", "Packaging Design", "Social Media", "Content Marketing"]
+      }
+    }
   }
 }
