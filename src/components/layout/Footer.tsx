@@ -9,14 +9,12 @@ export function Footer() {
   const { t } = useTranslation();
   const location = useLocation();
   const currentYear = new Date().getFullYear();
-
   const scrollToHash = useCallback((hash: string) => {
     const element = document.querySelector(hash);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   }, []);
-
   const isActive = (href: string): boolean => {
     const linkPath = href.split('#')[0];
     const linkHash = href.split('#')[1];
@@ -70,7 +68,6 @@ export function Footer() {
                     }
                   }
                 };
-
                 if (isHash) {
                   return (
                     <li key={link.key}>
@@ -123,7 +120,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-12 pt-8 border-t flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-foreground">
-          <p>{t('footer.copyright').replace('2024', currentYear.toString())}</p>
+          <p>{t('footer.copyright', { year: currentYear })}</p>
           <div className="flex gap-6">
             <Link to="/privacy-policy" className="hover:text-primary">{t('nav.privacyPolicy') || "Privacy Policy"}</Link>
             <Link to="/terms-of-service" className="hover:text-primary">{t('nav.termsOfService') || "Terms of Service"}</Link>

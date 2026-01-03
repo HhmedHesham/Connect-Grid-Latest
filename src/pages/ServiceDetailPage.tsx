@@ -192,8 +192,8 @@ export function ServiceDetailPage() {
                   </ul>
                 </CardContent>
               </Card>
-            </aside>
-          </div>
+            </motion.div>
+          </aside>
         </div>
       </div>
     </>

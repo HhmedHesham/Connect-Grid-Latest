@@ -7,11 +7,10 @@ import { Seo } from '@/components/shared/Seo';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
 type BlogPostKey = keyof typeof BLOG_POSTS;
-interface BlogPost {
+interface BlogPostData {
   title: string;
   author: string;
   date: string;
-  readTime: string;
   excerpt: string;
   content: string[];
 }
@@ -20,7 +19,7 @@ export function BlogPostPage() {
   const location = useLocation();
   const { t } = useTranslation();
   const postStatic = slug ? BLOG_POSTS[slug as BlogPostKey] : undefined;
-  const postData = t(`blog.posts.${slug}`, { returnObjects: true }) as BlogPost;
+  const postData = t(`blog.posts.${slug}`, { returnObjects: true }) as BlogPostData;
   if (!postStatic || typeof postData !== 'object' || !postData.title) {
     return <Navigate to="/blog" replace />;
   }
@@ -46,7 +45,7 @@ export function BlogPostPage() {
         "url": "https://connectgrid.com/logo.png"
       }
     },
-    "datePublished": postData.date,
+    "datePublished": postStatic.date,
     "description": postData.excerpt,
     "mainEntityOfPage": {
       "@type": "WebPage",
@@ -88,11 +87,11 @@ export function BlogPostPage() {
               </div>
               <div className="flex items-center gap-2">
                 <Calendar className="h-4 w-4" />
-                <span>{new Date(postData.date).toLocaleDateString()}</span>
+                <span>{new Date(postStatic.date).toLocaleDateString()}</span>
               </div>
               <div className="flex items-center gap-2">
                 <Clock className="h-4 w-4" />
-                <span>{postData.readTime} {t('blog.readTime')}</span>
+                <span>{postStatic.readTime}</span>
               </div>
             </div>
           </div>
