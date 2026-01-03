@@ -18,7 +18,6 @@ export function CaseStudyDetailPage() {
   if (!caseStudyStatic || typeof caseStudy !== 'object') {
     return <Navigate to="/case-studies" replace />;
   }
-  // Find related projects (other projects excluding current)
   const relatedProjects = Object.entries(CASE_STUDIES_DETAILS)
     .filter(([s]) => s !== slug)
     .slice(0, 3)
@@ -40,7 +39,6 @@ export function CaseStudyDetailPage() {
         description={caseStudy.challenge}
         canonical={`https://connectgrid.com/case-studies/${slug}`}
       />
-      {/* Hero Section */}
       <section className="relative h-[60vh] md:h-[70vh] flex items-center overflow-hidden">
         <motion.div
           initial={{ scale: 1.1 }}
@@ -75,10 +73,8 @@ export function CaseStudyDetailPage() {
           </div>
         </div>
       </section>
-      {/* Main Content Area */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-20">
-          {/* Left Column: Challenge & Solution */}
           <div className="lg:col-span-2 space-y-16">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -117,7 +113,6 @@ export function CaseStudyDetailPage() {
                 </CardContent>
               </Card>
             </motion.div>
-            {/* Displaying Case Study Image Again as a Highlight */}
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -127,7 +122,6 @@ export function CaseStudyDetailPage() {
               <img src={caseStudyStatic.image} alt="Project Highlight" className="w-full h-full object-cover" />
             </motion.div>
           </div>
-          {/* Right Sidebar: Results & Stats */}
           <aside className="lg:col-span-1">
             <div className="sticky top-28 space-y-8">
               <Card className="border-none bg-text-primary dark:bg-card text-white dark:text-foreground rounded-3xl overflow-hidden shadow-glass">
@@ -142,7 +136,7 @@ export function CaseStudyDetailPage() {
                     "{caseStudy.results?.summary}"
                   </p>
                   <div className="grid grid-cols-1 gap-6">
-                    {caseStudyStatic.staticStats?.map((stat: any, idx: number) => (
+                    {caseStudy.stats?.map((stat: any, idx: number) => (
                       <motion.div
                         key={idx}
                         initial={{ opacity: 0, x: 20 }}
@@ -170,7 +164,6 @@ export function CaseStudyDetailPage() {
                   </div>
                 </CardContent>
               </Card>
-              {/* Internal CTA Card */}
               <div className="bg-gradient-primary rounded-3xl p-10 text-white shadow-glow relative overflow-hidden group">
                 <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:scale-125 transition-transform duration-700">
                   <Logo className="h-32 w-auto" />
@@ -193,7 +186,6 @@ export function CaseStudyDetailPage() {
           </aside>
         </div>
       </div>
-      {/* Related Projects Showcase */}
       <section className="bg-muted/50 dark:bg-background/50 py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between mb-12">

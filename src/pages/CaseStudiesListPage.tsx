@@ -41,7 +41,6 @@ export function CaseStudiesListPage() {
       />
       <section className="py-12 md:py-16 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Filter Bar */}
           <div className="flex flex-wrap justify-center gap-3 mb-16">
             {categories.map((cat) => (
               <Button
@@ -50,8 +49,8 @@ export function CaseStudiesListPage() {
                 onClick={() => setActiveFilter(cat)}
                 className={cn(
                   "rounded-full px-8 h-11 transition-all duration-300 font-bold",
-                  activeFilter === cat 
-                    ? "bg-primary text-white shadow-lg shadow-primary/20" 
+                  activeFilter === cat
+                    ? "bg-primary text-white shadow-lg shadow-primary/20"
                     : "hover:border-primary/50 text-muted-foreground hover:text-primary"
                 )}
               >
@@ -59,7 +58,6 @@ export function CaseStudiesListPage() {
               </Button>
             ))}
           </div>
-          {/* Grid */}
           <motion.div
             layout
             className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
@@ -83,7 +81,6 @@ export function CaseStudiesListPage() {
                           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                         />
                         <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500" />
-                        {/* Category Badge - Synced with Homepage PortfolioSection */}
                         <div className="absolute top-4 left-4 rtl:right-4 rtl:left-auto">
                           <div className="px-3 py-1 bg-white/90 backdrop-blur text-[10px] uppercase tracking-widest font-black text-primary rounded-full">
                             {item.translated.category}
@@ -99,11 +96,11 @@ export function CaseStudiesListPage() {
                         </p>
                         <div className="mt-auto pt-6 border-t flex items-center justify-between">
                           <Link to={`/case-studies/${item.slug}`} className="w-full">
-                            <Button 
-                              variant="ghost" 
+                            <Button
+                              variant="ghost"
                               className="w-full justify-between p-0 h-auto font-bold text-primary hover:bg-transparent group-hover:gap-4 transition-all"
                             >
-                              {t('portfolio.viewCaseStudy')} 
+                              {t('portfolio.viewCaseStudy')}
                               <ArrowRight className="ml-2 h-5 w-5 rtl:mr-2 rtl:ml-0 transition-transform group-hover:translate-x-2 rtl:rotate-180 rtl:group-hover:-translate-x-2" />
                             </Button>
                           </Link>
@@ -117,13 +114,13 @@ export function CaseStudiesListPage() {
           </motion.div>
           {filteredStudies.length === 0 && (
             <div className="text-center py-20">
-              <p className="text-muted-foreground text-lg">No case studies found for this category.</p>
-              <Button 
-                variant="link" 
+              <p className="text-muted-foreground text-lg">{t('caseStudies.noResults')}</p>
+              <Button
+                variant="link"
                 onClick={() => setActiveFilter('All')}
                 className="mt-2 text-primary font-bold"
               >
-                Clear Filters
+                {t('caseStudies.clearFilters')}
               </Button>
             </div>
           )}

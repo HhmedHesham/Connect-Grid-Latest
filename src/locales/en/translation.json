@@ -182,6 +182,7 @@
     "formMessage": "Message",
     "formSubmit": "Send Message",
     "infoTitle": "Contact Information",
+    "followUs": "Follow Us",
     "successMessage": "Thank you! Your message has been sent successfully. We will get back to you soon.",
     "errorMessage": "Sorry, something went wrong. Please try again or contact us via phone."
   },
@@ -220,7 +221,292 @@
     "solution": "The Solution",
     "results": "The Results",
     "servicesProvided": "Services Provided",
-    "filterAll": "All Projects"
+    "filterAll": "All Projects",
+    "noResults": "No case studies found for this category.",
+    "clearFilters": "Clear Filters",
+    "details": {
+      "elaf-dental-center": {
+        "title": "Elaf Dental Center Digital Growth Campaign",
+        "category": "Digital Marketing",
+        "challenge": "Elaf Dental Center struggled with low online visibility and patient acquisition in a competitive local market.",
+        "solution": "We implemented a comprehensive SEO strategy combined with targeted social media campaigns and Google Ads to drive qualified leads.",
+        "services": ["SEO", "Social Media", "PPC"],
+        "results": {
+          "summary": "300% increase in monthly patient bookings within 6 months."
+        },
+        "stats": [
+          { "value": "45%", "label": "Patient Growth" },
+          { "value": "2M+", "label": "Social Reach" },
+          { "value": "15%", "label": "Conv. Rate" }
+        ]
+      },
+      "caber-design": {
+        "title": "Caber Design Brand Identity System",
+        "category": "Branding",
+        "challenge": "Caber Design needed a cohesive visual identity to stand out in the creative industry.",
+        "solution": "Developed a complete brand identity package including logo, color palette, typography, and brand guidelines.",
+        "services": ["Brand Identity & Design", "Graphic Design"],
+        "results": {
+          "summary": "Established strong brand recognition across all client touchpoints."
+        },
+        "stats": [
+          { "value": "100%", "label": "Satisfaction" },
+          { "value": "30+", "label": "Assets" },
+          { "value": "2x", "label": "Speed" }
+        ]
+      },
+      "arwad-branding": {
+        "title": "Arwad Complete Branding Solution",
+        "category": "Branding",
+        "challenge": "Arwad lacked a professional brand presence that reflected their premium product quality.",
+        "solution": "Created a sophisticated branding system with logo design, packaging, and marketing collateral.",
+        "services": ["Branding", "Graphic Design"],
+        "results": {
+          "summary": "50% increase in perceived brand value and premium positioning."
+        },
+        "stats": [
+          { "value": "New", "label": "Identity" },
+          { "value": "85%", "label": "Recall" },
+          { "value": "Pro", "label": "Finish" }
+        ]
+      },
+      "accurate-system": {
+        "title": "Accurate System Corporate Website",
+        "category": "Website",
+        "challenge": "Outdated website was failing to convert visitors into qualified leads.",
+        "solution": "Built a modern, responsive website with integrated CRM and lead capture functionality.",
+        "services": ["Web Design & Development", "SEO"],
+        "results": {
+          "summary": "400% increase in lead generation through optimized user experience."
+        },
+        "stats": [
+          { "value": "80%", "label": "Lead Gen" },
+          { "value": "99.9%", "label": "Uptime" },
+          { "value": "Fast", "label": "Load" }
+        ]
+      },
+      "abu-al-ward-phone": {
+        "title": "Abu Al Ward Phone Marketing Campaign",
+        "category": "Digital Marketing",
+        "challenge": "Local mobile retailer needed to compete with online giants and drive foot traffic.",
+        "solution": "Launched hyper-local social media campaigns with location-based promotions and retargeting.",
+        "services": ["Social Media", "PPC", "Content Marketing"],
+        "results": {
+          "summary": "250% increase in store visits during campaign period."
+        },
+        "stats": [
+          { "value": "300%", "label": "Inquiries" },
+          { "value": "50k", "label": "Followers" },
+          { "value": "Top", "label": "Share" }
+        ]
+      },
+      "dr-ihab-elsharkawy": {
+        "title": "Dr. Ihab Elsharkawy Medical Branding",
+        "category": "Branding",
+        "challenge": "Medical practice needed professional branding to attract high-value patients.",
+        "solution": "Developed premium medical branding including website and marketing materials.",
+        "services": ["Branding", "Web Design"],
+        "results": {
+          "summary": "Established authority positioning in competitive medical market."
+        },
+        "stats": [
+          { "value": "Omni", "label": "Presence" },
+          { "value": "10k+", "label": "Leads" },
+          { "value": "Modern", "label": "Brand" }
+        ]
+      },
+      "devok-branding": {
+        "title": "Devok Tech Startup Branding",
+        "category": "Branding",
+        "challenge": "Tech startup needed modern branding to attract investors and enterprise clients.",
+        "solution": "Created sleek tech-focused branding with investor deck and pitch materials.",
+        "services": ["Branding", "Graphic Design"],
+        "results": {
+          "summary": "Secured $2M in seed funding post-rebranding."
+        },
+        "stats": [
+          { "value": "Iconic", "label": "Design" },
+          { "value": "Solid", "label": "Foundation" },
+          { "value": "Elite", "label": "Feel" }
+        ]
+      },
+      "abo-ali-group": {
+        "title": "Abo Ali Group Corporate Rebranding",
+        "category": "Branding",
+        "challenge": "Large conglomerate needed unified brand identity across diverse business units.",
+        "solution": "Developed master brand system with sub-brand guidelines and implementation.",
+        "services": ["Branding", "Brand Identity"],
+        "results": {
+          "summary": "Unified brand perception across 5 business divisions."
+        },
+        "stats": [
+          { "value": "Unified", "label": "Identity" },
+          { "value": "Legacy", "label": "Build" },
+          { "value": "Trust", "label": "Up" }
+        ]
+      },
+      "damcon-identity": {
+        "title": "Damcon Construction Brand Identity",
+        "category": "Branding",
+        "challenge": "Construction firm needed professional identity for government contracts.",
+        "solution": "Designed industrial-strength branding with proposal templates and safety materials.",
+        "services": ["Branding", "Graphic Design"],
+        "results": {
+          "summary": "Won 3 major government contracts within first year."
+        },
+        "stats": [
+          { "value": "Bold", "label": "Presence" },
+          { "value": "Strong", "label": "Vibe" },
+          { "value": "Urban", "label": "Edge" }
+        ]
+      },
+      "astiri-luxury": {
+        "title": "Astiri Luxury Brand Launch",
+        "category": "Branding",
+        "challenge": "Luxury brand needed sophisticated identity for high-net-worth clientele.",
+        "solution": "Created exclusive branding package with premium materials and digital presence.",
+        "services": ["Branding", "Website"],
+        "results": {
+          "summary": "Positioned as premium luxury brand in target market."
+        },
+        "stats": [
+          { "value": "Premium", "label": "Appeal" },
+          { "value": "Vogue", "label": "Style" },
+          { "value": "Rare", "label": "Design" }
+        ]
+      },
+      "bareq-pixel": {
+        "title": "Bareq Pixel Digital Agency Website",
+        "category": "Website",
+        "challenge": "Creative agency portfolio wasn't converting new business effectively.",
+        "solution": "Redesigned showcase website with case studies and integrated proposal system.",
+        "services": ["Web Design", "SEO"],
+        "results": {
+          "summary": "180% increase in project inquiries from website."
+        },
+        "stats": [
+          { "value": "Digital", "label": "First" },
+          { "value": "Vivid", "label": "Colors" },
+          { "value": "Sharp", "label": "Look" }
+        ]
+      },
+      "al-sebha-stones": {
+        "title": "Al Sebha Stones B2B Marketing",
+        "category": "Digital Marketing",
+        "challenge": "Industrial supplier struggled with digital lead generation.",
+        "solution": "Built B2B-focused website with LinkedIn outreach and content marketing.",
+        "services": ["Website", "Content Marketing", "SEO"],
+        "results": {
+          "summary": "35% increase in qualified B2B leads monthly."
+        },
+        "stats": [
+          { "value": "Classic", "label": "Web" },
+          { "value": "Direct", "label": "Sales" },
+          { "value": "Legacy", "label": "Site" }
+        ]
+      },
+      "wahj-al-shamal": {
+        "title": "Wahj Al Shamal Cultural Branding",
+        "category": "Branding",
+        "challenge": "Cultural organization needed heritage-inspired modern branding.",
+        "solution": "Designed culturally authentic branding blending tradition and modernity.",
+        "services": ["Branding", "Graphic Design"],
+        "results": {
+          "summary": "Successfully bridged cultural heritage with contemporary appeal."
+        },
+        "stats": [
+          { "value": "Luxe", "label": "Web" },
+          { "value": "High", "label": "Class" },
+          { "value": "Clean", "label": "UI" }
+        ]
+      },
+      "al-tarek-industries": {
+        "title": "Al Tarek Industries Manufacturing Site",
+        "category": "Website",
+        "challenge": "Industrial manufacturer needed product catalog and B2B portal.",
+        "solution": "Developed product showcase website with specification sheets and inquiry system.",
+        "services": ["Web Design", "SEO"],
+        "results": {
+          "summary": "Streamlined B2B sales process and inquiry management."
+        },
+        "stats": [
+          { "value": "B2B", "label": "Reach" },
+          { "value": "Steady", "label": "Growth" },
+          { "value": "Market", "label": "Lead" }
+        ]
+      },
+      "flexi-car-rental": {
+        "title": "Flexi Car Rental Booking Platform",
+        "category": "Website",
+        "challenge": "Car rental company needed online booking system to reduce phone inquiries.",
+        "solution": "Built complete booking platform with real-time availability and payment integration.",
+        "services": ["Web Design & Development", "SEO"],
+        "results": {
+          "summary": "60% of bookings now completed online."
+        },
+        "stats": [
+          { "value": "Booking+", "label": "200%" },
+          { "value": "Mobile", "label": "First" },
+          { "value": "Easy", "label": "UX" }
+        ]
+      },
+      "reem-al-sidra": {
+        "title": "Reem Al Sidra Real Estate Marketing",
+        "category": "Digital Marketing",
+        "challenge": "Real estate developer needed to sell luxury properties quickly.",
+        "solution": "Launched targeted digital campaign across social media and Google with virtual tours.",
+        "services": ["Social Media", "PPC", "Content Marketing"],
+        "results": {
+          "summary": "Sold 85% of inventory within 4 months."
+        },
+        "stats": [
+          { "value": "Floral", "label": "Theme" },
+          { "value": "Grace", "label": "Style" },
+          { "value": "Fresh", "label": "Identity" }
+        ]
+      },
+      "shifaa-medical-center": {
+        "title": "Shifaa Medical Center Patient Acquisition",
+        "category": "Digital Marketing",
+        "challenge": "Medical center needed steady patient flow beyond word-of-mouth.",
+        "solution": "Implemented local SEO, Google My Business optimization, and review management.",
+        "services": ["SEO", "Social Media"],
+        "results": {
+          "summary": "Consistent 25% monthly growth in new patients."
+        },
+        "stats": [
+          { "value": "Vital", "label": "Trust" },
+          { "value": "Safe", "label": "Feel" },
+          { "value": "Clear", "label": "Comm" }
+        ]
+      },
+      "crepe-juice-branding": {
+        "title": "Crepe & Juice F&B Branding",
+        "category": "Branding",
+        "challenge": "Food & beverage chain needed playful yet professional branding.",
+        "solution": "Created vibrant food-focused branding with menu design and packaging.",
+        "services": ["Branding", "Graphic Design"],
+        "results": {
+          "summary": "Enhanced customer experience through cohesive visual identity."
+        },
+        "stats": [
+          { "value": "Tasty", "label": "Design" },
+          { "value": "Vibrant", "label": "Colors" },
+          { "value": "Fast", "label": "Recall" }
+        ]
+      }
+    }
+  },
+  "portfolio": {
+    "title": "Our Recent Work",
+    "subtitle": "Explore how we've helped businesses like yours succeed.",
+    "viewCaseStudy": "View Case Study",
+    "viewAll": "Explore All Case Studies"
+  },
+  "cta": {
+    "title": "Ready to Grow Your Business?",
+    "subtitle": "Let's build something great together. Contact us today to discuss your project and see how we can help you achieve your goals.",
+    "button": "Schedule a Call"
   },
   "footer": {
     "description": "Connect Grid is a full-service digital marketing agency dedicated to helping businesses grow.",

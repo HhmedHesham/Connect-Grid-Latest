@@ -1,18 +1,17 @@
 import {
-  BarChart,
-  Megaphone,
-  Paintbrush,
   Search,
-  Settings,
   Users,
   Briefcase,
   Mail,
   PenTool,
-  TrendingUp,
   LayoutGrid,
   Palette,
   LineChart,
   Target,
+  Megaphone,
+  Settings,
+  BarChart,
+  Paintbrush,
 } from 'lucide-react';
 export const CONTACT_DETAILS = {
   email: "info@connect-grid.com",
@@ -102,151 +101,25 @@ export const PORTFOLIO_ITEMS = [
     link: "/case-studies/flexi-car-rental",
   },
 ];
-export const CASE_STUDIES_DETAILS: Record<string, any> = {
-  'elaf-dental-center': {
-    image: "https://i.ibb.co/4g9whMzF/Elaf-Dental-Aesthetic-Center.webp",
-    staticStats: [
-      { value: "45%", label: "Patient Growth" },
-      { value: "2M+", label: "Social Reach" },
-      { value: "15%", label: "Conv. Rate" }
-    ]
-  },
-  'caber-design': {
-    image: "https://i.ibb.co/h190Z86b/Caber.webp",
-    staticStats: [
-      { value: "100%", label: "Satisfaction" },
-      { value: "30+", label: "Assets" },
-      { value: "2x", label: "Speed" }
-    ]
-  },
-  'arwad-branding': {
-    image: "https://i.ibb.co/5XrwjT5F/Arwad.webp",
-    staticStats: [
-      { value: "New", label: "Identity" },
-      { value: "85%", label: "Recall" },
-      { value: "Pro", label: "Finish" }
-    ]
-  },
-  'accurate-system': {
-    image: "https://i.ibb.co/bRB9Cd71/Accurate-Systems.webp",
-    staticStats: [
-      { value: "80%", label: "Lead Gen" },
-      { value: "99.9%", label: "Uptime" },
-      { value: "Fast", label: "Load" }
-    ]
-  },
-  'abu-al-ward-phone': {
-    image: "https://i.ibb.co/XwkHNNK/Abu-elward-Phone.webp",
-    staticStats: [
-      { value: "300%", label: "Inquiries" },
-      { value: "50k", label: "Followers" },
-      { value: "Top", label: "Share" }
-    ]
-  },
-  'dr-ihab-elsharkawy': {
-    image: "https://i.ibb.co/BVb3KMcY/Dr-Ihab-Elsharkawy.webp",
-    staticStats: [
-      { value: "Omni", label: "Presence" },
-      { value: "10k+", label: "Leads" },
-      { value: "Modern", label: "Brand" }
-    ]
-  },
-  'devok-branding': {
-    image: "https://i.ibb.co/hJ3jYSM1/Devok.webp",
-    staticStats: [
-      { value: "Iconic", label: "Design" },
-      { value: "Solid", label: "Foundation" },
-      { value: "Elite", label: "Feel" }
-    ]
-  },
-  'abo-ali-group': {
-    image: "https://i.ibb.co/NgqNZ6k2/Abo-Ali-Group.webp",
-    staticStats: [
-      { value: "Unified", label: "Identity" },
-      { value: "Legacy", label: "Build" },
-      { value: "Trust", label: "Up" }
-    ]
-  },
-  'damcon-identity': {
-    image: "https://i.ibb.co/VcDNV4KQ/Damcon.webp",
-    staticStats: [
-      { value: "Bold", label: "Presence" },
-      { value: "Strong", label: "Vibe" },
-      { value: "Urban", label: "Edge" }
-    ]
-  },
-  'astiri-luxury': {
-    image: "https://i.ibb.co/XkX61btT/Astiri.webp",
-    staticStats: [
-      { value: "Premium", label: "Appeal" },
-      { value: "Vogue", label: "Style" },
-      { value: "Rare", label: "Design" }
-    ]
-  },
-  'bareq-pixel': {
-    image: "https://i.ibb.co/7tKNSWbs/Bareq-Pixel.webp",
-    staticStats: [
-      { value: "Digital", label: "First" },
-      { value: "Vivid", label: "Colors" },
-      { value: "Sharp", label: "Look" }
-    ]
-  },
-  'al-sebha-stones': {
-    image: "https://i.ibb.co/0pWSjBpM/Al-Sebha-Stones.webp",
-    staticStats: [
-      { value: "Classic", label: "Web" },
-      { value: "Direct", label: "Sales" },
-      { value: "Legacy", label: "Site" }
-    ]
-  },
-  'wahj-al-shamal': {
-    image: "https://i.ibb.co/bR130G8J/Wahj-Al-Shamal.webp",
-    staticStats: [
-      { value: "Luxe", label: "Web" },
-      { value: "High", label: "Class" },
-      { value: "Clean", label: "UI" }
-    ]
-  },
-  'al-tarek-industries': {
-    image: "https://i.ibb.co/gb6Qgg0r/Al-Tarek-Food-Industries.webp",
-    staticStats: [
-      { value: "B2B", label: "Reach" },
-      { value: "Steady", label: "Growth" },
-      { value: "Market", label: "Lead" }
-    ]
-  },
-  'flexi-car-rental': {
-    image: "https://i.ibb.co/RpGk4qwg/Flexi-Car.webp",
-    staticStats: [
-      { value: "Booking+", label: "200%" },
-      { value: "Mobile", label: "First" },
-      { value: "Easy", label: "UX" }
-    ]
-  },
-  'reem-al-sidra': {
-    image: "https://i.ibb.co/xS061Kd8/Reem-Al-Sidra.webp",
-    staticStats: [
-      { value: "Floral", label: "Theme" },
-      { value: "Grace", label: "Style" },
-      { value: "Fresh", label: "Identity" }
-    ]
-  },
-  'shifaa-medical-center': {
-    image: "https://i.ibb.co/svjkDR4V/Shifaa-Medical-Center.webp",
-    staticStats: [
-      { value: "Vital", label: "Trust" },
-      { value: "Safe", label: "Feel" },
-      { value: "Clear", label: "Comm" }
-    ]
-  },
-  'crepe-juice-branding': {
-    image: "https://i.ibb.co/HpD08y5M/Crepe-Juice.webp",
-    staticStats: [
-      { value: "Tasty", label: "Design" },
-      { value: "Vibrant", label: "Colors" },
-      { value: "Fast", label: "Recall" }
-    ]
-  }
+export const CASE_STUDIES_DETAILS: Record<string, { image: string }> = {
+  'elaf-dental-center': { image: "https://i.ibb.co/4g9whMzF/Elaf-Dental-Aesthetic-Center.webp" },
+  'caber-design': { image: "https://i.ibb.co/h190Z86b/Caber.webp" },
+  'arwad-branding': { image: "https://i.ibb.co/5XrwjT5F/Arwad.webp" },
+  'accurate-system': { image: "https://i.ibb.co/bRB9Cd71/Accurate-Systems.webp" },
+  'abu-al-ward-phone': { image: "https://i.ibb.co/XwkHNNK/Abu-elward-Phone.webp" },
+  'dr-ihab-elsharkawy': { image: "https://i.ibb.co/BVb3KMcY/Dr-Ihab-Elsharkawy.webp" },
+  'devok-branding': { image: "https://i.ibb.co/hJ3jYSM1/Devok.webp" },
+  'abo-ali-group': { image: "https://i.ibb.co/NgqNZ6k2/Abo-Ali-Group.webp" },
+  'damcon-identity': { image: "https://i.ibb.co/VcDNV4KQ/Damcon.webp" },
+  'astiri-luxury': { image: "https://i.ibb.co/XkX61btT/Astiri.webp" },
+  'bareq-pixel': { image: "https://i.ibb.co/7tKNSWbs/Bareq-Pixel.webp" },
+  'al-sebha-stones': { image: "https://i.ibb.co/0pWSjBpM/Al-Sebha-Stones.webp" },
+  'wahj-al-shamal': { image: "https://i.ibb.co/bR130G8J/Wahj-Al-Shamal.webp" },
+  'al-tarek-industries': { image: "https://i.ibb.co/gb6Qgg0r/Al-Tarek-Food-Industries.webp" },
+  'flexi-car-rental': { image: "https://i.ibb.co/RpGk4qwg/Flexi-Car.webp" },
+  'reem-al-sidra': { image: "https://i.ibb.co/xS061Kd8/Reem-Al-Sidra.webp" },
+  'shifaa-medical-center': { image: "https://i.ibb.co/svjkDR4V/Shifaa-Medical-Center.webp" },
+  'crepe-juice-branding': { image: "https://i.ibb.co/HpD08y5M/Crepe-Juice.webp" }
 };
 export const SOCIAL_LINKS = {
   linkedin: "https://www.linkedin.com/company/connect-grid/",

@@ -37,10 +37,10 @@ export function PortfolioSection() {
               <Card className="overflow-hidden group h-full flex flex-col border-none shadow-soft hover:shadow-glow-lg transition-all duration-500 rounded-2xl">
                 <CardContent className="p-0 flex flex-col h-full">
                   <div className="relative aspect-[4/3] overflow-hidden">
-                    <img 
-                      src={item.image} 
-                      alt={item.title} 
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
+                    <img
+                      src={item.image}
+                      alt={item.title}
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                     />
                     <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500" />
                     <div className="absolute top-4 left-4 rtl:right-4 rtl:left-auto">
@@ -55,11 +55,11 @@ export function PortfolioSection() {
                     </h3>
                     <div className="mt-auto pt-6 border-t flex items-center justify-between">
                       <Link to={item.link} className="flex-1">
-                        <Button 
-                          variant="ghost" 
+                        <Button
+                          variant="ghost"
                           className="w-full justify-between p-0 h-auto font-bold text-primary hover:bg-transparent group-hover:gap-4 transition-all"
                         >
-                          {t('portfolio.viewCaseStudy')} 
+                          {t('portfolio.viewCaseStudy')}
                           <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-2 rtl:rotate-180 rtl:group-hover:-translate-x-2" />
                         </Button>
                       </Link>
@@ -73,7 +73,7 @@ export function PortfolioSection() {
         <div className="mt-20 text-center">
           <Link to="/case-studies">
             <Button variant="outline" size="lg" className="rounded-full px-12 border-primary text-primary hover:bg-primary hover:text-white transition-all duration-300 font-bold">
-              Explore All Case Studies
+              {t('portfolio.viewAll')}
             </Button>
           </Link>
         </div>

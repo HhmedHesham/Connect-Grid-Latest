@@ -195,7 +195,7 @@ export function ContactPage() {
                 </Card>
               </div>
               <div className="pt-4">
-                <h3 className="font-bold text-foreground mb-4 uppercase tracking-wider text-xs">Follow Us</h3>
+                <h3 className="font-bold text-foreground mb-4 uppercase tracking-wider text-xs">{t('contact.followUs')}</h3>
                 <div className="flex space-x-4 rtl:space-x-reverse">
                   <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all"><Linkedin className="h-5 w-5" /></a>
                   <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" className="bg-muted p-3 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all"><Facebook className="h-5 w-5" /></a>
