@@ -32,14 +32,6 @@ export function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
   const navLinkClasses = "text-sm font-medium transition-colors hover:text-primary";
-  const activeNavLinkClasses = "text-primary font-bold";
-  const getIsActive = (href: string) => {
-    if (href.includes('#')) {
-      const [path, hash] = href.split('#');
-      return location.pathname === path && location.hash === `#${hash}`;
-    }
-    return location.pathname === href;
-  };
   const navItems = (isMobile = false) => (
     <>
       {isMobile ? (
@@ -81,15 +73,15 @@ export function Header() {
       )}
       {NAV_LINKS.map((link) => {
         const isHash = link.href.includes('#');
-        const active = getIsActive(link.href);
         if (isHash) {
           return (
             <NavHashLink
               key={link.key}
               to={link.href}
-              smooth
               onClick={() => setIsOpen(false)}
-              className={cn(navLinkClasses, active && activeNavLinkClasses)}
+              className={({ isActive }) =>
+                cn(navLinkClasses, isActive ? "text-primary font-bold" : "")
+              }
             >
               {t(`nav.${link.key}`)}
             </NavHashLink>
@@ -100,7 +92,9 @@ export function Header() {
             key={link.key}
             to={link.href}
             onClick={() => setIsOpen(false)}
-            className={cn(navLinkClasses, active && activeNavLinkClasses)}
+            className={({ isActive }) =>
+              cn(navLinkClasses, isActive ? "text-primary font-bold" : "")
+            }
           >
             {t(`nav.${link.key}`)}
           </NavLink>

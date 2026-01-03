@@ -12,13 +12,14 @@
     "language": "English"
   },
   "hero": {
-    "title": "نقود النمو من ��لال التميز الرقمي",
+    "title": "نقود النمو من خلال التميز الرقمي",
     "subtitle": "كونكت جريد هي شريكك الاستراتيجي في عالم التسويق الرقمي. نصنع حلولاً تسويقية قائمة على البيانات تحقق نتائج قابلة للقياس وتسرع نمو أعمالك.",
-    "cta": "احصل على استشارة مج��نية"
+    "cta": "احصل على استشارة مجانية"
   },
   "services": {
     "title": "خدماتنا",
     "subtitle": "حلول شاملة للارتقاء بعلامتك التجارية.",
+    "learnMore": "تعرف على المزيد",
     "grid": {
       "digitalStrategy": "استراتيجية التسويق الرقمي",
       "socialMedia": "إدارة وسائل التواصل الاجتماعي",
@@ -28,13 +29,208 @@
       "webDesign": "تصميم وتطوير المواقع"
     }
   },
+  "caseStudies": {
+    "listTitle": "دراسات الحالة",
+    "listSubtitle": "استكشف محفظتنا من المشاريع الناجحة عبر مختلف الصناعات.",
+    "filterAll": "الكل",
+    "challenge": "التحدي",
+    "solution": "الحل",
+    "results": "النتائج الرئيسية",
+    "servicesProvided": "الخدمات المقدمة",
+    "details": {
+        "elaf-dental-center": {
+          "title": "حملة نمو إلاف للعيادة السنية",
+          "category": "Digital Marketing",
+          "challenge": "عيادة إلاف السنية كانت تواجه صعوبة في جذب عملاء جدد رقمياً رغم جودة خدماتها العالية.",
+          "solution": "أعدنا تصميم الهوية البصرية وبنينا موقعاً حديثاً مع حملة تسويق شاملة عبر وسائل التواصل.",
+          "services": ["Digital Marketing", "Social Media", "SEO"],
+          "results": {
+            "summary": "زيادة الحجوزات 340% ونمو المتابعين 280% خلال 6 أشهر فقط."
+          }
+        },
+        "caber-design": {
+          "title": "تصميم كابر للأثاث الفاخر",
+          "category": "Branding",
+          "challenge": "علامة أثاث فاخرة تحتاج هوية بصرية تعبر عن الرقي والجودة العالية.",
+          "solution": "هوية بصرية كاملة مع شعار مميز ونظام ألوان يعكس الفخامة والأناقة.",
+          "services": ["Branding", "Graphic Design", "Brand Identity"],
+          "results": {
+            "summary": "هوية بصرية قوية جذبت شرائح عملاء جديدة ورفعت قيمة العلامة التجارية."
+          }
+        },
+        "arwad-branding": {
+          "title": "هوية أرواد للمطاعم المتوسطية",
+          "category": "Branding",
+          "challenge": "سلسلة مطاعم بحاجة لتوحيد الهوية عبر فروعها المختلفة.",
+          "solution": "نظام هوية موحد يشمل الشعار، التعبئة، والمواد التسويقية.",
+          "services": ["Branding", "Packaging Design", "Marketing Materials"],
+          "results": {
+            "summary": "زيادة الوعي بالعلامة وتوحيد تجربة العملاء عبر جميع الفروع."
+          }
+        },
+        "accurate-system": {
+          "title": "نظام أكيوريت للحلول التقنية",
+          "category": "Website",
+          "challenge": "شركة تقنية تحتاج موقعاً يعكس خبرتها التقنية ويجذب عملاء B2B.",
+          "solution": "موقع إلكتروني تفاعلي مع عرض تقني متقدم ونظام حجوزات متكامل.",
+          "services": ["Web Design", "Web Development", "UI/UX"],
+          "results": {
+            "summary": "زيادة الاستفسارات التجارية بنسبة 275% خلال الأشهر الأولى."
+          }
+        },
+        "abu-al-ward-phone": {
+          "title": "أبو الورد للهواتف المحمولة",
+          "category": "Digital Marketing",
+          "challenge": "متجر هواتف يعاني من منافسة شديدة في السوق المحلي.",
+          "solution": "حملة تسويق رقمي شاملة مع SEO محلي وإعلانات موجهة.",
+          "services": ["Digital Marketing", "Local SEO", "PPC"],
+          "results": {
+            "summary": "ارتفاع المبيعات 189% وهيمنة نتائج البحث المحلية."
+          }
+        },
+        "dr-ihab-elsharkawy": {
+          "title": "د. إيهاب الشرقاوي عيادات الأسنان",
+          "category": "Branding",
+          "challenge": "عيادات أسنان مرموقة تحتاج هوية تعكس الاحترافية والثقة.",
+          "solution": "هوية بصرية طبية فاخرة مع موقع احترافي ومواد تسويقية.",
+          "services": ["Branding", "Web Design", "Marketing"],
+          "results": {
+            "summary": "جذب عملاء من شرائح عليا وزيادة الحجوزات الشهرية."
+          }
+        },
+        "devok-branding": {
+          "title": "ديفوك للحلول البرمجية",
+          "category": "Branding",
+          "challenge": "شركة برمجيات تحتاج هوية تقنية عصرية تجذب عملاء دوليين.",
+          "solution": "هوية تقنية مستقبلية مع موقع تفاعلي ومواد تسويقية حديثة.",
+          "services": ["Branding", "Web Design", "UI/UX"],
+          "results": {
+            "summary": "عقود دولية خلال 4 أشهر ونمو سريع في السوق الخارجي."
+          }
+        },
+        "abo-ali-group": {
+          "title": "مجموعة أبو علي الاستثمارية",
+          "category": "Branding",
+          "challenge": "مجموعة استثمارية كبيرة تحتاج هوية تعبر عن القوة والثقة.",
+          "solution": "هوية مؤسسية قوية مع دليل علامة شامل ومواد تسويقية.",
+          "services": ["Branding", "Corporate Identity", "Marketing"],
+          "results": {
+            "summary": "تعزيز الصورة المؤسسية وجذب مستثمرين جدد."
+          }
+        },
+        "damcon-identity": {
+          "title": "دامكون للإنشاءات والهندسة",
+          "category": "Branding",
+          "challenge": "شركة إنشاءات تحتاج هوية تعكس الجودة والهندسة المتقدمة.",
+          "solution": "هوية هندسية قوية مع شعار يرمز للثبات والتقدم.",
+          "services": ["Branding", "Engineering Design", "Marketing"],
+          "results": {
+            "summary": "فوز بعقود حكومية كبيرة بعد إطلاق الهوية الجديدة."
+          }
+        },
+        "astiri-luxury": {
+          "title": "عستيري للعطور الفاخرة",
+          "category": "Branding",
+          "challenge": "علامة عطور فاخرة تحتاج هوية حسية تعبر عن الفخامة.",
+          "solution": "هوية حسية فاخرة مع تصميم تعبئة مميز وتجربة بصرية فريدة.",
+          "services": ["Branding", "Packaging", "Luxury Design"],
+          "results": {
+            "summary": "نجاح فوري في الأسواق الخليجية والتميز التنافسي."
+          }
+        },
+        "bareq-pixel": {
+          "title": "بريق بيكسل للتصميم الرقمي",
+          "category": "Website",
+          "challenge": "وكالة تصميم تحتاج موقع portfolio يعرض أعمالها باحترافية.",
+          "solution": "موقع تفاعلي متطور مع معرض أعمال ديناميكي وتصميم عصري.",
+          "services": ["Web Design", "Portfolio", "UI/UX"],
+          "results": {
+            "summary": "زيادة الاستفسارات 320% وجذب عملاء عالميين."
+          }
+        },
+        "al-sebha-stones": {
+          "title": "السبحة للحجارة والرخام",
+          "category": "Digital Marketing",
+          "challenge": "شركة حجارة تقليدية تحتاج حضور رقمي قوي.",
+          "solution": "حملة تسويق رقمي شاملة مع موقع تجاري وإعلانات موجهة.",
+          "services": ["Digital Marketing", "E-commerce", "SEO"],
+          "results": {
+            "summary": "تحول رقمي كامل وزيادة المبيعات الإلكترونية."
+          }
+        },
+        "wahj-al-shamal": {
+          "title": "وهج الشمال للمشاريع السياحية",
+          "category": "Branding",
+          "challenge": "مشروع سياحي يحتاج هوية تعبر عن الجمال الطبيعي والمغامرة.",
+          "solution": "هوية طبيعية جذابة مع مواد تسويقية سياحية متكاملة.",
+          "services": ["Branding", "Tourism Marketing", "Graphic Design"],
+          "results": {
+            "summary": "نجاح كبير في جذب السياح المحليين والدوليين."
+          }
+        },
+        "al-tarek-industries": {
+          "title": "الطريق للصناعات الغذائية",
+          "category": "Website",
+          "challenge": "شركة صناعية غذائية تحتاج موقع B2B قوي.",
+          "solution": "موقع صناعي متطور مع نظام طلبات وكتالوج منتجات شامل.",
+          "services": ["Web Development", "B2B", "E-commerce"],
+          "results": {
+            "summary": "زيادة الطلبات التجارية وتبسيط عمليات البيع."
+          }
+        },
+        "flexi-car-rental": {
+          "title": "فليكسي لتأجير السيارات",
+          "category": "Website",
+          "challenge": "شركة تأجير سيارات تحتاج نظام حجز إلكتروني سلس.",
+          "solution": "موقع تأجير سيارات مع نظام حجز فوري وتتبع السيارات.",
+          "services": ["Web Development", "Booking System", "UI/UX"],
+          "results": {
+            "summary": "نظام حجز آلي ناجح وتجربة مستخدم ممتازة."
+          }
+        },
+        "reem-al-sidra": {
+          "title": "ريم الزيتون للمنتجات الزراعية",
+          "category": "Digital Marketing",
+          "challenge": "علامة زراعية تقليدية تحتاج توسع رقمي.",
+          "solution": "حملة تسويق رقمي مع متجر إلكتروني وإعلانات موسمية.",
+          "services": ["Digital Marketing", "E-commerce", "Social Media"],
+          "results": {
+            "summary": "مضاعفة المبيعات الرقمية والوصول لعملاء جدد."
+          }
+        },
+        "shifaa-medical-center": {
+          "title": "مركز الشفاء الطبي",
+          "category": "Digital Marketing",
+          "challenge": "مركز طبي يحتاج جذب مرضى من مناطق بعيدة.",
+          "solution": "حملة تسويق طبي شاملة مع SEO محلي وإعلانات صحية.",
+          "services": ["Digital Marketing", "Healthcare Marketing", "SEO"],
+          "results": {
+            "summary": "زيادة الحجوزات من خارج المنطقة بنسبة 267%."
+          }
+        },
+        "crepe-juice-branding": {
+          "title": "كريب آند جوس للمشروبات والحلويات",
+          "category": "Branding",
+          "challenge": "علامة حلويات ومشروبات شبابية تحتاج هوية مبهجة وجذابة.",
+          "solution": "هوية شبابية مبهجة مع تصميم تعبئة ملفت ومواد تسويقية.",
+          "services": ["Branding", "Food & Beverage", "Packaging"],
+          "results": {
+            "summary": "انتشار سريع بين الشباب وزيادة المبيعات اليومية."
+          }
+        }
+      }
+  },
+  "breadcrumbs": {
+    "home": "الرئيسية",
+    "caseStudies": "دراسات الحالة"
+  },
   "testimonials": {
     "title": "ماذا يقول عملاؤنا",
     "subtitle": "موثوقون من قبل الشركات التي تتطلب نتائج."
   },
   "portfolio": {
     "title": "أحدث أعمالنا",
-    "subtitle": "اكتشف ك��ف ساعدنا الشركات المماثلة لك على النجاح.",
+    "subtitle": "اكتشف كيف ساعدنا الشركات المماثلة لك على النجاح.",
     "viewCaseStudy": "عرض دراسة الحالة"
   },
   "cta": {
