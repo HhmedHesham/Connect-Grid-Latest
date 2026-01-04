@@ -241,6 +241,141 @@
           {"value": "4.7/5", "label": "Rating"}
         ],
         "services": ["Product Branding", "Packaging Design", "Digital Launch", "Market Research"]
+      },
+      "devok-branding": {
+        "title": "Devok Tech Startup Branding",
+        "category": "Branding",
+        "challenge": "Tech startup needed modern branding to attract investors and establish market presence.",
+        "solution": "Complete branding package including logo, website, and pitch deck design.",
+        "results": {
+          "summary": "Secured $2M funding round and 50K users in first year."
+        },
+        "stats": [
+          {"value": "200%", "label": "Funding Raised"},
+          {"value": "50K", "label": "Users Acquired"},
+          {"value": "4.9/5", "label": "Rating"}
+        ],
+        "services": ["Branding", "Web Design", "Pitch Deck", "UI/UX"]
+      },
+      "abo-ali-group": {
+        "title": "Abo Ali Group Corporate Rebranding",
+        "category": "Branding",
+        "challenge": "Outdated corporate identity failing to reflect growth and diversification.",
+        "solution": "Comprehensive rebranding across all business units with unified visual system.",
+        "results": {
+          "summary": "Established modern corporate identity across 5 business divisions."
+        },
+        "stats": [
+          {"value": "320%", "label": "Brand Recognition"},
+          {"value": "18K", "label": "LinkedIn Followers"},
+          {"value": "97%", "label": "Stakeholder Approval"}
+        ],
+        "services": ["Corporate Branding", "Brand Guidelines", "Marketing Materials", "Web Design"]
+      },
+      "damcon-identity": {
+        "title": "Damcon Construction Identity",
+        "category": "Branding",
+        "challenge": "Construction company needed professional identity to compete for government contracts.",
+        "solution": "Industrial-strength branding with focus on reliability and Saudi heritage.",
+        "results": {
+          "summary": "Secured 12 major government contracts within first year."
+        },
+        "stats": [
+          {"value": "12", "label": "New Contracts"},
+          {"value": "SAR 45M", "label": "Revenue Growth"},
+          {"value": "89%", "label": "Bid Success Rate"}
+        ],
+        "services": ["Brand Identity", "Logo Design", "Proposal Materials", "Website"]
+      },
+      "astiri-luxury": {
+        "title": "Astiri Luxury Perfumes",
+        "category": "Branding",
+        "challenge": "Luxury perfume brand needed sophisticated identity for premium market positioning.",
+        "solution": "High-end branding package with packaging, e-commerce, and influencer strategy.",
+        "results": {
+          "summary": "Elevated luxury perfume line to compete with international brands."
+        },
+        "stats": [
+          {"value": "450%", "label": "Sales Growth"},
+          {"value": "28K", "label": "Instagram Followers"},
+          {"value": "4.9/5", "label": "Customer Rating"}
+        ],
+        "services": ["Luxury Branding", "Packaging Design", "E-commerce", "Social Media"]
+      },
+      "bareq-pixel": {
+        "title": "Bareq Pixel Digital Agency",
+        "category": "Digital Marketing",
+        "challenge": "Digital agency struggling with own online presence and lead generation.",
+        "solution": "Complete digital transformation including SEO, PPC, and content marketing.",
+        "results": {
+          "summary": "Transformed agency website into lead generation powerhouse."
+        },
+        "stats": [
+          {"value": "680%", "label": "Organic Traffic"},
+          {"value": "94", "label": "Leads/Month"},
+          {"value": "2nd", "label": "Google Ranking"}
+        ],
+        "services": ["SEO", "PPC", "Content Marketing", "Web Optimization"]
+      },
+      "al-sebha-stones": {
+        "title": "Al Sebha Stones",
+        "category": "Branding",
+        "challenge": "Marble supplier needed B2B branding to attract architects and developers.",
+        "solution": "Professional B2B branding with product catalog and specification system.",
+        "results": {
+          "summary": "Positioned as premium marble supplier in GCC market."
+        },
+        "stats": [
+          {"value": "275%", "label": "Project Inquiries"},
+          {"value": "42", "label": "New Architect Clients"},
+          {"value": "SAR 18M", "label": "Annual Contracts"}
+        ],
+        "services": ["B2B Branding", "Product Catalog", "Website", "Marketing Materials"]
+      },
+      "wahj-al-shamal": {
+        "title": "Wahj Al Shamal Real Estate",
+        "category": "Digital Marketing",
+        "challenge": "Real estate developer with low online visibility and poor property conversions.",
+        "solution": "Property marketing platform with virtual tours, SEO, and lead capture system.",
+        "results": {
+          "summary": "Drove 200+ property sales through digital marketing platform."
+        },
+        "stats": [
+          {"value": "200+", "label": "Properties Sold"},
+          {"value": "1.2K", "label": "Qualified Leads"},
+          {"value": "87%", "label": "Conversion Rate"}
+        ],
+        "services": ["Real Estate Marketing", "SEO", "Virtual Tours", "Lead Generation"]
+      },
+      "al-tarek-industries": {
+        "title": "Al Tarek Industries",
+        "category": "Branding",
+        "challenge": "Manufacturing company needed industrial branding for export markets.",
+        "solution": "Export-ready branding package with multilingual website and certifications.",
+        "results": {
+          "summary": "Established international manufacturing brand presence."
+        },
+        "stats": [
+          {"value": "5", "label": "New Export Markets"},
+          {"value": "380%", "label": "Export Revenue"},
+          {"value": "92%", "label": "Certification Compliance"}
+        ],
+        "services": ["Industrial Branding", "Multilingual Website", "Export Marketing", "Certifications"]
+      },
+      "reem-al-sidra": {
+        "title": "Reem Al Sidra Seafood",
+        "category": "Branding",
+        "challenge": "Seafood exporter needed premium branding for international markets.",
+        "solution": "Premium food branding with packaging, B2B portal, and trade show materials.",
+        "results": {
+          "summary": "Secured EU and GCC distribution contracts."
+        },
+        "stats": [
+          {"value": "6", "label": "New Distribution Markets"},
+          {"value": "2.4M", "label": "KG Exported"},
+          {"value": "4.8/5", "label": "Buyer Rating"}
+        ],
+        "services": ["Food Branding", "Packaging Design", "B2B Portal", "Export Marketing"]
       }
     }
   }
