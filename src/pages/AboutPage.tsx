@@ -14,9 +14,8 @@ interface TeamMemberTranslation {
 }
 export function AboutPage() {
   const { t } = useTranslation();
-  const rawTeam = t('about.team.members', { returnObjects: true });
-  const teamMembersContent = Array.isArray(rawTeam) ? (rawTeam as TeamMemberTranslation[]) : [];
-  // Split CLIENT_LOGOS into two groups for dual direction
+  const rawTeam = t('about.team.members', { returnObjects: true }) as TeamMemberTranslation[];
+  const teamMembersContent = Array.isArray(rawTeam) ? rawTeam : [];
   const midIndex = Math.ceil(CLIENT_LOGOS.length / 2);
   const firstGroup = CLIENT_LOGOS.slice(0, midIndex);
   const secondGroup = CLIENT_LOGOS.slice(midIndex);

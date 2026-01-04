@@ -15,12 +15,14 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '
 import { Card, CardContent } from '@/components/ui/card';
 import { Mail, Phone, MapPin, Linkedin, Facebook, Instagram, Twitter } from 'lucide-react';
 import { SOCIAL_LINKS, CONTACT_DETAILS } from '@/constants';
-const formSchema = z.object({
-  name: z.string().min(2, { message: "Name must be at least 2 characters." }),
-  email: z.string().email({ message: "Please enter a valid email address." }),
-  company: z.string().optional(),
-  message: z.string().min(10, { message: "Message must be at least 10 characters." }),
-});
+  const { t } = useTranslation();
+  const formSchema = z.object({
+    name: z.string().min(2, { message: t('contact.validation.name') }),
+    email: z.string().email({ message: t('contact.validation.email') }),
+    company: z.string().optional(),
+    message: z.string().min(10, { message: t('contact.validation.message') }),
+  });
+  
 export function ContactPage() {
   const { t } = useTranslation();
   const formRef = useRef<HTMLFormElement>(null);
@@ -168,7 +170,7 @@ export function ContactPage() {
                     )}
                   />
                   <Button type="submit" size="lg" className="w-full bg-primary hover:bg-primary-dark font-bold rounded-full h-12" disabled={form.formState.isSubmitting}>
-                    {form.formState.isSubmitting ? '...' : t('contact.formSubmit')}
+                    {form.formState.isSubmitting ? "..." : t('contact.formSubmit')}
                   </Button>
                 </form>
               </Form>

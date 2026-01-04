@@ -120,12 +120,12 @@ export function Header() {
           {navItems()}
         </nav>
         <div className="flex items-center gap-2">
-          <Button variant="ghost" size="icon" onClick={toggleTheme} className="hidden md:inline-flex rounded-full">
+          <Button variant="ghost" size="icon" onClick={toggleTheme} className="hidden md:inline-flex rounded-full" aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}>
             <motion.div initial={false} animate={{ rotate: isDark ? 180 : 0 }}>
               {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
             </motion.div>
           </Button>
-          <Button variant="ghost" onClick={() => changeLanguage(i18n.language === 'en' ? 'ar' : 'en')} className="hidden md:inline-flex text-sm font-semibold rounded-full px-4">
+          <Button variant="ghost" onClick={() => changeLanguage(i18n.language === 'en' ? 'ar' : 'en')} className="hidden md:inline-flex text-sm font-semibold rounded-full px-4" aria-label="Change Language">
             {t('nav.language')}
           </Button>
           <a href={CONTACT_DETAILS.whatsapp} target="_blank" rel="noopener noreferrer" className="hidden md:inline-flex">
