@@ -20,8 +20,9 @@ export function AboutPage() {
   const midIndex = Math.ceil(CLIENT_LOGOS.length / 2);
   const firstGroup = CLIENT_LOGOS.slice(0, midIndex);
   const secondGroup = CLIENT_LOGOS.slice(midIndex);
-  const marqueeItemsTop = [...firstGroup, ...firstGroup];
-  const marqueeItemsBottom = [...secondGroup, ...secondGroup];
+  // Triple the items to ensure the marquee covers enough width for smooth looping without gaps
+  const marqueeItemsTop = [...firstGroup, ...firstGroup, ...firstGroup];
+  const marqueeItemsBottom = [...secondGroup, ...secondGroup, ...secondGroup];
   return (
     <>
       <Seo
@@ -80,26 +81,29 @@ export function AboutPage() {
               viewport={{ once: true }}
             >
               <h2 className="text-3xl md:text-4xl font-bold text-text-primary dark:text-white">
-                {t('about.clientsTitle', 'Our Success Network')}
+                {t('about.clientsTitle')}
               </h2>
               <p className="mt-4 text-lg text-muted-foreground max-w-md mx-auto lg:mx-0">
-                {t('about.clientsSubtitle', "Click to explore success stories from our diverse portfolio of 18+ industry leaders.")}
+                {t('about.clientsSubtitle')}
               </p>
             </motion.div>
             {/* Right Column: Dual Ribbon Carousel (66%) */}
-            <div className="lg:col-span-2 space-y-12 relative">
+            <div className="lg:col-span-2 space-y-4 md:space-y-8 relative">
               {/* Top Carousel: LTR */}
               <div className="w-full overflow-hidden">
-                <div className="flex items-center animate-marquee whitespace-nowrap py-8 md:py-12 group-hover:[animation-play-state:paused]">
-                  {marqueeItemsTop.map((client) => (
-                    <div key={client.slug} className="flex-shrink-0 mx-2 w-32 sm:w-40 md:w-48 lg:w-56">
-                      <motion.div whileHover={{scale:1.05}} className="w-full h-auto">
-                        <Link to={`/case-studies/${client.slug}`} className="group block w-full aspect-[3/2]">
-                          <div className="w-full h-full bg-white dark:bg-card rounded-xl border border-transparent shadow-sm group-hover:shadow-glow group-hover:border-primary/20 transition-all duration-500 flex items-center justify-center p-2 sm:p-3 md:p-4 cursor-pointer">
-                            <img 
-                              src={client.logo} 
-                              alt={client.name} 
-                              className="max-h-full max-w-full object-contain grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500 hover:grayscale-0 hover:opacity-100"
+                <div className="flex items-center animate-marquee whitespace-nowrap py-4 md:py-6 group-hover:[animation-play-state:paused]">
+                  {marqueeItemsTop.map((client, idx) => (
+                    <div key={`${client.slug}-top-${idx}`} className="flex-shrink-0 mx-3 w-32 sm:w-40 md:w-48 lg:w-56">
+                      <motion.div 
+                        whileHover={{ scale: 1.05, rotate: 1 }} 
+                        className="w-full"
+                      >
+                        <Link to={`/case-studies/${client.slug}`} className="group/card block w-full aspect-[3/2]">
+                          <div className="w-full h-full bg-white dark:bg-card rounded-2xl border border-transparent shadow-soft group-hover/card:shadow-glow group-hover/card:border-primary/40 transition-all duration-500 flex items-center justify-center p-4 cursor-pointer">
+                            <img
+                              src={client.logo}
+                              alt={client.name}
+                              className="max-h-full max-w-full object-contain transition-transform duration-500"
                             />
                           </div>
                         </Link>
@@ -110,16 +114,19 @@ export function AboutPage() {
               </div>
               {/* Bottom Carousel: RTL */}
               <div className="w-full overflow-hidden">
-                <div className="flex items-center animate-marquee-reverse whitespace-nowrap py-8 md:py-12 group-hover:[animation-play-state:paused]">
-                  {marqueeItemsBottom.map((client) => (
-                    <div key={client.slug} className="flex-shrink-0 mx-2 w-32 sm:w-40 md:w-48 lg:w-56">
-                      <motion.div whileHover={{scale:1.05}} className="w-full h-auto">
-                        <Link to={`/case-studies/${client.slug}`} className="group block w-full aspect-[3/2]">
-                          <div className="w-full h-full bg-white dark:bg-card rounded-xl border border-transparent shadow-sm group-hover:shadow-glow group-hover:border-primary/20 transition-all duration-500 flex items-center justify-center p-2 sm:p-3 md:p-4 cursor-pointer">
-                            <img 
-                              src={client.logo} 
-                              alt={client.name} 
-                              className="max-h-full max-w-full object-contain grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500 hover:grayscale-0 hover:opacity-100"
+                <div className="flex items-center animate-marquee-reverse whitespace-nowrap py-4 md:py-6 group-hover:[animation-play-state:paused]">
+                  {marqueeItemsBottom.map((client, idx) => (
+                    <div key={`${client.slug}-bottom-${idx}`} className="flex-shrink-0 mx-3 w-32 sm:w-40 md:w-48 lg:w-56">
+                      <motion.div 
+                        whileHover={{ scale: 1.05, rotate: -1 }} 
+                        className="w-full"
+                      >
+                        <Link to={`/case-studies/${client.slug}`} className="group/card block w-full aspect-[3/2]">
+                          <div className="w-full h-full bg-white dark:bg-card rounded-2xl border border-transparent shadow-soft group-hover/card:shadow-glow group-hover/card:border-primary/40 transition-all duration-500 flex items-center justify-center p-4 cursor-pointer">
+                            <img
+                              src={client.logo}
+                              alt={client.name}
+                              className="max-h-full max-w-full object-contain transition-transform duration-500"
                             />
                           </div>
                         </Link>
