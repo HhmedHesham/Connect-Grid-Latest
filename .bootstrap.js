@@ -88,7 +88,8 @@ function runSetupCommands() {
     "bun add react-helmet-async",
     "bun add embla-carousel-autoplay",
     "bun add i18next",
-    "bun add i18next-browser-languagedetector"
+    "bun add i18next-browser-languagedetector",
+    "bun add lucide-react@latest"
 ];
     
     if (commands.length === 0) {
