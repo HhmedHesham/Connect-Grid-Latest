@@ -271,7 +271,10 @@
     "noOpenings": "No open positions at the moment. Please check back later!",
     "openings": [
       { "title": "Digital Marketing Specialist", "location": "Riyadh", "type": "Full-time", "description": "Develop and optimize campaigns." },
-      { "title": "SEO Expert", "location": "Riyadh", "type": "Full-time", "description": "Lead technical audits." }
+      { "title": "SEO Expert", "location": "Riyadh", "type": "Full-time", "description": "Lead technical audits." },
+      { "title": "Frontend Developer", "location": "Riyadh", "type": "Full-time", "description": "Build responsive UIs with React, TypeScript, and TailwindCSS." },
+      { "title": "Content Strategist", "location": "Riyadh / Remote", "type": "Full-time", "description": "Develop content calendars, SEO strategies, and high-performing copy." },
+      { "title": "PPC Campaign Manager", "location": "Riyadh", "type": "Full-time", "description": "Manage and optimize Google Ads and Meta campaigns for maximum ROI." }
     ]
   },
   "packages": {
@@ -303,6 +306,17 @@
         "features": ["4 Platforms", "24 Custom Posts", "Weekly Reports"],
         "commitment": { "title": "6-Month", "total": "50,994 SAR", "insteadOf": "60,294 SAR", "save": "Save 9,300 SAR" },
         "cta": "Choose Pro"
+      },
+      {
+        "name": "Enterprise",
+        "badge": "Full Scale",
+        "price": "14,999",
+        "currency": "SAR",
+        "period": "mo",
+        "description": "Enterprise-level support and unlimited scale.",
+        "features": ["6+ Platforms", "48+ Custom Posts/mo", "Bi-weekly Strategy Calls", "Dedicated Manager", "Custom Integrations", "Priority Support"],
+        "commitment": { "title": "Annual", "total": "149,990 SAR", "insteadOf": "179,988 SAR", "save": "29,998 SAR" },
+        "cta": "Contact Sales"
       }
     ]
   },
