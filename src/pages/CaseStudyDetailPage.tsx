@@ -120,7 +120,7 @@ export function CaseStudyDetailPage() {
                     ))}
                   </TabsList>
                 </div>
-                <AnimatePresence mode="wait">
+                <AnimatePresence mode="popLayout">
                   {services.map((service: any) => (
                     <TabsContent key={service.category} value={service.category}>
                       <motion.div
@@ -160,7 +160,7 @@ export function CaseStudyDetailPage() {
                 </CardHeader>
                 <CardContent className="p-8 space-y-10">
                   <p className="text-lg font-medium leading-relaxed italic border-l-2 border-primary-light pl-4 rtl:border-l-0 rtl:border-r-2 rtl:pr-4">
-                    "{caseStudyTranslated.results?.summary}"
+                    "{caseStudyTranslated.results?.summary || ''}"
                   </p>
                   <div className="grid grid-cols-1 gap-6">
                     {caseStudyTranslated.stats?.map((stat: any, idx: number) => (
