@@ -5,9 +5,14 @@ import { PageHeader } from '@/components/shared/PageHeader';
 import { TEAM_MEMBERS, CLIENT_LOGOS } from '@/constants';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+interface TeamMemberTranslation {
+  name: string;
+  title: string;
+  bio: string;
+}
 export function AboutPage() {
   const { t } = useTranslation();
-  const teamMembersContent = t('team.members', { returnObjects: true }) as Array<{ name: string; title: string; bio: string }>;
+  const teamMembersContent = (t('team.members', { returnObjects: true }) as TeamMemberTranslation[]) || [];
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
@@ -58,10 +63,10 @@ export function AboutPage() {
               className="relative"
             >
               <div className="absolute -inset-4 bg-primary/10 rounded-2xl blur-2xl"></div>
-              <img 
-                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=1974&auto=format&fit=crop" 
-                alt="Connect Grid Team" 
-                className="relative rounded-2xl shadow-2xl aspect-[4/3] object-cover" 
+              <img
+                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=1974&auto=format&fit=crop"
+                alt="Connect Grid Team"
+                className="relative rounded-2xl shadow-2xl aspect-[4/3] object-cover"
               />
             </motion.div>
           </div>
@@ -74,7 +79,7 @@ export function AboutPage() {
             <h2 className="text-3xl md:text-4xl font-bold text-text-primary dark:text-white">{t('about.clientsTitle')}</h2>
             <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">{t('about.clientsSubtitle')}</p>
           </div>
-          <motion.div 
+          <motion.div
             variants={containerVariants}
             initial="hidden"
             whileInView="visible"
@@ -99,32 +104,39 @@ export function AboutPage() {
             <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">{t('about.teamSubtitle')}</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {TEAM_MEMBERS.map((member, index) => (
-              <motion.div
-                key={member.name}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-              >
-                <Card className="text-center h-full hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 border-none bg-muted/50 dark:bg-card shadow-sm">
-                  <CardHeader className="items-center pb-2">
-                    <div className="relative mb-6">
-                      <div className="absolute inset-0 bg-primary/20 rounded-full blur-xl group-hover:blur-2xl transition-all duration-300"></div>
-                      <Avatar className="w-28 h-28 border-4 border-background relative">
-                        <AvatarImage src={member.avatar} alt={teamMembersContent[index]?.name || member.name} />
-                        <AvatarFallback>{(teamMembersContent[index]?.name || member.name).split(' ').map(n => n[0]).join('')}</AvatarFallback>
-                      </Avatar>
-                    </div>
-                    <CardTitle className="text-xl font-bold">{teamMembersContent[index]?.name || member.name}</CardTitle>
-                    <p className="text-sm font-semibold text-primary uppercase tracking-wider">{teamMembersContent[index]?.title || member.title}</p>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-sm text-muted-foreground leading-relaxed">{teamMembersContent[index]?.bio || member.bio}</p>
-                  </CardContent>
-                </Card>
-              </motion.div>
-            ))}
+            {TEAM_MEMBERS.map((member, index) => {
+              const translated = teamMembersContent[index] || {
+                name: member.name,
+                title: "Expert",
+                bio: "Digital Marketing professional at Connect Grid."
+              };
+              return (
+                <motion.div
+                  key={member.name}
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.5, delay: index * 0.1 }}
+                >
+                  <Card className="text-center h-full hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 border-none bg-muted/50 dark:bg-card shadow-sm">
+                    <CardHeader className="items-center pb-2">
+                      <div className="relative mb-6">
+                        <div className="absolute inset-0 bg-primary/20 rounded-full blur-xl group-hover:blur-2xl transition-all duration-300"></div>
+                        <Avatar className="w-28 h-28 border-4 border-background relative">
+                          <AvatarImage src={member.avatar} alt={translated.name} />
+                          <AvatarFallback>{translated.name.split(' ').map(n => n[0]).join('')}</AvatarFallback>
+                        </Avatar>
+                      </div>
+                      <CardTitle className="text-xl font-bold">{translated.name}</CardTitle>
+                      <p className="text-sm font-semibold text-primary uppercase tracking-wider">{translated.title}</p>
+                    </CardHeader>
+                    <CardContent>
+                      <p className="text-sm text-muted-foreground leading-relaxed">{translated.bio}</p>
+                    </CardContent>
+                  </Card>
+                </motion.div>
+              );
+            })}
           </div>
         </div>
       </section>

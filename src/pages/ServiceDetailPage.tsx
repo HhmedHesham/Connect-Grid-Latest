@@ -20,10 +20,13 @@ interface ServiceDetails {
 }
 export function ServiceDetailPage() {
   const { slug } = useParams<{ slug: string }>();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isRtl = i18n.dir() === 'rtl';
   const serviceMeta = SERVICES.find(s => s.slug === slug);
-  const serviceData = t(`services.details.${slug}`, { returnObjects: true }) as ServiceDetails;
-  if (!serviceMeta || typeof serviceData !== 'object' || !serviceData.description) {
+  const detailsKey = `services.details.${slug}`;
+  const serviceData = t(detailsKey, { returnObjects: true }) as ServiceDetails;
+  // Ensure service exists in static list and has details in translation
+  if (!serviceMeta || typeof serviceData !== 'object' || !serviceData.description || serviceData.description === detailsKey) {
     return <Navigate to="/services" replace />;
   }
   const serviceTitle = t(`services.full.${serviceMeta.slug.replace(/-/g, '')}`);
@@ -32,30 +35,6 @@ export function ServiceDetailPage() {
     { label: t('breadcrumbs.services'), href: '/services' },
     { label: serviceTitle },
   ];
-  const serviceSchema = {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": serviceTitle,
-    "provider": {
-      "@type": "Organization",
-      "name": "Connect Grid",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Riyadh",
-        "addressCountry": "SA"
-      }
-    },
-    "areaServed": {
-      "@type": "City",
-      "name": "Riyadh"
-    },
-    "description": serviceData.description,
-    "name": serviceTitle,
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": `https://connectgrid.com/services/${slug}`
-    }
-  };
   const timelineItemVariants = {
     hidden: (isRight: boolean) => ({
       opacity: 0,
@@ -72,36 +51,41 @@ export function ServiceDetailPage() {
   return (
     <>
       <Seo
-        title={`${serviceTitle} Services in Riyadh | Connect Grid`}
+        title={`${serviceTitle} | Connect Grid`}
         description={serviceData.description}
         canonical={`https://connectgrid.com/services/${slug}`}
-        schema={serviceSchema}
       />
       <div className="bg-muted dark:bg-background/50 pt-10 pb-16 md:pb-24">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Breadcrumbs items={breadcrumbItems} />
-          <div className="text-center mt-8 max-w-4xl mx-auto">
+          <div className="text-center mt-12 max-w-4xl mx-auto">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              className="mx-auto bg-primary/10 text-primary rounded-2xl p-4 w-fit mb-6"
+            >
+              <serviceMeta.icon className="h-10 w-10" />
+            </motion.div>
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
-              className="text-4xl md:text-5xl font-extrabold tracking-tight text-text-primary dark:text-white"
+              className="text-4xl md:text-6xl font-extrabold tracking-tight text-text-primary dark:text-white"
             >
               {serviceTitle}
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.1 }}
-              className="mt-4 text-lg md:text-xl text-muted-foreground"
+              transition={{ delay: 0.1 }}
+              className="mt-6 text-xl md:text-2xl text-primary font-medium"
             >
               {serviceData.subtitle}
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.2 }}
-              className="mt-6 text-lg text-muted-foreground"
+              transition={{ delay: 0.2 }}
+              className="mt-8 text-lg text-muted-foreground leading-relaxed"
             >
               {serviceData.description}
             </motion.p>
@@ -109,60 +93,68 @@ export function ServiceDetailPage() {
         </div>
       </div>
       <div className="py-16 md:py-24 bg-background">
-        <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-3 gap-12">
-          <main className="lg:col-span-2 space-y-16">
-            <motion.section
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-            >
-              <h2 className="text-3xl font-bold text-text-primary dark:text-white mb-8 text-center">{t('services.keyFeatures')}</h2>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16">
+          <main className="lg:col-span-2 space-y-20">
+            {/* Features */}
+            <section>
+              <h2 className="text-3xl font-bold mb-10 border-l-4 border-primary pl-4 rtl:border-l-0 rtl:border-r-4 rtl:pr-4">
+                {t('services.keyFeatures')}
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
                 {serviceData.keyFeatures.map((feature, index) => (
-                  <div key={index} className="flex items-start space-x-3">
-                    <CheckCircle className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                    <p className="text-muted-foreground">{feature}</p>
-                  </div>
+                  <motion.div 
+                    key={index} 
+                    initial={{ opacity: 0, x: -10 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: index * 0.1 }}
+                    className="flex items-start gap-4 p-4 rounded-xl bg-muted/30 hover:bg-muted/50 transition-colors"
+                  >
+                    <CheckCircle className="h-6 w-6 text-primary flex-shrink-0 mt-0.5" />
+                    <p className="text-muted-foreground font-medium">{feature}</p>
+                  </motion.div>
                 ))}
               </div>
-            </motion.section>
+            </section>
+            {/* Process */}
             <section>
-              <h2 className="text-3xl font-bold text-text-primary dark:text-white mb-12 text-center">{t('services.ourProcess')}</h2>
-              <div className="relative">
-                <div className="hidden md:block absolute left-1/2 -translate-x-1/2 top-0 w-0.5 h-full bg-border"></div>
+              <h2 className="text-3xl font-bold mb-16 text-center">{t('services.ourProcess')}</h2>
+              <div className="relative space-y-12">
+                <div className="absolute left-1/2 -translate-x-1/2 top-0 w-px h-full bg-border hidden md:block" />
                 {serviceData.process.map((step, index) => {
                   const isRight = index % 2 !== 0;
                   return (
                     <motion.div
                       key={index}
-                      className="relative mb-12"
                       custom={isRight}
                       initial="hidden"
                       whileInView="visible"
                       viewport={{ once: true, amount: 0.5 }}
                       variants={timelineItemVariants}
+                      className={cn(
+                        "relative flex flex-col md:flex-row items-center gap-8",
+                        isRight ? "md:flex-row-reverse" : ""
+                      )}
                     >
-                      <div className={cn("md:flex items-center", isRight ? "md:flex-row-reverse" : "")}>
-                        <div className="md:w-1/2">
-                          <div className={cn("p-6 rounded-lg border bg-card text-card-foreground shadow-sm", isRight ? "md:ml-8" : "md:mr-8")}>
-                            <h3 className="text-lg font-semibold">{step.title}</h3>
-                            <p className="text-muted-foreground mt-2">{step.description}</p>
-                          </div>
-                        </div>
-                        <div className="hidden md:flex md:w-1/2 items-center justify-center">
-                          <div className="absolute left-1/2 -translate-x-1/2 z-10">
-                            <div className="w-10 h-10 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-lg border-4 border-background">
-                              {index + 1}
-                            </div>
-                          </div>
-                        </div>
-                        <div className="md:hidden flex items-center mt-4">
-                           <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-base mr-4 flex-shrink-0">
-                              {index + 1}
-                           </div>
-                        </div>
+                      <div className="md:w-1/2">
+                        <Card className="shadow-soft hover:shadow-lg transition-all border-primary/10">
+                          <CardHeader>
+                            <CardTitle className="text-xl flex items-center gap-3">
+                              <span className="md:hidden flex h-8 w-8 items-center justify-center rounded-full bg-primary text-white text-sm">
+                                {index + 1}
+                              </span>
+                              {step.title}
+                            </CardTitle>
+                          </CardHeader>
+                          <CardContent>
+                            <p className="text-muted-foreground leading-relaxed">{step.description}</p>
+                          </CardContent>
+                        </Card>
                       </div>
+                      <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 h-10 w-10 items-center justify-center rounded-full bg-primary text-white font-bold z-10 border-4 border-background">
+                        {index + 1}
+                      </div>
+                      <div className="md:w-1/2" />
                     </motion.div>
                   );
                 })}
@@ -170,29 +162,39 @@ export function ServiceDetailPage() {
             </section>
           </main>
           <aside className="lg:col-span-1">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              className="sticky top-24"
-            >
-              <Card>
+            <div className="sticky top-28 space-y-8">
+              <Card className="bg-primary text-white border-none shadow-glow">
                 <CardHeader>
-                  <CardTitle className="flex items-center gap-2"><Zap className="h-6 w-6 text-primary" /> {t('services.benefits')}</CardTitle>
+                  <CardTitle className="flex items-center gap-3 text-2xl">
+                    <Zap className="h-8 w-8" />
+                    {t('services.benefits')}
+                  </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <ul className="space-y-4">
+                  <ul className="space-y-6">
                     {serviceData.benefits.map((benefit, index) => (
-                      <li key={index} className="flex items-start">
-                        <CheckCircle className="h-5 w-5 text-green-500 mr-3 flex-shrink-0 mt-1" />
-                        <span className="text-muted-foreground">{benefit}</span>
-                      </li>
+                      <motion.li 
+                        key={index} 
+                        initial={{ opacity: 0, x: 20 }}
+                        whileInView={{ opacity: 1, x: 0 }}
+                        transition={{ delay: index * 0.1 }}
+                        className="flex items-start gap-3"
+                      >
+                        <CheckCircle className="h-5 w-5 text-blue-200 flex-shrink-0 mt-1" />
+                        <span className="font-medium">{benefit}</span>
+                      </motion.li>
                     ))}
                   </ul>
                 </CardContent>
               </Card>
-            </motion.div>
+              <div className="bg-muted p-8 rounded-2xl border-2 border-dashed border-border text-center">
+                <h3 className="font-bold text-xl mb-4">{t('cta.title')}</h3>
+                <p className="text-sm text-muted-foreground mb-6">{t('cta.subtitle')}</p>
+                <Button asChild className="w-full rounded-full h-12 font-bold bg-primary hover:bg-primary-dark">
+                  <a href="/contact">{t('nav.letsTalk')}</a>
+                </Button>
+              </div>
+            </div>
           </aside>
         </div>
       </div>

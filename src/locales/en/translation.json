@@ -33,7 +33,243 @@
       "searchengineoptimization": "Search Engine Optimization (SEO)",
       "payperclickadvertising": "Pay-Per-Click Advertising (PPC)",
       "contentmarketing": "Content Marketing",
-      "webdesigndevelopment": "Web Design & Development"
+      "emailmarketing": "Email Marketing",
+      "webdesigndevelopment": "Web Design & Development",
+      "brandidentitydesign": "Brand Identity & Design",
+      "analyticsreporting": "Analytics & Reporting",
+      "conversionrateoptimization": "Conversion Rate Optimization"
+    },
+    "details": {
+      "digital-marketing-strategy": {
+        "subtitle": "A roadmap for your digital dominance.",
+        "description": "We craft bespoke digital marketing strategies that align with your business goals, ensuring every marketing riyal spent contributes to your bottom line. Our data-first approach identifies your most profitable channels.",
+        "keyFeatures": [
+          "Comprehensive Market Analysis",
+          "Competitor Benchmarking",
+          "Multi-channel Growth Roadmaps",
+          "Budget Allocation Optimization",
+          "KPI & Goal Definition"
+        ],
+        "benefits": [
+          "Aligned Marketing Efforts",
+          "Higher ROI on Ad Spend",
+          "Clear Competitive Advantage",
+          "Scalable Growth Framework"
+        ],
+        "process": [
+          { "title": "Discovery", "description": "We dive deep into your business model and objectives." },
+          { "title": "Analysis", "description": "Evaluating market trends and competitor strengths." },
+          { "title": "Strategy", "description": "Developing a tailored multi-channel action plan." },
+          { "title": "Execution", "description": "Rolling out the strategy with constant monitoring." }
+        ]
+      },
+      "social-media-management": {
+        "subtitle": "Build a community, not just a following.",
+        "description": "Engage your audience where they live. We handle everything from content creation to community management across Instagram, TikTok, LinkedIn, and Snapchat, tailored specifically for the Saudi market.",
+        "keyFeatures": [
+          "Platform-Specific Content Strategy",
+          "Professional Photography & Videography",
+          "Community Engagement & Response",
+          "Influencer Partnership Management",
+          "Paid Social Advertising Integration"
+        ],
+        "benefits": [
+          "Increased Brand Awareness",
+          "Higher Engagement Rates",
+          "Direct Customer Feedback",
+          "Stronger Brand Loyalty"
+        ],
+        "process": [
+          { "title": "Audit", "description": "Evaluating your current social presence and reach." },
+          { "title": "Creative", "description": "Designing high-impact visuals and copy." },
+          { "title": "Posting", "description": "Optimized scheduling for peak audience activity." },
+          { "title": "Reports", "description": "Monthly deep-dives into growth metrics." }
+        ]
+      },
+      "search-engine-optimization": {
+        "subtitle": "Dominate the search results in Riyadh and beyond.",
+        "description": "Our SEO experts use white-hat techniques to improve your rankings for the keywords that matter. From technical audits to high-quality backlink building, we ensure your site stays on top.",
+        "keyFeatures": [
+          "Comprehensive Keyword Research",
+          "Technical On-Page Optimization",
+          "High-Authority Backlink Building",
+          "Local SEO for Saudi Cities",
+          "Content SEO Strategy"
+        ],
+        "benefits": [
+          "Increased Organic Traffic",
+          "Lower Acquisition Costs",
+          "Long-term Search Visibility",
+          "Enhanced Site Authority"
+        ],
+        "process": [
+          { "title": "Audit", "description": "Finding technical hurdles preventing ranking." },
+          { "title": "Optimization", "description": "Fixing on-site elements and metadata." },
+          { "title": "Content", "description": "Creating keyword-rich, valuable articles." },
+          { "title": "Authority", "description": "Building high-quality external links." }
+        ]
+      },
+      "pay-per-click-advertising": {
+        "subtitle": "Instant traffic, measurable results.",
+        "description": "Get in front of customers exactly when they are searching for your services. We manage high-converting Google Ads and Social Ads campaigns focused on maximizing your return on ad spend (ROAS).",
+        "keyFeatures": [
+          "Google Search & Display Ads",
+          "Retargeting Campaigns",
+          "Landing Page Optimization",
+          "A/B Split Testing",
+          "Conversion Tracking Setup"
+        ],
+        "benefits": [
+          "Immediate Traffic Boost",
+          "Highly Targeted Reach",
+          "Full Spending Control",
+          "Measurable Performance"
+        ],
+        "process": [
+          { "title": "Research", "description": "Selecting high-intent, low-cost keywords." },
+          { "title": "Setup", "description": "Creating compelling ad copy and visuals." },
+          { "title": "Launch", "description": "Activating campaigns with precise targeting." },
+          { "title": "Optimize", "description": "Daily adjustments to improve CPC and ROAS." }
+        ]
+      },
+      "content-marketing": {
+        "subtitle": "Content that converts and commands attention.",
+        "description": "We tell your brand's story through compelling blog posts, whitepapers, and videos. Our content is designed to educate your audience and build trust, leading to higher conversion rates over time.",
+        "keyFeatures": [
+          "Content Strategy Development",
+          "SEO-optimized Copywriting",
+          "Visual Storytelling & Infographics",
+          "Video Content Production",
+          "Content Distribution & PR"
+        ],
+        "benefits": [
+          "Established Thought Leadership",
+          "Inbound Lead Generation",
+          "Improved SEO Rankings",
+          "Educated Customer Base"
+        ],
+        "process": [
+          { "title": "Ideation", "description": "Finding topics that resonate with your users." },
+          { "title": "Production", "description": "Drafting and designing high-quality assets." },
+          { "title": "Review", "description": "Polishing content for tone and accuracy." },
+          { "title": "Publish", "description": "Strategic distribution across channels." }
+        ]
+      },
+      "email-marketing": {
+        "subtitle": "Direct access to your customers' inboxes.",
+        "description": "Nurture leads and drive repeat business with personalized email campaigns. We design automation flows and newsletters that deliver value and keep your brand top-of-mind.",
+        "keyFeatures": [
+          "Automation & Drip Campaigns",
+          "Newsletter Design & Copy",
+          "List Segmentation & Cleaning",
+          "Performance Analytics & Testing",
+          "GDPR & Compliance Management"
+        ],
+        "benefits": [
+          "Direct Customer Access",
+          "High Conversion Rates",
+          "Increased Customer Lifetime Value",
+          "Low Cost Per Engagement"
+        ],
+        "process": [
+          { "title": "Setup", "description": "Integrating ESP and cleaning data lists." },
+          { "title": "Flows", "description": "Building automated welcome and sales sequences." },
+          { "title": "Campaigns", "description": "Creating scheduled promotional broadcasts." },
+          { "title": "Refine", "description": "Testing subject lines and click-through rates." }
+        ]
+      },
+      "web-design-development": {
+        "subtitle": "High-performance websites for modern brands.",
+        "description": "Your website is your digital storefront. We build fast, responsive, and SEO-friendly websites that provide an exceptional user experience and drive conversions on all devices.",
+        "keyFeatures": [
+          "Custom UI/UX Design",
+          "Responsive Mobile-first Development",
+          "E-commerce (Shopify/WooCommerce)",
+          "Performance & Speed Optimization",
+          "CMS Integration & Training"
+        ],
+        "benefits": [
+          "Reduced Bounce Rates",
+          "Increased Trust & Credibility",
+          "Seamless User Journeys",
+          "Future-proof Technology"
+        ],
+        "process": [
+          { "title": "Blueprint", "description": "Sitemap and wireframe development." },
+          { "title": "Design", "description": "Creating the visual UI and style guide." },
+          { "title": "Build", "description": "Clean, fast, and secure coding phase." },
+          { "title": "Launch", "description": "Rigorous testing and domain deployment." }
+        ]
+      },
+      "brand-identity-design": {
+        "subtitle": "A visual identity that resonates and lasts.",
+        "description": "We define how the world perceives your brand. From logo design to full brand guidelines, we create cohesive visual systems that reflect your values and attract your ideal customers.",
+        "keyFeatures": [
+          "Logo & Visual Identity Design",
+          "Brand Voice & Messaging",
+          "Typography & Color Systems",
+          "Marketing Collateral Design",
+          "Brand Strategy Workshops"
+        ],
+        "benefits": [
+          "Memorable Brand Image",
+          "Consistent Market Presence",
+          "Instant Professionalism",
+          "Emotional Connection"
+        ],
+        "process": [
+          { "title": "Insight", "description": "Understanding your brand DNA and values." },
+          { "title": "Concept", "description": "Developing initial visual directions." },
+          { "title": "Refine", "description": "Polishing the chosen identity system." },
+          { "title": "Guidelines", "description": "Creating the master brand book." }
+        ]
+      },
+      "analytics-reporting": {
+        "subtitle": "Data-driven decisions for smarter growth.",
+        "description": "Stop guessing and start knowing. We set up comprehensive tracking and provide clear, actionable reports that show exactly how your marketing is performing and where to optimize.",
+        "keyFeatures": [
+          "GA4 & GTM Implementation",
+          "Custom Data Dashboards",
+          "Conversion Attribution Modeling",
+          "Weekly/Monthly Performance Audits",
+          "ROI Tracking & Forecasting"
+        ],
+        "benefits": [
+          "Complete Spending Clarity",
+          "Data-backed Strategy Pivots",
+          "Identified Growth Opportunities",
+          "Actionable Insights Only"
+        ],
+        "process": [
+          { "title": "Tracking", "description": "Implementing pixel and event tracking." },
+          { "title": "Dashboard", "description": "Building visual real-time reports." },
+          { "title": "Insights", "description": "Analyzing data to find winning patterns." },
+          { "title": "Action", "description": "Updating strategy based on findings." }
+        ]
+      },
+      "conversion-rate-optimization": {
+        "subtitle": "Turn your existing traffic into revenue.",
+        "description": "We optimize your website's performance by identifying and removing friction points in the user journey. More leads from the same traffic means lower costs and higher profits.",
+        "keyFeatures": [
+          "User Behavior Analysis (Heatmaps)",
+          "Landing Page A/B Testing",
+          "Checkout & Form Optimization",
+          "UX/UI Friction Audits",
+          "Psychological Trigger Implementation"
+        ],
+        "benefits": [
+          "Lower Lead Costs",
+          "Increased Sales Volume",
+          "Better User Experience",
+          "Maximized Website Value"
+        ],
+        "process": [
+          { "title": "Audit", "description": "Using heatmaps to see where users drop." },
+          { "title": "Hypothesis", "description": "Predicting changes that will boost sales." },
+          { "title": "Test", "description": "Running split tests on site variants." },
+          { "title": "Implement", "description": "Scaling the winning elements site-wide." }
+        ]
+      }
     }
   },
   "footer": {
@@ -143,6 +379,84 @@
       }
     ]
   },
+  "packages": {
+    "pageTitle": "Social Media Marketing Packages",
+    "pageSubtitle": "Choose the perfect plan to elevate your brand presence.",
+    "specialOffer": {
+      "title": "Special Launch Offer",
+      "description": "Get 20% off on your first three months when signing an annual contract."
+    },
+    "items": [
+      {
+        "name": "Essential Start",
+        "badge": "Entry Level",
+        "price": "4,999",
+        "currency": "SAR",
+        "period": "/mo",
+        "description": "Perfect for small businesses starting their social journey.",
+        "features": [
+          "2 Platforms Management",
+          "12 Custom Posts Monthly",
+          "Basic Engagement Response",
+          "Monthly Performance Report",
+          "Content Calendar Planning"
+        ],
+        "commitment": {
+          "title": "Quarterly Commitment",
+          "total": "14,997 SAR",
+          "insteadOf": "16,000 SAR",
+          "save": "Save 1,003 SAR"
+        },
+        "cta": "Get Started"
+      },
+      {
+        "name": "Growth Pro",
+        "badge": "Most Popular",
+        "price": "8,499",
+        "currency": "SAR",
+        "period": "/mo",
+        "description": "Advanced strategy for businesses ready to dominate.",
+        "features": [
+          "4 Platforms Management",
+          "24 Custom Posts Monthly",
+          "Priority Engagement Response",
+          "Bi-weekly Performance Deep-dives",
+          "Influencer Outreach Management",
+          "Paid Ads Setup & Monitoring"
+        ],
+        "commitment": {
+          "title": "6-Month Commitment",
+          "total": "50,994 SAR",
+          "insteadOf": "55,000 SAR",
+          "save": "Save 4,006 SAR"
+        },
+        "cta": "Choose Pro"
+      },
+      {
+        "name": "Enterprise Plus",
+        "badge": "Best Value",
+        "price": "14,999",
+        "currency": "SAR",
+        "period": "/mo",
+        "description": "Full-service digital dominance for large organizations.",
+        "features": [
+          "Unlimited Platforms",
+          "Daily Professional Content",
+          "24/7 Community Management",
+          "Video Content Production",
+          "Full SEO Integration",
+          "Dedicated Account Manager"
+        ],
+        "commitment": {
+          "title": "Annual Commitment",
+          "total": "179,988 SAR",
+          "insteadOf": "200,000 SAR",
+          "save": "Save 20,012 SAR"
+        },
+        "cta": "Contact for Quote"
+      }
+    ]
+  },
   "breadcrumbs": {
     "home": "Home",
     "services": "Services",
@@ -211,6 +525,19 @@
         "stats": [
           { "value": "300%", "label": "Booking Growth" },
           { "value": "12K", "label": "Monthly Visitors" }
+        ]
+      },
+      "accurate-system": {
+        "title": "Accurate System Tech",
+        "challenge": "Outdated digital presence that didn't reflect their status as tech leaders.",
+        "services": [
+          { "category": "Web Development", "description": "High-performance corporate portal." },
+          { "category": "SEO", "description": "Technical search optimization." }
+        ],
+        "results": { "summary": "220% increase in qualified B2B leads." },
+        "stats": [
+          { "value": "220%", "label": "Lead Increase" },
+          { "value": "85%", "label": "Search Rank" }
         ]
       }
     }
