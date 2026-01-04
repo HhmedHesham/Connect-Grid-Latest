@@ -30,7 +30,7 @@ export function PortfolioSection() {
           {PORTFOLIO_ITEMS.map((item, index) => {
             const translated = t(`caseStudies.details.${item.slug}`, { returnObjects: true }) as any;
             const serviceCount = translated?.services?.length || 0;
-            const primaryCategory = translated?.services?.[0]?.category || item.category;
+            const primaryCategory = translated?.services?.[0]?.category;
             return (
               <motion.div
                 key={item.slug}
@@ -49,9 +49,11 @@ export function PortfolioSection() {
                       />
                       <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500" />
                       <div className="absolute top-4 left-4 rtl:right-4 rtl:left-auto flex gap-2">
-                        <Badge className="bg-white/90 backdrop-blur text-[10px] uppercase tracking-widest font-black text-primary border-none">
-                          {primaryCategory}
-                        </Badge>
+                        {primaryCategory && (
+                          <Badge className="bg-white/90 backdrop-blur text-[10px] uppercase tracking-widest font-black text-primary border-none">
+                            {primaryCategory}
+                          </Badge>
+                        )}
                         {serviceCount > 1 && (
                           <Badge className="bg-primary/90 text-white border-none text-[10px] uppercase tracking-widest font-black flex items-center gap-1">
                             <Layers className="h-3 w-3" />

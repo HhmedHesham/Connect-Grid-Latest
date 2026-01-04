@@ -111,9 +111,9 @@ export function Header() {
       "sticky top-0 z-50 w-full transition-all duration-300",
       isScrolled ? "bg-background/90 backdrop-blur-md border-b shadow-sm" : "bg-transparent"
     )}>
-      <div className="container mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="container mx-auto flex h-20 md:h-24 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center" onClick={() => setIsOpen(false)}>
-          <Logo className="h-10 md:h-12 w-auto text-foreground transition-transform hover:scale-105 duration-300" />
+          <Logo className="h-12 md:h-14 w-auto text-foreground transition-transform hover:scale-105 duration-300" />
         </Link>
         <nav className="hidden md:flex items-center gap-8">
           {navItems()}

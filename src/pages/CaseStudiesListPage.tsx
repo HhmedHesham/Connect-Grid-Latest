@@ -75,7 +75,7 @@ export function CaseStudiesListPage() {
           >
             <AnimatePresence mode="popLayout">
               {filteredStudies.map((item, index) => {
-                const primaryCategory = item.services[0]?.category || 'Project';
+                const primaryCategory = item.services[0]?.category;
                 const hasMore = item.services.length > 1;
                 return (
                   <motion.div
@@ -96,9 +96,11 @@ export function CaseStudiesListPage() {
                           />
                           <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500" />
                           <div className="absolute top-4 left-4 rtl:right-4 rtl:left-auto flex gap-2 items-center">
-                            <Badge className="bg-white/90 backdrop-blur text-[10px] uppercase tracking-widest font-black text-primary border-none">
-                              {primaryCategory}
-                            </Badge>
+                            {primaryCategory && (
+                              <Badge className="bg-white/90 backdrop-blur text-[10px] uppercase tracking-widest font-black text-primary border-none">
+                                {primaryCategory}
+                              </Badge>
+                            )}
                             {hasMore && (
                               <Badge variant="secondary" className="bg-primary/90 text-white border-none text-[10px] uppercase tracking-widest font-black flex items-center gap-1">
                                 <Layers className="h-3 w-3" />

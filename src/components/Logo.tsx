@@ -3,7 +3,7 @@ export const Logo: React.FC<{ className?: string }> = ({ className }) => {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 240 60"
+      viewBox="0 0 240 80"
       className={className}
       aria-label="Connect Grid Logo"
     >
@@ -14,7 +14,7 @@ export const Logo: React.FC<{ className?: string }> = ({ className }) => {
         </linearGradient>
       </defs>
       {/* Network/Node Icon */}
-      <g transform="translate(10, 10)">
+      <g transform="translate(10, 15)">
         {/* Connection Lines */}
         <line x1="10" y1="10" x2="30" y2="10" stroke="currentColor" strokeWidth="2" strokeDasharray="2,2" />
         <line x1="10" y1="10" x2="10" y2="30" stroke="currentColor" strokeWidth="2" />
@@ -27,20 +27,32 @@ export const Logo: React.FC<{ className?: string }> = ({ className }) => {
         <circle cx="10" cy="30" r="3" fill="currentColor" opacity="0.6" />
         <circle cx="30" cy="30" r="5" fill="url(#logo-gradient)" />
         {/* Stylized 'C' curve hint */}
-        <path d="M35,20 A15,15 0 1,0 35,40" fill="none" stroke="url(#logo-gradient)" strokeWidth="3" strokeLinecap="round" />
+        <path d="M35,15 A20,20 0 1,0 35,45" fill="none" stroke="url(#logo-gradient)" strokeWidth="3" strokeLinecap="round" />
       </g>
-      {/* Modern Typography */}
+      {/* Two-Line Modern Typography */}
       <text
         x="65"
-        y="38"
+        y="34"
         fontFamily="Inter, sans-serif"
-        fontSize="24"
-        fontWeight="800"
         fill="currentColor"
         letterSpacing="-0.5"
       >
-        CONNECT
-        <tspan fill="url(#logo-gradient)" fontWeight="900">GRID</tspan>
+        <tspan 
+          x="65" 
+          fontWeight="800" 
+          fontSize="22"
+        >
+          CONNECT
+        </tspan>
+        <tspan 
+          x="65" 
+          dy="1.1em" 
+          fontWeight="900" 
+          fontSize="26" 
+          fill="url(#logo-gradient)"
+        >
+          GRID
+        </tspan>
       </text>
     </svg>
   );
