@@ -14,7 +14,7 @@
     "careers": "Careers",
     "contact": "Contact",
     "letsTalk": "Let's Talk",
-    "language": "العربية",
+    "language": "العربي��",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service"
   },
@@ -42,7 +42,7 @@
     "details": {
       "digital-marketing-strategy": {
         "subtitle": "A roadmap for your digital dominance.",
-        "description": "We craft bespoke digital marketing strategies that align with your business goals, ensuring every marketing riyal spent contributes to your bottom line.",
+        "description": "We craft bespoke digital marketing strategies that align with your business goals, ensuring every marketing riyal spent contributes to your bottom line. Our data-driven approach combines market analysis with competitive intelligence.",
         "keyFeatures": ["Market Analysis", "Competitor Benchmarking", "Growth Roadmaps", "KPI Definition"],
         "benefits": ["Aligned Efforts", "Higher ROI", "Competitive Edge"],
         "process": [
@@ -98,84 +98,23 @@
         "author": "Hassan ElSayed",
         "date": "2024-05-15",
         "excerpt": "Search Engine Optimization is constantly evolving. Dominate the SERPs in 2024.",
-        "content": ["The digital landscape is in a perpetual state of flux, and SEO is no exception. What worked last year might not be as effective today. As we navigate 2024, understanding the core pillars of modern SEO is crucial for any business looking to increase its online visibility. This guide will walk you through the essential components of a successful SEO strategy."]
+        "content": ["Search Engine Optimization is not a one-time setup; it's a marathon. In 2024, the focus has shifted heavily towards E-E-A-T and technical performance.", "At Connect Grid, we prioritize high-quality, authoritative content that actually answers user questions.", "Staying ahead of algorithm updates is key to maintaining high rankings and organic traffic growth."]
       },
       "5-social-media-trends-to-watch": {
         "title": "5 Social Media Trends Your Business Can't Ignore",
         "author": "Omar AlKhateb",
         "date": "2024-05-10",
         "excerpt": "From the rise of AI-driven content to the dominance of short-form video.",
-        "content": ["Social media is a fast-paced world where trends can emerge and fade in the blink of an eye. For businesses, staying ahead of the curve is essential to maintaining relevance and effectively engaging with their audience. Here are five key trends that are defining the social media landscape this year."]
+        "content": ["Social media is changing faster than ever. Short-form video is king across TikTok, Reels, and YouTube Shorts.", "AI tools are now essential for streamlining content production while maintaining personal engagement.", "Authenticity is the most valuable currency in 2024. Users crave real human stories over polished corporate ads."]
+      },
+      "ppc-vs-seo-which-is-right-for-you": {
+        "title": "PPC vs. SEO: Which Is Right for Your Business?",
+        "author": "Ahmed Hesham",
+        "date": "2024-05-01",
+        "excerpt": "Understanding when to invest in paid search versus organic growth strategies.",
+        "content": ["Should you pay for clicks or wait for organic growth? The answer depends on your immediate needs and long-term goals.", "PPC offers instant visibility and is great for testing new markets or specific seasonal promotions.", "SEO builds a foundation of trust and authority that pays dividends for years to come without per-click costs."]
       }
     }
-  },
-  "careers": {
-    "title": "Careers",
-    "subtitle": "Join the Connect Grid team. Explore current job openings.",
-    "joinUsTitle": "Join Us",
-    "joinUsSubtitle": "We're always looking for talented individuals.",
-    "applyNow": "Apply Now",
-    "noOpenings": "No open positions at the moment. Please check back later!",
-    "openings": [
-      {
-        "title": "Digital Marketing Specialist",
-        "location": "Riyadh, Saudi Arabia",
-        "type": "Full-time",
-        "description": "Develop and optimize digital marketing campaigns across various platforms."
-      }
-    ]
-  },
-  "packages": {
-    "pageTitle": "Social Media Marketing Packages",
-    "pageSubtitle": "Choose the perfect plan to elevate your brand presence.",
-    "specialOffer": {
-      "title": "Special Launch Offer",
-      "description": "Get 20% off on your first three months."
-    },
-    "items": [
-      {
-        "name": "Essential Start",
-        "badge": "Entry Level",
-        "price": "4,999",
-        "currency": "SAR",
-        "period": "/mo",
-        "description": "Perfect for small businesses starting their social journey.",
-        "features": ["2 Platforms", "12 Custom Posts", "Engagement Response"],
-        "commitment": { "title": "Quarterly", "total": "14,997 SAR", "insteadOf": "16,497 SAR", "save": "Save 1,500 SAR" },
-        "cta": "Get Started"
-      },
-      {
-        "name": "Growth Pro",
-        "badge": "Most Popular",
-        "price": "8,499",
-        "currency": "SAR",
-        "period": "/mo",
-        "description": "Advanced strategy for businesses ready to dominate.",
-        "features": ["4 Platforms", "24 Custom Posts", "Ads Monitoring"],
-        "commitment": { "title": "6-Month", "total": "22,197 SAR", "insteadOf": "25,497 SAR", "save": "Save 3,300 SAR" },
-        "cta": "Choose Pro"
-      }
-    ]
-  },
-  "breadcrumbs": {
-    "home": "Home",
-    "services": "Services",
-    "blog": "Blog",
-    "caseStudies": "Case Studies"
-  },
-  "testimonials": {
-    "title": "What Our Clients Say",
-    "subtitle": "Trusted by businesses that demand results.",
-    "items": [
-      { "quote": "Connect Grid transformed our digital presence!", "name": "Dr. Sarah Al-Mansour", "company": "Elaf Dental Center" }
-    ]
-  },
-  "portfolio": {
-    "title": "Related Projects",
-    "subtitle": "Explore our portfolio of successful projects.",
-    "viewCaseStudy": "View Case Study",
-    "viewAll": "View All Case Studies",
-    "moreServices": "+{{count}} more"
   },
   "caseStudies": {
     "listTitle": "Case Studies",
@@ -190,42 +129,29 @@
     "servicesProvided": "Services Provided",
     "details": {
       "elaf-dental-center": { "title": "Elaf Dental Center", "challenge": "Limited online visibility and low patient bookings.", "services": [{ "category": "Digital Marketing", "description": "Growth strategy and SEO." }], "results": { "summary": "300% growth in bookings." }, "stats": [{ "value": "300%", "label": "Growth" }] },
-      "caber-design": { "title": "Caber Design", "challenge": "Needed unique identity system.", "services": [{ "category": "Branding", "description": "Visual identity design." }], "results": { "summary": "Established as top studio." }, "stats": [{ "value": "400%", "label": "Recognition" }] },
-      "arwad-branding": { "title": "Arwad Group", "challenge": "Outdated heritage branding.", "services": [{ "category": "Branding", "description": "Master-brand redesign." }], "results": { "summary": "Unified brand perception." }, "stats": [{ "value": "280%", "label": "Awareness" }] },
       "accurate-system": { "title": "Accurate System Tech", "challenge": "Outdated B2B presence.", "services": [{ "category": "Website", "description": "Performance portal." }], "results": { "summary": "220% increase in leads." }, "stats": [{ "value": "220%", "label": "Leads" }] },
-      "abu-al-ward-phone": { "title": "Abu Al Ward Mobile", "challenge": "Local store to E-commerce transition.", "services": [{ "category": "Website", "description": "E-commerce platform." }], "results": { "summary": "Ranked #1 for local mobile retail." }, "stats": [{ "value": "450%", "label": "Sales" }] },
       "dr-ihab-elsharkawy": { "title": "Dr. Ihab ElSharkawy Clinic", "challenge": "Establishing medical authority.", "services": [{ "category": "Branding", "description": "Medical identity." }], "results": { "summary": "Streamlined patient bookings." }, "stats": [{ "value": "290%", "label": "Appts" }] },
-      "devok-branding": { "title": "Devok Software", "challenge": "Needed enterprise tech trust.", "services": [{ "category": "Branding", "description": "Visual language for tech." }], "results": { "summary": "Secured major gov contracts." }, "stats": [{ "value": "500%", "label": "Contracts" }] },
-      "abo-ali-group": { "title": "Abo Ali Group", "challenge": "Conglomerate identity unification.", "services": [{ "category": "Branding", "description": "Group identity system." }], "results": { "summary": "100% brand consistency." }, "stats": [{ "value": "350%", "label": "Recognition" }] },
+      "al-sebha-stones": { "title": "Al Sebha Stones", "challenge": "Export market B2B branding.", "services": [{ "category": "Website", "description": "B2B catalog." }], "results": { "summary": "Entered regional markets." }, "stats": [{ "value": "380%", "label": "Inquiries" }] },
+      "flexi-car-rental": { "title": "Flexi Car Rental", "challenge": "Manual rental process automation.", "services": [{ "category": "Website", "description": "Automated booking engine." }], "results": { "summary": "Top-rated digital rental." }, "stats": [{ "value": "300+", "label": "Bookings" }] },
+      "wahj-al-shamal": { "title": "Wahj Al Shamal Hospitality", "challenge": "Cultural story in digital space.", "services": [{ "category": "Branding", "description": "Brand story & identity." }], "results": { "summary": "Full launch occupancy." }, "stats": [{ "value": "100%", "label": "Occupancy" }] },
+      "caber-design": { "title": "Caber Design", "challenge": "Identity mirror for precision.", "services": [{ "category": "Branding", "description": "Minimalist identity." }], "results": { "summary": "Established top studio." }, "stats": [{ "value": "400%", "label": "Recognition" }] },
+      "arwad-branding": { "title": "Arwad Group", "challenge": "Heritage modernization.", "services": [{ "category": "Branding", "description": "Brand architecture." }], "results": { "summary": "Unified perception." }, "stats": [{ "value": "280%", "label": "Awareness" }] },
+      "abu-al-ward-phone": { "title": "Abu Al Ward Mobile", "challenge": "Local to E-commerce jump.", "services": [{ "category": "Website", "description": "E-commerce platform." }], "results": { "summary": "Province rank #1." }, "stats": [{ "value": "450%", "label": "Sales" }] },
+      "devok-branding": { "title": "Devok Software", "challenge": "Enterprise tech trust.", "services": [{ "category": "Branding", "description": "Visual language." }], "results": { "summary": "Gov contracts secured." }, "stats": [{ "value": "500%", "label": "Contracts" }] },
+      "abo-ali-group": { "title": "Abo Ali Group", "challenge": "Conglomerate unification.", "services": [{ "category": "Branding", "description": "Group identity system." }], "results": { "summary": "100% consistency." }, "stats": [{ "value": "350%", "label": "Recognition" }] },
       "damcon-identity": { "title": "Damcon Construction", "challenge": "Government tender credibility.", "services": [{ "category": "Branding", "description": "Industrial brand system." }], "results": { "summary": "Increased tender success." }, "stats": [{ "value": "280%", "label": "Success" }] },
       "astiri-luxury": { "title": "Astiri Perfumes", "challenge": "Premium market launch.", "services": [{ "category": "Branding", "description": "Luxury visual language." }], "results": { "summary": "Regional luxury leader." }, "stats": [{ "value": "420%", "label": "Orders" }] },
-      "bareq-pixel": { "title": "Bareq Pixel", "challenge": "Agency launch visibility.", "services": [{ "category": "Website", "description": "Interactive portfolio." }], "results": { "summary": "12 major clients in Q1." }, "stats": [{ "value": "12", "label": "Clients" }] },
-      "al-sebha-stones": { "title": "Al Sebha Stones", "challenge": "Export market B2B branding.", "services": [{ "category": "Branding", "description": "Export-ready identity." }], "results": { "summary": "Entered regional markets." }, "stats": [{ "value": "380%", "label": "Inquiries" }] },
-      "wahj-al-shamal": { "title": "Wahj Al Shamal Hospitality", "challenge": "Cultural hospitalty story.", "services": [{ "category": "Branding", "description": "Brand story & identity." }], "results": { "summary": "Full launch occupancy." }, "stats": [{ "value": "100%", "label": "Occupancy" }] },
-      "al-tarek-industries": { "title": "Al Tarek Food Industries", "challenge": "Traditional food production update.", "services": [{ "category": "Branding", "description": "Packaging redesign." }], "results": { "summary": "60% higher visibility." }, "stats": [{ "value": "250%", "label": "Capacity" }] },
-      "flexi-car-rental": { "title": "Flexi Car Rental", "challenge": "Digital-first rental automation.", "services": [{ "category": "Website", "description": "Automated booking system." }], "results": { "summary": "Top-rated local digital rental." }, "stats": [{ "value": "300+", "label": "Bookings" }] },
-      "reem-al-sidra": { "title": "Reem Al Sidra Real Estate", "challenge": "Luxury property marketing.", "services": [{ "category": "Branding", "description": "Property visual system." }], "results": { "summary": "Accelerated sales cycle." }, "stats": [{ "value": "320%", "label": "Velocity" }] },
-      "shifaa-medical-center": { "title": "Shifaa Medical Center", "challenge": "Medical center transformation.", "services": [{ "category": "Website", "description": "Health services portal." }], "results": { "summary": "Doubled patient volume." }, "stats": [{ "value": "410%", "label": "Bookings" }] },
-      "crepe-juice-branding": { "title": "Crepe & Juice", "challenge": "Street-food franchise branding.", "services": [{ "category": "Branding", "description": "Vibrant visual identity." }], "results": { "summary": "3 locations in one year." }, "stats": [{ "value": "560%", "label": "Engagement" }] }
+      "bareq-pixel": { "title": "Bareq Pixel", "challenge": "Agency launch visibility.", "services": [{ "category": "Website", "description": "Interactive portfolio." }], "results": { "summary": "12 major clients." }, "stats": [{ "value": "12", "label": "Clients" }] },
+      "al-tarek-industries": { "title": "Al Tarek Food Industries", "challenge": "Retail packaging update.", "services": [{ "category": "Branding", "description": "Packaging redesign." }], "results": { "summary": "60% higher visibility." }, "stats": [{ "value": "250%", "label": "Capacity" }] },
+      "reem-al-sidra": { "title": "Reem Al Sidra Real Estate", "challenge": "Luxury property marketing.", "services": [{ "category": "Branding", "description": "Property visual system." }], "results": { "summary": "Accelerated cycle." }, "stats": [{ "value": "320%", "label": "Velocity" }] },
+      "shifaa-medical-center": { "title": "Shifaa Medical Center", "challenge": "Medical portal transformation.", "services": [{ "category": "Website", "description": "Health services portal." }], "results": { "summary": "Doubled patient volume." }, "stats": [{ "value": "410%", "label": "Bookings" }] },
+      "crepe-juice-branding": { "title": "Crepe & Juice", "challenge": "Startup vibrancy.", "services": [{ "category": "Branding", "description": "Vibrant visual identity." }], "results": { "summary": "3 locations in year 1." }, "stats": [{ "value": "560%", "label": "Engagement" }] }
     }
   },
-  "about": {
-    "pageTitle": "About Connect Grid",
-    "pageSubtitle": "Driving digital success through innovation and expertise",
-    "storyTitle": "Our Story",
-    "storyParagraph1": "Founded in Riyadh in 2020, helping local businesses thrive.",
-    "storyParagraph2": "Delivering measurable results through data-driven strategies.",
-    "clientsTitle": "Our Success Network",
-    "clientsSubtitle": "Join 20+ ambitious brands who've achieved growth with us",
-    "teamTitle": "Our Leadership Team",
-    "teamSubtitle": "Meet the experts powering your digital transformation",
-    "team": {
-      "members": [
-        { "name": "Mohammed Abu Khamseen", "title": "Founder & CEO", "bio": "Visionary strategist leading regional powerhouses." },
-        { "name": "Ahmed Hesham", "title": "Head of Operations", "bio": "Optimizing project delivery and operational excellence." },
-        { "name": "Hassan ElSayed", "title": "SEO Director", "bio": "Expert in search algorithms and organic growth." },
-        { "name": "Omar AlKhateb", "title": "Creative Director", "bio": "Leading social media and visual storytelling." }
-      ]
-    }
+  "breadcrumbs": {
+    "home": "Home",
+    "services": "Services",
+    "blog": "Blog",
+    "caseStudies": "Case Studies"
   }
 }

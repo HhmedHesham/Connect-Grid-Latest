@@ -19,7 +19,7 @@ export function CaseStudyDetailPage() {
   const caseStudyStatic = CASE_STUDIES_DETAILS[slugKey];
   const rawTranslated = t(`caseStudies.details.${slugKey}`, { returnObjects: true });
   const caseStudyTranslated = useMemo(() => {
-    return (typeof rawTranslated === 'object' && rawTranslated !== null && !Array.isArray(rawData))
+    return (typeof rawTranslated === 'object' && rawTranslated !== null && !Array.isArray(rawTranslated))
       ? (rawTranslated as any)
       : null;
   }, [rawTranslated]);
@@ -209,12 +209,12 @@ export function CaseStudyDetailPage() {
                   </Button>
                 </Link>
               </div>
-              <Link 
-                to="/case-studies" 
+              <Link
+                to="/case-studies"
                 className="flex items-center justify-center gap-2 text-muted-foreground hover:text-primary transition-colors font-bold group"
               >
                 <ArrowLeft className={cn(
-                  "h-5 w-5 transition-transform", 
+                  "h-5 w-5 transition-transform",
                   isRtl ? "rotate-180 group-hover:translate-x-1" : "group-hover:-translate-x-1"
                 )} />
                 {t('breadcrumbs.caseStudies')}
