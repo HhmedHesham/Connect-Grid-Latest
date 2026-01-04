@@ -151,15 +151,15 @@ export const BLOG_POSTS: Record<string, any> = {
   },
 };
 export const CLIENT_LOGOS = [
-  { name: "InnovateTech", logo: "https://images.unsplash.com/photo-1560179707-f14e90ef3623?q=80&w=2073&auto=format&fit=crop&bg=white" },
-  { name: "TechSolutions", logo: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=2070&auto=format&fit=crop&bg=white" },
-  { name: "EcoGoods", logo: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=2070&auto=format&fit=crop&bg=white" },
-  { name: "FashionForward", logo: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1999&auto=format&fit=crop&bg=white" },
-  { name: "BuildRight", logo: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop&bg=white" },
-  { name: "GourmetKitchen", logo: "https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=2074&auto=format&fit=crop&bg=white" },
+  { name: "Elaf Dental Center", logo: "https://i.ibb.co/4g9whMzF/Elaf-Dental-Aesthetic-Center.webp" },
+  { name: "Accurate System", logo: "https://i.ibb.co/bRB9Cd71/Accurate-Systems.webp" },
+  { name: "Caber Design", logo: "https://i.ibb.co/h190Z86b/Caber.webp" },
+  { name: "Dr. Ihab Elsharkawy", logo: "https://i.ibb.co/BVb3KMcY/Dr-Ihab-Elsharkawy.webp" },
+  { name: "Abu Al Ward Phone", logo: "https://i.ibb.co/XwkHNNK/Abu-elward-Phone.webp" },
+  { name: "Shifaa Medical Center", logo: "https://i.ibb.co/svjkDR4V/Shifaa-Medical-Center.webp" },
 ];
 export const TEAM_MEMBERS = [
-  { name: "Hisham Ar-Rassy", avatar: "https://i.pravatar.cc/150?img=11" },
+  { name: "Mohammed Abu Khamseen", avatar: "https://i.pravatar.cc/150?img=11" },
   { name: "Ahmed Hesham", avatar: "https://i.pravatar.cc/150?img=12" },
   { name: "Hassan ElSayed", avatar: "https://i.pravatar.cc/150?img=13" },
   { name: "Omar AlKhateb", avatar: "https://i.pravatar.cc/150?img=14" },

@@ -738,9 +738,18 @@
     "storyTitle": "Our Story",
     "storyParagraph1": "Founded in Riyadh in 2020, Connect Grid started as a passion project to help local businesses thrive in the digital age.",
     "storyParagraph2": "Our mission is simple: deliver measurable results through data-driven strategies and creative excellence.",
-    "clientsTitle": "Trusted Partners",
-    "clientsSubtitle": "Join 50+ ambitious brands who've achieved growth with us",
+    "clientsTitle": "Our Trusted Clients",
+    "clientsSubtitle": "Join 20+ ambitious brands who've achieved growth with us",
     "teamTitle": "Our Leadership Team",
-    "teamSubtitle": "Meet the experts powering your digital transformation"
+    "teamSubtitle": "Meet the experts powering your digital transformation",
+    "team": {
+      "members": [
+        {
+          "name": "Mohammed Abu Khamseen",
+          "title": "Founder & CEO",
+          "bio": "A visionary strategist with over a decade of experience in the Saudi digital market, leading Connect Grid to deliver excellence for regional powerhouses."
+        }
+      ]
+    }
   }
 }

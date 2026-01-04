@@ -12,7 +12,8 @@ interface TeamMemberTranslation {
 }
 export function AboutPage() {
   const { t } = useTranslation();
-  const rawTeam = t('team.members', { returnObjects: true });
+  // Robust selector for team members array from translations
+  const rawTeam = t('about.team.members', { returnObjects: true });
   const teamMembersContent = Array.isArray(rawTeam) ? (rawTeam as TeamMemberTranslation[]) : [];
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -73,8 +74,8 @@ export function AboutPage() {
           </div>
         </div>
       </section>
-      {/* Clients Section */}
-      <section className="py-16 md:py-24 bg-muted/30">
+      {/* Clients Section - Updated with squared portfolio assets */}
+      <section className="py-16 md:py-24 bg-muted/30 dark:bg-muted/5">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-text-primary dark:text-white">{t('about.clientsTitle')}</h2>
@@ -89,8 +90,12 @@ export function AboutPage() {
           >
             {CLIENT_LOGOS.map((client, index) => (
               <motion.div key={index} variants={itemVariants} className="group">
-                <div className="bg-white dark:bg-card p-6 rounded-xl border border-transparent group-hover:border-primary/20 transition-all duration-300 group-hover:shadow-lg flex items-center justify-center grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 h-32">
-                  <img src={client.logo} alt={client.name} className="max-h-full max-w-full object-contain" />
+                <div className="bg-white dark:bg-card p-4 rounded-xl border border-transparent group-hover:border-primary/20 transition-all duration-300 group-hover:shadow-lg flex items-center justify-center grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 h-28 w-full overflow-hidden">
+                  <img 
+                    src={client.logo} 
+                    alt={client.name} 
+                    className="max-h-full max-w-full object-contain transform group-hover:scale-110 transition-transform duration-500" 
+                  />
                 </div>
               </motion.div>
             ))}
@@ -119,7 +124,7 @@ export function AboutPage() {
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                 >
-                  <Card className="text-center h-full hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 border-none bg-muted/50 dark:bg-card shadow-sm">
+                  <Card className="text-center h-full hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 border-none bg-muted/50 dark:bg-card shadow-sm group">
                     <CardHeader className="items-center pb-2">
                       <div className="relative mb-6">
                         <div className="absolute inset-0 bg-primary/20 rounded-full blur-xl group-hover:blur-2xl transition-all duration-300"></div>
