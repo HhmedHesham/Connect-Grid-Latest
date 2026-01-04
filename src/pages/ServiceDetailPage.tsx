@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { SERVICES } from '@/constants';
 import { Breadcrumbs } from '@/components/shared/Breadcrumbs';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
 import { Seo } from '@/components/shared/Seo';
 import { cn } from '@/lib/utils';
 interface ProcessStep {
@@ -102,8 +103,8 @@ export function ServiceDetailPage() {
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
                 {serviceData.keyFeatures.map((feature, index) => (
-                  <motion.div 
-                    key={index} 
+                  <motion.div
+                    key={index}
                     initial={{ opacity: 0, x: -10 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
@@ -173,8 +174,8 @@ export function ServiceDetailPage() {
                 <CardContent>
                   <ul className="space-y-6">
                     {serviceData.benefits.map((benefit, index) => (
-                      <motion.li 
-                        key={index} 
+                      <motion.li
+                        key={index}
                         initial={{ opacity: 0, x: 20 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         transition={{ delay: index * 0.1 }}

@@ -17,7 +17,9 @@ export function TestimonialsCarousel() {
   const plugin = React.useRef(
     Autoplay({ delay: 5000, stopOnInteraction: true })
   );
-  const testimonialsContent = t('testimonials.items', { returnObjects: true }) as Array<{ quote: string; name: string; company: string }>;
+  const rawItems = t('testimonials.items', { returnObjects: true });
+  const testimonialsContent = Array.isArray(rawItems) ? (rawItems as Array<{ quote: string; name: string; company: string }>) : [];
+  if (testimonialsContent.length === 0) return null;
   return (
     <section className="py-16 md:py-24 bg-background">
       <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

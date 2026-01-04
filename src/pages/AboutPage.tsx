@@ -12,7 +12,8 @@ interface TeamMemberTranslation {
 }
 export function AboutPage() {
   const { t } = useTranslation();
-  const teamMembersContent = (t('team.members', { returnObjects: true }) as TeamMemberTranslation[]) || [];
+  const rawTeam = t('team.members', { returnObjects: true });
+  const teamMembersContent = Array.isArray(rawTeam) ? (rawTeam as TeamMemberTranslation[]) : [];
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
@@ -105,7 +106,7 @@ export function AboutPage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {TEAM_MEMBERS.map((member, index) => {
-              const translated = teamMembersContent[index] || {
+              const translated = teamMembersContent?.[index] || {
                 name: member.name,
                 title: "Expert",
                 bio: "Digital Marketing professional at Connect Grid."
