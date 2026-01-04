@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { NavHashLink } from 'react-router-hash-link';
+import { HashLink } from 'react-router-hash-link';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Sun, Moon, ChevronDown, MessageSquare } from 'lucide-react';
@@ -32,6 +32,13 @@ export function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
   const navLinkClasses = "text-sm font-medium transition-colors hover:text-primary";
+  const getIsActive = (href: string) => {
+    const [path, hash] = href.split('#');
+    const isHome = path === '/' || path === '';
+    const pathMatch = isHome ? location.pathname === '/' : location.pathname === path;
+    const hashMatch = hash ? location.hash === `#${hash}` : !location.hash;
+    return pathMatch && hashMatch;
+  };
   const navItems = (isMobile = false) => (
     <>
       {isMobile ? (
@@ -43,7 +50,7 @@ export function Header() {
                 key={service.slug}
                 to={`/services/${service.slug}`}
                 onClick={() => setIsOpen(false)}
-                className="text-sm py-1 hover:text-primary"
+                className={cn("text-sm py-1 hover:text-primary", location.pathname === `/services/${service.slug}` && "text-primary font-bold")}
               >
                 {t(`services.full.${service.slug.replace(/-/g, '')}`)}
               </Link>
@@ -55,7 +62,7 @@ export function Header() {
         </div>
       ) : (
         <DropdownMenu>
-          <DropdownMenuTrigger className={cn(navLinkClasses, "flex items-center gap-1 outline-none")}>
+          <DropdownMenuTrigger className={cn(navLinkClasses, "flex items-center gap-1 outline-none", location.pathname.startsWith('/services') && "text-primary font-bold")}>
             {t('nav.services')} <ChevronDown className="h-4 w-4" />
           </DropdownMenuTrigger>
           <DropdownMenuContent className="w-64 p-2 shadow-xl border-primary/10">
@@ -73,24 +80,18 @@ export function Header() {
       )}
       {NAV_LINKS.map((link) => {
         const isHash = link.href.includes('#');
-        const linkPath = link.href.split('#')[0];
-        const linkHash = isHash ? link.href.split('#')[1] : null;
-        // Active state logic
-        const isActive = location.pathname === (linkPath || '/') && (!linkHash || location.hash === '#' + linkHash);
+        const isActive = getIsActive(link.href);
         if (isHash) {
           return (
-            <NavHashLink
+            <HashLink
               key={link.key}
               smooth
               to={link.href}
               onClick={() => setIsOpen(false)}
-              className={cn(
-                navLinkClasses,
-                isActive && "text-primary font-bold"
-              )}
+              className={cn(navLinkClasses, isActive && "text-primary font-bold")}
             >
               {t(`nav.${link.key}`)}
-            </NavHashLink>
+            </HashLink>
           );
         }
         return (
@@ -98,10 +99,7 @@ export function Header() {
             key={link.key}
             to={link.href}
             onClick={() => setIsOpen(false)}
-            className={cn(
-              navLinkClasses,
-              isActive && "text-primary font-bold"
-            )}
+            className={cn(navLinkClasses, isActive && "text-primary font-bold")}
           >
             {t(`nav.${link.key}`)}
           </Link>

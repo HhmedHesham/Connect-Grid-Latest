@@ -5,17 +5,17 @@ import { motion } from 'framer-motion';
 import { Linkedin, Facebook, Instagram, Twitter } from 'lucide-react';
 import { Logo } from '@/components/Logo';
 import { NAV_LINKS, SOCIAL_LINKS, CONTACT_DETAILS } from '@/constants';
+import { cn } from '@/lib/utils';
 export function Footer() {
   const { t } = useTranslation();
   const location = useLocation();
   const currentYear = new Date().getFullYear();
-  const isActive = (href: string): boolean => {
-    const linkPath = href.split('#')[0] || '/';
-    const linkHash = href.split('#')[1];
-    return (
-      location.pathname === linkPath &&
-      (!linkHash || location.hash === `#${linkHash}`)
-    );
+  const getIsActive = (href: string) => {
+    const [path, hash] = href.split('#');
+    const isHome = path === '/' || path === '';
+    const pathMatch = isHome ? location.pathname === '/' : location.pathname === path;
+    const hashMatch = hash ? location.hash === `#${hash}` : !location.hash;
+    return pathMatch && hashMatch;
   };
   return (
     <motion.footer
@@ -52,14 +52,14 @@ export function Footer() {
             <ul className="space-y-3">
               {NAV_LINKS.map((link) => {
                 const isHash = link.href.includes('#');
-                const linkActive = isActive(link.href);
+                const isActive = getIsActive(link.href);
                 if (isHash) {
                   return (
                     <li key={link.key}>
                       <HashLink
                         smooth
                         to={link.href}
-                        className={`text-sm text-muted-foreground hover:text-primary transition-colors ${linkActive ? 'text-primary font-bold' : ''}`}
+                        className={cn("text-sm text-muted-foreground hover:text-primary transition-colors", isActive && "text-primary font-bold")}
                       >
                         {t(`nav.${link.key}`)}
                       </HashLink>
@@ -68,9 +68,9 @@ export function Footer() {
                 }
                 return (
                   <li key={link.key}>
-                    <Link 
-                      to={link.href} 
-                      className={`text-sm text-muted-foreground hover:text-primary transition-colors ${linkActive ? 'text-primary font-bold' : ''}`}
+                    <Link
+                      to={link.href}
+                      className={cn("text-sm text-muted-foreground hover:text-primary transition-colors", isActive && "text-primary font-bold")}
                     >
                       {t(`nav.${link.key}`)}
                     </Link>
