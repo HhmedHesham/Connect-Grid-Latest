@@ -1,36 +1,34 @@
+import React from 'react';
 import { useParams, Navigate, Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Breadcrumbs } from '@/components/shared/Breadcrumbs';
 import { CASE_STUDIES_DETAILS } from '@/constants';
 import { Seo } from '@/components/shared/Seo';
-import { Target, Sparkles, BarChart2, ArrowLeft, ChevronRight } from 'lucide-react';
+import { Target, Sparkles, BarChart2, ArrowLeft, ChevronRight, ExternalLink } from 'lucide-react';
 import { Logo } from '@/components/Logo';
 import { cn } from '@/lib/utils';
 export function CaseStudyDetailPage() {
   const { slug } = useParams<{ slug: string }>();
   const { t, i18n } = useTranslation();
-  // Robust validation check
+  const isRtl = i18n.dir() === 'rtl';
   const slugKey = slug?.toLowerCase() || '';
   const caseStudyStatic = CASE_STUDIES_DETAILS[slugKey];
   const caseStudyTranslated = t(`caseStudies.details.${slugKey}`, { returnObjects: true }) as any;
-  // Debugging logs for production monitoring (will be stripped in some builds but useful here)
   if (!caseStudyStatic || !caseStudyTranslated || typeof caseStudyTranslated !== 'object') {
-    console.error(`[SEO-FIX] Case study data missing for slug: ${slugKey}`, {
-      hasStatic: !!caseStudyStatic,
-      hasTranslation: !!caseStudyTranslated
-    });
     return <Navigate to="/case-studies" replace />;
   }
+  const services = caseStudyTranslated.services || [];
   const relatedProjects = Object.entries(CASE_STUDIES_DETAILS)
     .filter(([s]) => s !== slugKey)
     .slice(0, 3)
     .map(([s, d]) => ({
       slug: s,
-      ...d,
+      image: d.image,
       translated: t(`caseStudies.details.${s}`, { returnObjects: true }) as any
     }));
   const breadcrumbItems = [
@@ -38,31 +36,6 @@ export function CaseStudyDetailPage() {
     { label: t('breadcrumbs.caseStudies'), href: '/case-studies' },
     { label: caseStudyTranslated.title },
   ];
-  const isRtl = i18n.dir() === 'rtl';
-  const caseStudySchema = {
-    "@context": "https://schema.org",
-    "@type": "CreativeWork",
-    "name": caseStudyTranslated.title,
-    "description": caseStudyTranslated.challenge,
-    "image": caseStudyStatic.image,
-    "author": {
-      "@type": "Organization",
-      "name": "Connect Grid"
-    },
-    "about": {
-      "@type": "Thing",
-      "name": caseStudyTranslated.category
-    },
-    "mainEntity": {
-      "@type": "Action",
-      "name": "Digital Marketing Transformation",
-      "description": caseStudyTranslated.solution,
-      "result": {
-        "@type": "Thing",
-        "name": caseStudyTranslated.results?.summary
-      }
-    }
-  };
   return (
     <>
       <Seo
@@ -70,8 +43,8 @@ export function CaseStudyDetailPage() {
         description={caseStudyTranslated.challenge}
         image={caseStudyStatic.image}
         type="article"
-        schema={caseStudySchema}
       />
+      {/* Hero Section */}
       <section className="relative h-[60vh] md:h-[70vh] flex items-center overflow-hidden">
         <motion.div
           initial={{ scale: 1.1 }}
@@ -85,7 +58,7 @@ export function CaseStudyDetailPage() {
             className="w-full h-full object-cover"
             loading="eager"
           />
-          <div className="absolute inset-0 bg-black/60 backdrop-blur-[2px]" />
+          <div className="absolute inset-0 bg-black/70 backdrop-blur-[2px]" />
         </motion.div>
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10 text-white">
           <div className="max-w-4xl">
@@ -97,7 +70,7 @@ export function CaseStudyDetailPage() {
               <Breadcrumbs items={breadcrumbItems} />
               <div className="mt-8">
                 <Badge className="mb-6 bg-primary text-white border-none text-sm px-5 py-1.5 rounded-full uppercase tracking-widest font-bold">
-                  {caseStudyTranslated.category}
+                  {services[0]?.category || 'Marketing'}
                 </Badge>
                 <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-tight">
                   {caseStudyTranslated.title}
@@ -107,60 +80,75 @@ export function CaseStudyDetailPage() {
           </div>
         </div>
       </section>
+      {/* Main Content */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-20">
           <div className="lg:col-span-2 space-y-16">
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="space-y-8"
-            >
-              <Card className="border-none shadow-soft rounded-3xl overflow-hidden bg-muted/30 dark:bg-card/30">
-                <CardHeader className="p-8 pb-0">
-                  <div className="flex items-center gap-4 mb-4">
-                    <div className="p-3 bg-primary/10 rounded-2xl text-primary">
-                      <Target className="h-8 w-8" />
-                    </div>
-                    <h2 className="text-3xl font-bold">{t('caseStudies.challenge')}</h2>
+            {/* Core Challenge Card */}
+            <Card className="border-none shadow-soft rounded-3xl overflow-hidden bg-muted/30 dark:bg-card/30">
+              <CardHeader className="p-8 pb-0">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="p-3 bg-primary/10 rounded-2xl text-primary">
+                    <Target className="h-8 w-8" />
                   </div>
-                </CardHeader>
-                <CardContent className="p-8 pt-4">
-                  <p className="text-xl text-muted-foreground leading-relaxed">
-                    {caseStudyTranslated.challenge}
-                  </p>
-                </CardContent>
-              </Card>
-              <Card className="border-none shadow-soft rounded-3xl overflow-hidden bg-primary/5 dark:bg-primary/10 border-l-4 border-primary">
-                <CardHeader className="p-8 pb-0">
-                  <div className="flex items-center gap-4 mb-4">
-                    <div className="p-3 bg-primary rounded-2xl text-white">
-                      <Sparkles className="h-8 w-8" />
-                    </div>
-                    <h2 className="text-3xl font-bold">{t('caseStudies.solution')}</h2>
-                  </div>
-                </CardHeader>
-                <CardContent className="p-8 pt-4">
-                  <p className="text-xl text-muted-foreground leading-relaxed">
-                    {caseStudyTranslated.solution}
-                  </p>
-                </CardContent>
-              </Card>
-            </motion.div>
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
-              className="rounded-3xl overflow-hidden shadow-2xl aspect-video"
-            >
-              <img 
-                src={caseStudyStatic.image} 
-                alt={`${caseStudyTranslated.title} Result Visual`} 
-                className="w-full h-full object-cover" 
-                loading="lazy"
-              />
-            </motion.div>
+                  <h2 className="text-3xl font-bold">{t('caseStudies.challenge')}</h2>
+                </div>
+              </CardHeader>
+              <CardContent className="p-8 pt-4">
+                <p className="text-xl text-muted-foreground leading-relaxed">
+                  {caseStudyTranslated.challenge}
+                </p>
+              </CardContent>
+            </Card>
+            {/* Service Deliverables Tabs */}
+            <section className="space-y-8">
+              <h2 className="text-3xl font-bold flex items-center gap-3">
+                <Sparkles className="h-8 w-8 text-primary" />
+                {t('caseStudies.solution')}
+              </h2>
+              <Tabs defaultValue={services[0]?.category} className="w-full">
+                <div className="flex justify-center mb-8 overflow-x-auto pb-2">
+                  <TabsList className="bg-muted/50 p-1 h-auto rounded-full">
+                    {services.map((service: any) => (
+                      <TabsTrigger 
+                        key={service.category} 
+                        value={service.category}
+                        className="rounded-full px-8 py-3 data-[state=active]:bg-primary data-[state=active]:text-white transition-all font-bold text-sm"
+                      >
+                        {service.category}
+                      </TabsTrigger>
+                    ))}
+                  </TabsList>
+                </div>
+                <AnimatePresence mode="wait">
+                  {services.map((service: any) => (
+                    <TabsContent key={service.category} value={service.category}>
+                      <motion.div
+                        initial={{ opacity: 0, y: 10 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0, y: -10 }}
+                        transition={{ duration: 0.3 }}
+                        className="bg-card border rounded-3xl p-8 md:p-12 shadow-sm"
+                      >
+                        <h3 className="text-2xl font-bold mb-6 text-primary">{service.category}</h3>
+                        <p className="text-lg text-muted-foreground leading-relaxed mb-8">
+                          {service.description}
+                        </p>
+                        {service.website && (
+                          <Button asChild className="rounded-full px-8 h-12 font-bold shadow-lg hover:shadow-xl transition-all">
+                            <a href={service.website} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
+                              {t('caseStudies.visitWebsite')} <ExternalLink className="h-4 w-4" />
+                            </a>
+                          </Button>
+                        )}
+                      </motion.div>
+                    </TabsContent>
+                  ))}
+                </AnimatePresence>
+              </Tabs>
+            </section>
           </div>
+          {/* Sidebar */}
           <aside className="lg:col-span-1">
             <div className="sticky top-28 space-y-8">
               <Card className="border-none bg-text-primary dark:bg-card text-white dark:text-foreground rounded-3xl overflow-hidden shadow-glass">
@@ -194,9 +182,9 @@ export function CaseStudyDetailPage() {
                       {t('caseStudies.servicesProvided')}
                     </h4>
                     <div className="flex flex-wrap gap-2">
-                      {caseStudyTranslated.services?.map((service: string) => (
-                        <Badge key={service} variant="secondary" className="bg-white/10 text-white border-none px-4 py-1">
-                          {service}
+                      {services.map((service: any) => (
+                        <Badge key={service.category} variant="secondary" className="bg-white/10 text-white border-none px-4 py-1">
+                          {service.category}
                         </Badge>
                       ))}
                     </div>
@@ -204,9 +192,6 @@ export function CaseStudyDetailPage() {
                 </CardContent>
               </Card>
               <div className="bg-gradient-primary rounded-3xl p-10 text-white shadow-glow relative overflow-hidden group">
-                <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:scale-125 transition-transform duration-700">
-                  <Logo className="h-32 w-auto" />
-                </div>
                 <div className="relative z-10">
                   <h3 className="text-2xl font-bold mb-4">{t('cta.title')}</h3>
                   <p className="text-blue-50 text-sm mb-8 leading-relaxed">{t('cta.subtitle')}</p>
@@ -225,6 +210,7 @@ export function CaseStudyDetailPage() {
           </aside>
         </div>
       </div>
+      {/* Related Projects Section */}
       <section className="bg-muted/50 dark:bg-background/50 py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between mb-12">
@@ -253,7 +239,9 @@ export function CaseStudyDetailPage() {
                     <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all" />
                   </div>
                   <h4 className="font-bold text-xl group-hover:text-primary transition-colors mb-2">{item.translated.title}</h4>
-                  <p className="text-sm text-muted-foreground uppercase tracking-wider font-bold">{item.translated.category}</p>
+                  <p className="text-sm text-muted-foreground uppercase tracking-wider font-bold">
+                    {item.translated.services?.[0]?.category || 'Project'}
+                  </p>
                 </Link>
               </motion.div>
             ))}

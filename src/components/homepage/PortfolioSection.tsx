@@ -3,8 +3,9 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
+import { Badge } from '@/components/ui/badge';
 import { PORTFOLIO_ITEMS } from '@/constants';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Layers } from 'lucide-react';
 export function PortfolioSection() {
   const { t } = useTranslation();
   return (
@@ -26,49 +27,65 @@ export function PortfolioSection() {
           </motion.div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {PORTFOLIO_ITEMS.map((item, index) => (
-            <motion.div
-              key={item.slug}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-            >
-              <Card className="overflow-hidden group h-full flex flex-col border-none shadow-soft hover:shadow-glow-lg transition-all duration-500 rounded-2xl">
-                <CardContent className="p-0 flex flex-col h-full">
-                  <div className="relative aspect-[4/3] overflow-hidden">
-                    <img
-                      src={item.image}
-                      alt={item.title}
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                    />
-                    <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500" />
-                    <div className="absolute top-4 left-4 rtl:right-4 rtl:left-auto">
-                      <div className="px-3 py-1 bg-white/90 backdrop-blur text-[10px] uppercase tracking-widest font-black text-primary rounded-full">
-                        {item.category}
+          {PORTFOLIO_ITEMS.map((item, index) => {
+            const translated = t(`caseStudies.details.${item.slug}`, { returnObjects: true }) as any;
+            const serviceCount = translated?.services?.length || 0;
+            const primaryCategory = translated?.services?.[0]?.category || item.category;
+            return (
+              <motion.div
+                key={item.slug}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+              >
+                <Card className="overflow-hidden group h-full flex flex-col border-none shadow-soft hover:shadow-glow-lg transition-all duration-500 rounded-2xl bg-white dark:bg-card">
+                  <CardContent className="p-0 flex flex-col h-full">
+                    <div className="relative aspect-[4/3] overflow-hidden">
+                      <img
+                        src={item.image}
+                        alt={item.title}
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                      />
+                      <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500" />
+                      <div className="absolute top-4 left-4 rtl:right-4 rtl:left-auto flex gap-2">
+                        <Badge className="bg-white/90 backdrop-blur text-[10px] uppercase tracking-widest font-black text-primary border-none">
+                          {primaryCategory}
+                        </Badge>
+                        {serviceCount > 1 && (
+                          <Badge className="bg-primary/90 text-white border-none text-[10px] uppercase tracking-widest font-black flex items-center gap-1">
+                            <Layers className="h-3 w-3" />
+                            {serviceCount}
+                          </Badge>
+                        )}
                       </div>
                     </div>
-                  </div>
-                  <div className="p-8 flex-grow flex flex-col">
-                    <h3 className="text-xl font-bold text-foreground mb-4 group-hover:text-primary transition-colors">
-                      {item.title}
-                    </h3>
-                    <div className="mt-auto pt-6 border-t flex items-center justify-between">
-                      <Link to={item.link} className="flex-1">
-                        <Button
-                          variant="ghost"
-                          className="w-full justify-between p-0 h-auto font-bold text-primary hover:bg-transparent group-hover:gap-4 transition-all"
-                        >
-                          {t('portfolio.viewCaseStudy')}
-                          <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-2 rtl:rotate-180 rtl:group-hover:-translate-x-2" />
-                        </Button>
-                      </Link>
+                    <div className="p-8 flex-grow flex flex-col">
+                      <h3 className="text-xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                        {translated?.title || item.title}
+                      </h3>
+                      {serviceCount > 1 && (
+                        <p className="text-xs text-muted-foreground font-medium mb-4 flex items-center gap-1">
+                          {t('portfolio.moreServices', { count: serviceCount - 1 })}
+                        </p>
+                      )}
+                      <div className="mt-auto pt-6 border-t flex items-center justify-between">
+                        <Link to={item.link} className="w-full">
+                          <Button
+                            variant="ghost"
+                            className="w-full justify-between p-0 h-auto font-bold text-primary hover:bg-transparent group-hover:gap-4 transition-all"
+                          >
+                            {t('portfolio.viewCaseStudy')}
+                            <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-2 rtl:rotate-180 rtl:group-hover:-translate-x-2" />
+                          </Button>
+                        </Link>
+                      </div>
                     </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </motion.div>
-          ))}
+                  </CardContent>
+                </Card>
+              </motion.div>
+            );
+          })}
         </div>
         <div className="mt-20 text-center">
           <Link to="/case-studies">
