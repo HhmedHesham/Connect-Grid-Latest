@@ -43,9 +43,9 @@ export function ContactPage() {
       return;
     }
     const promise = emailjs.sendForm(
-      import.meta.env.VITE_EMAILJS_SERVICE_ID || 'service_connectgrid', 
-      import.meta.env.VITE_EMAILJS_TEMPLATE_ID || 'template_connectgrid', 
-      formRef.current, 
+      import.meta.env.VITE_EMAILJS_SERVICE_ID || 'service_connectgrid',
+      import.meta.env.VITE_EMAILJS_TEMPLATE_ID || 'template_connectgrid',
+      formRef.current,
       publicKey
     );
     toast.promise(promise, {
@@ -122,7 +122,7 @@ export function ContactPage() {
                       <FormItem>
                         <FormLabel>{t('contact.formName')}</FormLabel>
                         <FormControl>
-                          <Input placeholder="Your Name" {...field} />
+                          <Input placeholder={t('contact.formNamePlaceholder')} {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -135,7 +135,7 @@ export function ContactPage() {
                       <FormItem>
                         <FormLabel>{t('contact.formEmail')}</FormLabel>
                         <FormControl>
-                          <Input placeholder="email@example.com" {...field} />
+                          <Input placeholder={t('contact.formEmailPlaceholder')} {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -148,7 +148,7 @@ export function ContactPage() {
                       <FormItem>
                         <FormLabel>{t('contact.formCompany')}</FormLabel>
                         <FormControl>
-                          <Input placeholder="Company Name" {...field} />
+                          <Input placeholder={t('contact.formCompanyPlaceholder')} {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -161,14 +161,14 @@ export function ContactPage() {
                       <FormItem>
                         <FormLabel>{t('contact.formMessage')}</FormLabel>
                         <FormControl>
-                          <Textarea placeholder="How can we help your business grow?" className="min-h-[150px]" {...field} />
+                          <Textarea placeholder={t('contact.formMessagePlaceholder')} className="min-h-[150px]" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
                     )}
                   />
-                  <Button type="submit" size="lg" className="w-full bg-primary hover:bg-primary-dark" disabled={form.formState.isSubmitting}>
-                    {form.formState.isSubmitting ? 'Sending...' : t('contact.formSubmit')}
+                  <Button type="submit" size="lg" className="w-full bg-primary hover:bg-primary-dark font-bold rounded-full h-12" disabled={form.formState.isSubmitting}>
+                    {form.formState.isSubmitting ? '...' : t('contact.formSubmit')}
                   </Button>
                 </form>
               </Form>

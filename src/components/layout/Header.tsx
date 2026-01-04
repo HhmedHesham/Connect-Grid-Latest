@@ -121,7 +121,9 @@ export function Header() {
         </nav>
         <div className="flex items-center gap-2">
           <Button variant="ghost" size="icon" onClick={toggleTheme} className="hidden md:inline-flex rounded-full">
-            {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+            <motion.div initial={false} animate={{ rotate: isDark ? 180 : 0 }}>
+              {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+            </motion.div>
           </Button>
           <Button variant="ghost" onClick={() => changeLanguage(i18n.language === 'en' ? 'ar' : 'en')} className="hidden md:inline-flex text-sm font-semibold rounded-full px-4">
             {t('nav.language')}

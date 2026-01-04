@@ -46,6 +46,7 @@ export function PortfolioSection() {
                         src={item.image}
                         alt={item.title}
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        loading="lazy"
                       />
                       <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500" />
                       <div className="absolute top-4 left-4 rtl:right-4 rtl:left-auto flex gap-2">
@@ -57,7 +58,7 @@ export function PortfolioSection() {
                         {serviceCount > 1 && (
                           <Badge className="bg-primary/90 text-white border-none text-[10px] uppercase tracking-widest font-black flex items-center gap-1">
                             <Layers className="h-3 w-3" />
-                            {serviceCount}
+                            <span className="leading-none">{serviceCount}</span>
                           </Badge>
                         )}
                       </div>
@@ -76,6 +77,7 @@ export function PortfolioSection() {
                           <Button
                             variant="ghost"
                             className="w-full justify-between p-0 h-auto font-bold text-primary hover:bg-transparent group-hover:gap-4 transition-all"
+                            title={translated?.title || item.title}
                           >
                             {t('portfolio.viewCaseStudy')}
                             <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-2 rtl:rotate-180 rtl:group-hover:-translate-x-2" />
