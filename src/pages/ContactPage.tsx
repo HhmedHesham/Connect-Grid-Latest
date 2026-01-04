@@ -1,4 +1,4 @@
-import { useRef } from 'react';
+import React, { useRef, useMemo } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
@@ -15,17 +15,15 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '
 import { Card, CardContent } from '@/components/ui/card';
 import { Mail, Phone, MapPin, Linkedin, Facebook, Instagram, Twitter } from 'lucide-react';
 import { SOCIAL_LINKS, CONTACT_DETAILS } from '@/constants';
+export function ContactPage() {
   const { t } = useTranslation();
-  const formSchema = z.object({
+  const formRef = useRef<HTMLFormElement>(null);
+  const formSchema = useMemo(() => z.object({
     name: z.string().min(2, { message: t('contact.validation.name') }),
     email: z.string().email({ message: t('contact.validation.email') }),
     company: z.string().optional(),
     message: z.string().min(10, { message: t('contact.validation.message') }),
-  });
-  
-export function ContactPage() {
-  const { t } = useTranslation();
-  const formRef = useRef<HTMLFormElement>(null);
+  }), [t]);
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {

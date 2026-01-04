@@ -1,3 +1,4 @@
+import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useLocation } from 'react-router-dom';
 interface SeoProps {
@@ -11,9 +12,10 @@ interface SeoProps {
   twitterCard?: 'summary' | 'summary_large_image';
   author?: string;
 }
-const DEFAULT_IMAGE = "https://connectgrid.com/og-image.jpg";
+const DEFAULT_IMAGE = "https://i.ibb.co/4g9whMzF/Elaf-Dental-Aesthetic-Center.webp";
 const SITE_NAME = "Connect Grid";
 const BASE_URL = "https://connectgrid.com";
+const TWITTER_HANDLE = "@connectgrid_";
 export const Seo = ({
   title,
   description,
@@ -51,7 +53,8 @@ export const Seo = ({
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={absoluteImage} />
-      <meta name="twitter:site" content="@ConnectGrid" />
+      <meta name="twitter:site" content={TWITTER_HANDLE} />
+      <meta name="twitter:creator" content={TWITTER_HANDLE} />
       {/* Schema.org JSON-LD */}
       {schema && (
         <script type="application/ld+json">
