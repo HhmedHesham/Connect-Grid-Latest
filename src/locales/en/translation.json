@@ -501,5 +501,118 @@
         ]
       }
     }
+  },
+  "packages": {
+    "pageTitle": "Social Media Packages",
+    "pageSubtitle": "Transparent pricing for professional social media growth plans",
+    "specialOffer": {
+      "title": "Limited Time: Save 30% on Annual Plans!",
+      "description": "Choose monthly or commit annually for massive savings. No contracts, cancel anytime."
+    },
+    "items": [
+      {
+        "name": "Starter Plan",
+        "badge": "",
+        "price": "999",
+        "currency": "SAR",
+        "period": "/mo",
+        "description": "Ideal for startups testing social media",
+        "features": [
+          "1 Platform (Instagram or TikTok)",
+          "12 Posts/Month",
+          "Basic Analytics",
+          "Monthly Report",
+          "Community Management"
+        ],
+        "commitment": {
+          "title": "Flexible Monthly",
+          "total": "SAR 999/mo",
+          "insteadOf": "SAR 1,499",
+          "save": "Save SAR 500/mo (33%)"
+        },
+        "cta": "Start Now"
+      },
+      {
+        "name": "Professional Plan",
+        "badge": "Most Popular",
+        "price": "1,999",
+        "currency": "SAR",
+        "period": "/mo",
+        "description": "Perfect for growing businesses",
+        "features": [
+          "2 Platforms",
+          "30 Posts/Month",
+          "Advanced Analytics",
+          "Content Calendar",
+          "Bi-Weekly Strategy Calls",
+          "A/B Testing"
+        ],
+        "commitment": {
+          "title": "3 Months Min",
+          "total": "SAR 5,497 (3mo)",
+          "insteadOf": "SAR 8,997",
+          "save": "Save SAR 3,500 (39%)"
+        },
+        "cta": "Choose Professional"
+      },
+      {
+        "name": "Enterprise Plan",
+        "badge": "Best Value",
+        "price": "3,999",
+        "currency": "SAR",
+        "period": "/mo",
+        "description": "Complete social media domination",
+        "features": [
+          "All Platforms",
+          "Unlimited Posts",
+          "Full Analytics Suite",
+          "Dedicated Manager",
+          "Custom Campaigns",
+          "Priority Support"
+        ],
+        "commitment": {
+          "title": "6 Months Min",
+          "total": "SAR 21,994 (6mo)",
+          "insteadOf": "SAR 35,994",
+          "save": "Save SAR 14,000 (39%)"
+        },
+        "cta": "Go Enterprise"
+      }
+    ]
+  },
+  "about": {
+    "pageTitle": "About Connect Grid",
+    "pageSubtitle": "Driving digital success through innovation and expertise",
+    "storyTitle": "Our Story",
+    "storyParagraph1": "Founded in Riyadh in 2020, Connect Grid started as a passion project to help local businesses thrive in the digital age. From humble beginnings, we've grown into a full-service agency serving clients across Saudi Arabia and the GCC.",
+    "storyParagraph2": "Our mission is simple: deliver measurable results through data-driven strategies and creative excellence. With a team of 20+ specialists, we handle everything from strategy to execution.",
+    "clientsTitle": "Trusted Partners",
+    "clientsSubtitle": "Join 50+ ambitious brands who've achieved 3x growth with us",
+    "teamTitle": "Our Leadership Team",
+    "teamSubtitle": "Meet the experts powering your digital transformation"
+  },
+  "team": {
+    "members": [
+      {
+        "name": "Hisham Ar-Rassy",
+        "title": "CEO & Founder",
+        "bio": "Visionary leader with 10+ years in digital marketing. Transformed 50+ Saudi brands through data-driven growth strategies. Passionate about empowering local businesses in the digital age."
+      },
+      {
+        "name": "Ahmed Hesham",
+        "title": "Chief Operations Officer",
+        "bio": "Operations expert ensuring flawless project delivery. 8+ years scaling digital agencies across MENA. Master of process optimization and client success metrics."
+      },
+      {
+        "name": "Hassan ElSayed",
+        "title": "Marketing Director",
+        "bio": "Digital marketing strategist behind 300%+ ROI campaigns. SEO, PPC, and social media specialist with proven track records in competitive Saudi markets."
+      },
+      {
+        "name": "Omar AlKhateb",
+        "title": "Creative Director",
+        "bio": "Award-winning designer creating brand identities that convert. 12+ years crafting visual experiences for luxury, tech, and healthcare sectors across GCC."
+      }
+    ]
   }
 }
