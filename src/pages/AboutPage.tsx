@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React from 'react';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
@@ -7,13 +7,6 @@ import { PageHeader } from '@/components/shared/PageHeader';
 import { TEAM_MEMBERS, CLIENT_LOGOS } from '@/constants';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  type CarouselApi,
-} from "@/components/ui/carousel";
-import Autoplay from "embla-carousel-autoplay";
 interface TeamMemberTranslation {
   name: string;
   title: string;
@@ -27,27 +20,8 @@ export function AboutPage() {
   const midIndex = Math.ceil(CLIENT_LOGOS.length / 2);
   const firstGroup = CLIENT_LOGOS.slice(0, midIndex);
   const secondGroup = CLIENT_LOGOS.slice(midIndex);
-  // Carousel APIs for synchronized control
-  const [apiTop, setApiTop] = useState<CarouselApi>();
-  const [apiBottom, setApiBottom] = useState<CarouselApi>();
-  // Use state to track hover to pause both carousels
-  const [isHovered, setIsHovered] = useState(false);
-  const topPlugin = React.useRef(
-    Autoplay({ delay: 3000, stopOnInteraction: false, playOnInit: true })
-  );
-  const bottomPlugin = React.useRef(
-    Autoplay({ delay: 3000, stopOnInteraction: false, playOnInit: true })
-  );
-  useEffect(() => {
-    if (!apiTop || !apiBottom) return;
-    if (isHovered) {
-      topPlugin.current.stop();
-      bottomPlugin.current.stop();
-    } else {
-      topPlugin.current.play();
-      bottomPlugin.current.play();
-    }
-  }, [isHovered, apiTop, apiBottom]);
+  const marqueeItemsTop = [...firstGroup, ...firstGroup];
+  const marqueeItemsBottom = [...secondGroup, ...secondGroup];
   return (
     <>
       <Seo
@@ -95,15 +69,11 @@ export function AboutPage() {
         </div>
       </section>
       {/* Clients Section: Side-by-Side Desktop Layout */}
-      <section 
-        className="py-16 md:py-24 bg-muted/30 dark:bg-muted/5 overflow-hidden border-y"
-        onMouseEnter={() => setIsHovered(true)}
-        onMouseLeave={() => setIsHovered(false)}
-      >
+      <section className="py-16 md:py-24 bg-muted/30 dark:bg-muted/5 overflow-hidden border-y group">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
             {/* Left Column: Branding Text (33%) */}
-            <motion.div 
+            <motion.div
               className="lg:col-span-1 text-center lg:text-left rtl:lg:text-right"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -117,65 +87,47 @@ export function AboutPage() {
               </p>
             </motion.div>
             {/* Right Column: Dual Ribbon Carousel (66%) */}
-            <div className="lg:col-span-2 space-y-8 relative">
+            <div className="lg:col-span-2 space-y-12 relative">
               {/* Top Carousel: LTR */}
-              <Carousel
-                setApi={setApiTop}
-                opts={{
-                  align: "start",
-                  loop: true,
-                  direction: "ltr"
-                }}
-                plugins={[topPlugin.current]}
-                className="w-full"
-              >
-                <CarouselContent className="-ml-4">
-                  {firstGroup.map((client) => (
-                    <CarouselItem key={client.slug} className="pl-4 basis-1/2 sm:basis-1/3 md:basis-1/4">
-                      <motion.div whileHover={{ scale: 1.05 }} className="p-1">
-                        <Link to={`/case-studies/${client.slug}`} className="group block">
-                          <div className="bg-white dark:bg-card aspect-[3/2] rounded-xl border border-transparent shadow-sm group-hover:shadow-glow group-hover:border-primary/20 transition-all duration-500 flex items-center justify-center p-4">
-                            <img
-                              src={client.logo}
-                              alt={client.name}
-                              className="max-h-full max-w-full object-contain grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500"
+              <div className="w-full overflow-hidden">
+                <div className="flex items-center animate-marquee whitespace-nowrap py-8 md:py-12 group-hover:[animation-play-state:paused]">
+                  {marqueeItemsTop.map((client) => (
+                    <div key={client.slug} className="flex-shrink-0 mx-2 w-32 sm:w-40 md:w-48 lg:w-56">
+                      <motion.div whileHover={{scale:1.05}} className="w-full h-auto">
+                        <Link to={`/case-studies/${client.slug}`} className="group block w-full aspect-[3/2]">
+                          <div className="w-full h-full bg-white dark:bg-card rounded-xl border border-transparent shadow-sm group-hover:shadow-glow group-hover:border-primary/20 transition-all duration-500 flex items-center justify-center p-2 sm:p-3 md:p-4 cursor-pointer">
+                            <img 
+                              src={client.logo} 
+                              alt={client.name} 
+                              className="max-h-full max-w-full object-contain grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500 hover:grayscale-0 hover:opacity-100"
                             />
                           </div>
                         </Link>
                       </motion.div>
-                    </CarouselItem>
+                    </div>
                   ))}
-                </CarouselContent>
-              </Carousel>
-              {/* Bottom Carousel: RTL (Simulated by starting at index or reversed order) */}
-              <Carousel
-                setApi={setApiBottom}
-                opts={{
-                  align: "start",
-                  loop: true,
-                  direction: "rtl"
-                }}
-                plugins={[bottomPlugin.current]}
-                className="w-full"
-              >
-                <CarouselContent className="-ml-4">
-                  {secondGroup.map((client) => (
-                    <CarouselItem key={client.slug} className="pl-4 basis-1/2 sm:basis-1/3 md:basis-1/4">
-                      <motion.div whileHover={{ scale: 1.05 }} className="p-1">
-                        <Link to={`/case-studies/${client.slug}`} className="group block">
-                          <div className="bg-white dark:bg-card aspect-[3/2] rounded-xl border border-transparent shadow-sm group-hover:shadow-glow group-hover:border-primary/20 transition-all duration-500 flex items-center justify-center p-4">
-                            <img
-                              src={client.logo}
-                              alt={client.name}
-                              className="max-h-full max-w-full object-contain grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500"
+                </div>
+              </div>
+              {/* Bottom Carousel: RTL */}
+              <div className="w-full overflow-hidden">
+                <div className="flex items-center animate-marquee-reverse whitespace-nowrap py-8 md:py-12 group-hover:[animation-play-state:paused]">
+                  {marqueeItemsBottom.map((client) => (
+                    <div key={client.slug} className="flex-shrink-0 mx-2 w-32 sm:w-40 md:w-48 lg:w-56">
+                      <motion.div whileHover={{scale:1.05}} className="w-full h-auto">
+                        <Link to={`/case-studies/${client.slug}`} className="group block w-full aspect-[3/2]">
+                          <div className="w-full h-full bg-white dark:bg-card rounded-xl border border-transparent shadow-sm group-hover:shadow-glow group-hover:border-primary/20 transition-all duration-500 flex items-center justify-center p-2 sm:p-3 md:p-4 cursor-pointer">
+                            <img 
+                              src={client.logo} 
+                              alt={client.name} 
+                              className="max-h-full max-w-full object-contain grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500 hover:grayscale-0 hover:opacity-100"
                             />
                           </div>
                         </Link>
                       </motion.div>
-                    </CarouselItem>
+                    </div>
                   ))}
-                </CarouselContent>
-              </Carousel>
+                </div>
+              </div>
             </div>
           </div>
         </div>

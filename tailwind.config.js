@@ -224,6 +224,22 @@ export default {
   				to: {
   					height: '0'
   				}
+  			},
+  			marquee: {
+  				'0%': {
+  					transform: 'translateX(0%)'
+  				},
+  				'100%': {
+  					transform: 'translateX(-50%)'
+  				}
+  			},
+  			'marquee-reverse': {
+  				'0%': {
+  					transform: 'translateX(-50%)'
+  				},
+  				'100%': {
+  					transform: 'translateX(0%)'
+  				}
   			}
   		},
   		animation: {
@@ -234,7 +250,9 @@ export default {
   			glow: 'glow 2s ease-in-out infinite',
   			float: 'float 3s ease-in-out infinite',
   			'accordion-down': 'accordion-down 0.2s ease-out',
-  			'accordion-up': 'accordion-up 0.2s ease-out'
+  			'accordion-up': 'accordion-up 0.2s ease-out',
+  			marquee: 'marquee 35s linear infinite',
+  			'marquee-reverse': 'marquee-reverse 35s linear infinite'
   		},
   		backgroundImage: {
   			'gradient-primary': 'linear-gradient(135deg, #1B8DCA, #2766B3)',
