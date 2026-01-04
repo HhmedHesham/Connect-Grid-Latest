@@ -97,9 +97,10 @@ export function CaseStudiesListPage() {
                             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                           />
                           <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500" />
-                          <div className="absolute top-4 left-4 rtl:right-4 rtl:left-auto flex flex-wrap gap-1.5 max-w-[90%]">
+                          {/* Sync badge logic with homepage */}
+                          <div className="absolute top-4 left-4 right-4 flex flex-wrap gap-1.5 pointer-events-none">
                             {visibleServices.map((service: any, sIdx: number) => (
-                              <Badge 
+                              <Badge
                                 key={sIdx}
                                 className="bg-white/95 backdrop-blur text-[10px] uppercase tracking-wider font-bold text-primary border-none px-2 py-0.5 whitespace-nowrap"
                               >
@@ -128,7 +129,7 @@ export function CaseStudiesListPage() {
                                 className="w-full justify-between p-0 h-auto font-bold text-primary hover:bg-transparent group-hover:gap-4 transition-all"
                               >
                                 {t('portfolio.viewCaseStudy')}
-                                <ArrowRight className={cn("h-5 w-5 transition-transform group-hover:translate-x-2 rtl:rotate-180 rtl:group-hover:-translate-x-2")} />
+                                <ArrowRight className={cn("h-5 w-5 transition-transform group-hover:translate-x-2", isRtl ? "rotate-180 group-hover:-translate-x-2" : "")} />
                               </Button>
                             </Link>
                           </div>

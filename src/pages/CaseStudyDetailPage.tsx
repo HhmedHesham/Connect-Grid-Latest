@@ -18,17 +18,19 @@ export function CaseStudyDetailPage() {
   const slugKey = slug?.toLowerCase() || '';
   const caseStudyStatic = CASE_STUDIES_DETAILS[slugKey];
   const rawTranslated = t(`caseStudies.details.${slugKey}`, { returnObjects: true });
-  const caseStudyTranslated = (typeof rawTranslated === 'object' && rawTranslated !== null && !Array.isArray(rawTranslated))
-    ? (rawTranslated as any)
-    : null;
-  if (!caseStudyStatic || !caseStudyTranslated) {
-    return <Navigate to="/case-studies" replace />;
-  }
-  const services = Array.isArray(caseStudyTranslated.services) ? caseStudyTranslated.services : [];
-  const stats = Array.isArray(caseStudyTranslated.stats) ? caseStudyTranslated.stats : [];
-  const summary = caseStudyTranslated.results?.summary;
-  // Dynamic Related Projects logic based on shared categories
+  const caseStudyTranslated = useMemo(() => {
+    return (typeof rawTranslated === 'object' && rawTranslated !== null && !Array.isArray(rawData))
+      ? (rawTranslated as any)
+      : null;
+  }, [rawTranslated]);
+  const services = useMemo(() => {
+    return Array.isArray(caseStudyTranslated?.services) ? caseStudyTranslated.services : [];
+  }, [caseStudyTranslated]);
+  const stats = useMemo(() => {
+    return Array.isArray(caseStudyTranslated?.stats) ? caseStudyTranslated.stats : [];
+  }, [caseStudyTranslated]);
   const relatedProjects = useMemo(() => {
+    if (!services.length) return [];
     const currentCategories = services.map((s: any) => s.category);
     return Object.entries(CASE_STUDIES_DETAILS)
       .filter(([key]) => key !== slugKey)
@@ -47,11 +49,15 @@ export function CaseStudyDetailPage() {
       .sort((a, b) => b.relevance - a.relevance)
       .slice(0, 3);
   }, [slugKey, services, t]);
-  const breadcrumbItems = [
+  const breadcrumbItems = useMemo(() => [
     { label: t('breadcrumbs.home'), href: '/' },
     { label: t('breadcrumbs.caseStudies'), href: '/case-studies' },
-    { label: caseStudyTranslated.title || slugKey },
-  ];
+    { label: caseStudyTranslated?.title || slugKey },
+  ], [t, caseStudyTranslated, slugKey]);
+  if (!caseStudyStatic || !caseStudyTranslated) {
+    return <Navigate to="/case-studies" replace />;
+  }
+  const summary = caseStudyTranslated.results?.summary;
   return (
     <>
       <Seo
@@ -126,7 +132,7 @@ export function CaseStudyDetailPage() {
                         <TabsTrigger
                           key={service.category}
                           value={service.category}
-                          className="rounded-full px-6 md:px-8 py-3 data-[state=active]:bg-primary data-[state=active]:text-white transition-all font-bold text-sm"
+                          className="rounded-full px-6 md:px-8 py-3 data-[state=active]:bg-primary data-[state=active]:text-white transition-all font-bold text-sm whitespace-nowrap"
                         >
                           {service.category}
                         </TabsTrigger>

@@ -28,8 +28,8 @@ export function PortfolioSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {PORTFOLIO_ITEMS.map((item, index) => {
-            const translated = t(`caseStudies.details.${item.slug}`, { returnObjects: true }) as any;
-            const services = Array.isArray(translated?.services) ? translated.services : [];
+            const rawTranslated = t(`caseStudies.details.${item.slug}`, { returnObjects: true }) as any;
+            const services = Array.isArray(rawTranslated?.services) ? rawTranslated.services : [];
             const visibleServices = services.slice(0, 3);
             const extraCount = services.length - 3;
             return (
@@ -50,9 +50,10 @@ export function PortfolioSection() {
                         loading="lazy"
                       />
                       <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500" />
-                      <div className="absolute top-4 left-4 rtl:right-4 rtl:left-auto flex flex-wrap gap-1.5 max-w-[90%]">
+                      {/* Responsive wrapping badges */}
+                      <div className="absolute top-4 left-4 right-4 flex flex-wrap gap-1.5 pointer-events-none">
                         {visibleServices.map((service: any, sIdx: number) => (
-                          <Badge 
+                          <Badge
                             key={sIdx}
                             className="bg-white/95 backdrop-blur text-[10px] uppercase tracking-wider font-bold text-primary border-none px-2 py-0.5 whitespace-nowrap"
                           >
@@ -69,14 +70,13 @@ export function PortfolioSection() {
                     </div>
                     <div className="p-8 flex-grow flex flex-col">
                       <h3 className="text-xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
-                        {translated?.title || item.title}
+                        {rawTranslated?.title || item.title}
                       </h3>
                       <div className="mt-auto pt-6 border-t flex items-center justify-between">
                         <Link to={item.link} className="w-full">
                           <Button
                             variant="ghost"
                             className="w-full justify-between p-0 h-auto font-bold text-primary hover:bg-transparent group-hover:gap-4 transition-all"
-                            title={translated?.title || item.title}
                           >
                             {t('portfolio.viewCaseStudy')}
                             <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-2 rtl:rotate-180 rtl:group-hover:-translate-x-2" />

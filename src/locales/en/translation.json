@@ -268,11 +268,11 @@
         "period": "/mo",
         "description": "Perfect for small businesses starting their social journey.",
         "features": ["2 Platforms", "12 Custom Posts", "Engagement Response", "Basic Analytics", "Monthly Report"],
-        "commitment": { 
-          "title": "Quarterly", 
-          "total": "14,997 SAR", 
-          "insteadOf": "16,497 SAR", 
-          "save": "Save 1,500 SAR" 
+        "commitment": {
+          "title": "Quarterly",
+          "total": "14,997 SAR",
+          "insteadOf": "16,497 SAR",
+          "save": "Save 1,500 SAR"
         },
         "cta": "Get Started"
       },
@@ -284,11 +284,11 @@
         "period": "/mo",
         "description": "Advanced strategy for businesses ready to dominate.",
         "features": ["4 Platforms", "24 Custom Posts", "Ads Monitoring", "Content Calendar", "Weekly Reports", "Influencer Outreach"],
-        "commitment": { 
-          "title": "6-Month", 
-          "total": "50,994 SAR", 
-          "insteadOf": "60,294 SAR", 
-          "save": "Save 9,300 SAR" 
+        "commitment": {
+          "title": "6-Month",
+          "total": "50,994 SAR",
+          "insteadOf": "60,294 SAR",
+          "save": "Save 9,300 SAR"
         },
         "cta": "Choose Pro"
       },
@@ -300,11 +300,11 @@
         "period": "/mo",
         "description": "Complete social media domination with dedicated management.",
         "features": ["6+ Platforms", "48+ Custom Posts", "Full Ads Management", "Dedicated Manager", "Daily Reports", "Competitor Analysis", "Crisis Management"],
-        "commitment": { 
-          "title": "Annual", 
-          "total": "149,988 SAR", 
-          "insteadOf": "191,988 SAR", 
-          "save": "Save 42,000 SAR" 
+        "commitment": {
+          "title": "Annual",
+          "total": "149,988 SAR",
+          "insteadOf": "191,988 SAR",
+          "save": "Save 42,000 SAR"
         },
         "cta": "Go Enterprise"
       }
@@ -346,131 +346,186 @@
     "visitWebsite": "Visit Website",
     "servicesProvided": "Services Provided",
     "details": {
-      "elaf-dental-center": { 
-        "title": "Elaf Dental Center", 
-        "challenge": "Limited online visibility and low patient bookings.", 
-        "services": [{ "category": "Digital Marketing", "description": "Growth strategy and SEO." }], 
-        "results": { "summary": "300% growth in bookings." }, 
-        "stats": [{ "value": "300%", "label": "Growth" }] 
+      "elaf-dental-center": {
+        "title": "Elaf Dental Center",
+        "challenge": "Limited online visibility and low patient bookings in the competitive Riyadh aesthetic market.",
+        "services": [
+          { "category": "Digital Marketing", "description": "Full growth strategy targeting high-intent keywords." },
+          { "category": "Graphic Design", "description": "Creation of compelling visual assets for social campaigns." }
+        ],
+        "results": { "summary": "300% growth in monthly bookings." },
+        "stats": [{ "value": "300%", "label": "Growth" }, { "value": "12k", "label": "Visitors" }]
       },
-      "caber-design": { 
-        "title": "Caber Design", 
-        "challenge": "Needed unique identity system.", 
-        "services": [{ "category": "Branding", "description": "Visual identity design." }], 
-        "results": { "summary": "Established as top studio." }, 
-        "stats": [{ "value": "400%", "label": "Recognition" }] 
+      "accurate-system": {
+        "title": "Accurate System Tech",
+        "challenge": "Outdated B2B presence that failed to convey technical superiority.",
+        "services": [
+          { "category": "Website", "description": "Performance-optimized enterprise portal.", "website": "https://accuratesystems.com.sa" },
+          { "category": "Digital Marketing", "description": "B2B lead generation via LinkedIn and SEO." },
+          { "category": "Graphic Design", "description": "Technical diagram design and corporate visual style." }
+        ],
+        "results": { "summary": "220% increase in qualified B2B leads." },
+        "stats": [{ "value": "220%", "label": "Leads" }, { "value": "1st", "label": "Ranking" }]
       },
-      "arwad-branding": { 
-        "title": "Arwad Group", 
-        "challenge": "Outdated heritage branding.", 
-        "services": [{ "category": "Branding", "description": "Master-brand redesign." }], 
-        "results": { "summary": "Unified brand perception." }, 
-        "stats": [{ "value": "280%", "label": "Awareness" }] 
+      "dr-ihab-elsharkawy": {
+        "title": "Dr. Ihab ElSharkawy Clinic",
+        "challenge": "Establishing high-end medical authority and streamlining patient intake.",
+        "services": [
+          { "category": "Website", "description": "Patient-centric medical portal.", "website": "https://drihabelsharkawy.com/" },
+          { "category": "Branding", "description": "Premium medical identity system." }
+        ],
+        "results": { "summary": "Streamlined patient bookings and established authority." },
+        "stats": [{ "value": "290%", "label": "Appts" }, { "value": "95%", "label": "Satisfaction" }]
       },
-      "accurate-system": { 
-        "title": "Accurate System Tech", 
-        "challenge": "Outdated B2B presence.", 
-        "services": [{ "category": "Website", "description": "Performance portal." }], 
-        "results": { "summary": "220% increase in leads." }, 
-        "stats": [{ "value": "220%", "label": "Leads" }] 
+      "al-sebha-stones": {
+        "title": "Al Sebha Stones",
+        "challenge": "Expanding from local retail to a regional export powerhouse.",
+        "services": [
+          { "category": "Website", "description": "International B2B product catalog.", "website": "https://alsebhaastones.com/" },
+          { "category": "Branding", "description": "Export-ready visual identity." }
+        ],
+        "results": { "summary": "Successfully entered 3 regional markets in 12 months." },
+        "stats": [{ "value": "380%", "label": "Inquiries" }, { "value": "3", "label": "Markets" }]
       },
-      "abu-al-ward-phone": { 
-        "title": "Abu Al Ward Mobile", 
-        "challenge": "Local store to E-commerce transition.", 
-        "services": [{ "category": "Website", "description": "E-commerce platform." }], 
-        "results": { "summary": "Ranked #1 for local mobile retail." }, 
-        "stats": [{ "value": "450%", "label": "Sales" }] 
+      "flexi-car-rental": {
+        "title": "Flexi Car Rental",
+        "challenge": "Automating manual car rental processes into a seamless digital journey.",
+        "services": [
+          { "category": "Website", "description": "Custom automated booking engine.", "website": "https://flexicarrentals.com/en" },
+          { "category": "Digital Marketing", "description": "Aggressive PPC for local rental keywords." }
+        ],
+        "results": { "summary": "Top-rated local digital rental with zero manual bookings." },
+        "stats": [{ "value": "300+", "label": "Bookings" }, { "value": "100%", "label": "Auto" }]
       },
-      "dr-ihab-elsharkawy": { 
-        "title": "Dr. Ihab ElSharkawy Clinic", 
-        "challenge": "Establishing medical authority.", 
-        "services": [{ "category": "Branding", "description": "Medical identity." }], 
-        "results": { "summary": "Streamlined patient bookings." }, 
-        "stats": [{ "value": "290%", "label": "Appts" }] 
+      "wahj-al-shamal": {
+        "title": "Wahj Al Shamal Hospitality",
+        "challenge": "Creating a digital story that captures cultural hospitality heritage.",
+        "services": [
+          { "category": "Website", "description": "Immersive storytelling hospitality portal.", "website": "https://wahjshmal.com/" },
+          { "category": "Branding", "description": "Brand story & visual language development." }
+        ],
+        "results": { "summary": "Full occupancy achieved within first month of launch." },
+        "stats": [{ "value": "100%", "label": "Occupancy" }, { "value": "45k", "label": "Engaged" }]
       },
-      "devok-branding": { 
-        "title": "Devok Software", 
-        "challenge": "Needed enterprise tech trust.", 
-        "services": [{ "category": "Branding", "description": "Visual language for tech." }], 
-        "results": { "summary": "Secured major gov contracts." }, 
-        "stats": [{ "value": "500%", "label": "Contracts" }] 
+      "caber-design": {
+        "title": "Caber Design",
+        "challenge": "A high-end studio requiring a visual identity that mirrors their architectural precision.",
+        "services": [
+          { "category": "Branding", "description": "Minimalist visual identity and design language." },
+          { "category": "Graphic Design", "description": "Premium stationery and digital templates." }
+        ],
+        "results": { "summary": "Positioned as Riyadh's premier boutique design studio." },
+        "stats": [{ "value": "400%", "label": "Recognition" }]
       },
-      "abo-ali-group": { 
-        "title": "Abo Ali Group", 
-        "challenge": "Conglomerate identity unification.", 
-        "services": [{ "category": "Branding", "description": "Group identity system." }], 
-        "results": { "summary": "100% brand consistency." }, 
-        "stats": [{ "value": "350%", "label": "Recognition" }] 
+      "arwad-branding": {
+        "title": "Arwad Group",
+        "challenge": "Modernizing a heritage conglomerate brand without losing historical trust.",
+        "services": [
+          { "category": "Branding", "description": "Master-brand architecture and logo evolution." },
+          { "category": "Graphic Design", "description": "Comprehensive corporate guidelines." }
+        ],
+        "results": { "summary": "Unified brand perception across all 5 group subsidiaries." },
+        "stats": [{ "value": "280%", "label": "Awareness" }]
       },
-      "damcon-identity": { 
-        "title": "Damcon Construction", 
-        "challenge": "Government tender credibility.", 
-        "services": [{ "category": "Branding", "description": "Industrial brand system." }], 
-        "results": { "summary": "Increased tender success." }, 
-        "stats": [{ "value": "280%", "label": "Success" }] 
+      "abu-al-ward-phone": {
+        "title": "Abu Al Ward Mobile",
+        "challenge": "Transitioning from a traditional shop to a leading E-commerce retail platform.",
+        "services": [
+          { "category": "Website", "description": "High-performance mobile E-commerce site." },
+          { "category": "Digital Marketing", "description": "Social commerce and inventory marketing." }
+        ],
+        "results": { "summary": "Ranked #1 for local mobile retail search in the province." },
+        "stats": [{ "value": "450%", "label": "Sales" }]
       },
-      "astiri-luxury": { 
-        "title": "Astiri Perfumes", 
-        "challenge": "Premium market launch.", 
-        "services": [{ "category": "Branding", "description": "Luxury visual language." }], 
-        "results": { "summary": "Regional luxury leader." }, 
-        "stats": [{ "value": "420%", "label": "Orders" }] 
+      "devok-branding": {
+        "title": "Devok Software",
+        "challenge": "Building trust for a software firm seeking major government tenders.",
+        "services": [
+          { "category": "Branding", "description": "High-tech visual language for enterprise trust." },
+          { "category": "Graphic Design", "description": "Technical proposal design templates." }
+        ],
+        "results": { "summary": "Secured 2 major government technology contracts post-rebrand." },
+        "stats": [{ "value": "500%", "label": "Contracts" }]
       },
-      "bareq-pixel": { 
-        "title": "Bareq Pixel", 
-        "challenge": "Agency launch visibility.", 
-        "services": [{ "category": "Website", "description": "Interactive portfolio." }], 
-        "results": { "summary": "12 major clients in Q1." }, 
-        "stats": [{ "value": "12", "label": "Clients" }] 
+      "abo-ali-group": {
+        "title": "Abo Ali Group",
+        "challenge": "Inconsistent branding across disparate industrial sectors.",
+        "services": [
+          { "category": "Branding", "description": "Industrial group identity system." },
+          { "category": "Graphic Design", "description": "Fleet and signage design system." }
+        ],
+        "results": { "summary": "Achieved 100% brand consistency across regional offices." },
+        "stats": [{ "value": "350%", "label": "Recognition" }]
       },
-      "al-sebha-stones": { 
-        "title": "Al Sebha Stones", 
-        "challenge": "Export market B2B branding.", 
-        "services": [{ "category": "Branding", "description": "Export-ready identity." }], 
-        "results": { "summary": "Entered regional markets." }, 
-        "stats": [{ "value": "380%", "label": "Inquiries" }] 
+      "damcon-identity": {
+        "title": "Damcon Construction",
+        "challenge": "Strengthening industrial credibility for international joint ventures.",
+        "services": [
+          { "category": "Branding", "description": "Industrial brand system and safety visual language." },
+          { "category": "Digital Marketing", "description": "B2B awareness for construction tenders." }
+        ],
+        "results": { "summary": "Significant increase in successful international tender bids." },
+        "stats": [{ "value": "280%", "label": "Success" }]
       },
-      "wahj-al-shamal": { 
-        "title": "Wahj Al Shamal Hospitality", 
-        "challenge": "Cultural hospitality story.", 
-        "services": [{ "category": "Branding", "description": "Brand story & identity." }], 
-        "results": { "summary": "Full launch occupancy." }, 
-        "stats": [{ "value": "100%", "label": "Occupancy" }] 
+      "astiri-luxury": {
+        "title": "Astiri Perfumes",
+        "challenge": "Launching a luxury fragrance brand in a highly saturated premium market.",
+        "services": [
+          { "category": "Branding", "description": "Luxury visual language and bottle design concepts." },
+          { "category": "Digital Marketing", "description": "Influencer-led premium growth strategy." }
+        ],
+        "results": { "summary": "Established as a regional luxury leader with waitlist orders." },
+        "stats": [{ "value": "420%", "label": "Orders" }]
       },
-      "al-tarek-industries": { 
-        "title": "Al Tarek Food Industries", 
-        "challenge": "Traditional food production update.", 
-        "services": [{ "category": "Branding", "description": "Packaging redesign." }], 
-        "results": { "summary": "60% higher visibility." }, 
-        "stats": [{ "value": "250%", "label": "Capacity" }] 
+      "bareq-pixel": {
+        "title": "Bareq Pixel",
+        "challenge": "New agency launch requiring immediate digital authority.",
+        "services": [
+          { "category": "Website", "description": "Award-worthy interactive portfolio." },
+          { "category": "Digital Marketing", "description": "Targeted B2B outreach campaign." }
+        ],
+        "results": { "summary": "Acquired 12 major corporate clients in the first quarter." },
+        "stats": [{ "value": "12", "label": "Clients" }]
       },
-      "flexi-car-rental": { 
-        "title": "Flexi Car Rental", 
-        "challenge": "Digital-first rental automation.", 
-        "services": [{ "category": "Website", "description": "Automated booking system." }], 
-        "results": { "summary": "Top-rated local digital rental." }, 
-        "stats": [{ "value": "300+", "label": "Bookings" }] 
+      "al-tarek-industries": {
+        "title": "Al Tarek Food Industries",
+        "challenge": "Traditional food production requiring modern retail appeal.",
+        "services": [
+          { "category": "Branding", "description": "Packaging redesign and retail visual system." },
+          { "category": "Graphic Design", "description": "Point-of-sale marketing collateral." }
+        ],
+        "results": { "summary": "60% higher shelf visibility and 2x retail distribution." },
+        "stats": [{ "value": "250%", "label": "Capacity" }]
       },
-      "reem-al-sidra": { 
-        "title": "Reem Al Sidra Real Estate", 
-        "challenge": "Luxury property marketing.", 
-        "services": [{ "category": "Branding", "description": "Property visual system." }], 
-        "results": { "summary": "Accelerated sales cycle." }, 
-        "stats": [{ "value": "320%", "label": "Velocity" }] 
+      "reem-al-sidra": {
+        "title": "Reem Al Sidra Real Estate",
+        "challenge": "Marketing ultra-luxury properties to HNWIs in Riyadh.",
+        "services": [
+          { "category": "Branding", "description": "Property visual system and luxury brochure design." },
+          { "category": "Digital Marketing", "description": "Precision targeted HNWI campaigns." }
+        ],
+        "results": { "summary": "320% faster sales cycle for luxury developments." },
+        "stats": [{ "value": "320%", "label": "Velocity" }]
       },
-      "shifaa-medical-center": { 
-        "title": "Shifaa Medical Center", 
-        "challenge": "Medical center transformation.", 
-        "services": [{ "category": "Website", "description": "Health services portal." }], 
-        "results": { "summary": "Doubled patient volume." }, 
-        "stats": [{ "value": "410%", "label": "Bookings" }] 
+      "shifaa-medical-center": {
+        "title": "Shifaa Medical Center",
+        "challenge": "Legacy medical center requiring a full digital patient journey.",
+        "services": [
+          { "category": "Website", "description": "Modern health services and booking portal." },
+          { "category": "Digital Marketing", "description": "Local SEO and community trust building." }
+        ],
+        "results": { "summary": "Doubled patient volume within 12 months." },
+        "stats": [{ "value": "410%", "label": "Bookings" }]
       },
-      "crepe-juice-branding": { 
-        "title": "Crepe & Juice", 
-        "challenge": "Street-food franchise branding.", 
-        "services": [{ "category": "Branding", "description": "Vibrant visual identity." }], 
-        "results": { "summary": "3 locations in one year." }, 
-        "stats": [{ "value": "560%", "label": "Engagement" }] 
+      "crepe-juice-branding": {
+        "title": "Crepe & Juice",
+        "challenge": "A street-food startup requiring a scalable, vibrant franchise identity.",
+        "services": [
+          { "category": "Branding", "description": "Vibrant, high-energy visual identity." },
+          { "category": "Graphic Design", "description": "Menu and environmental graphics." }
+        ],
+        "results": { "summary": "Expanded to 3 profitable locations within the first year." },
+        "stats": [{ "value": "560%", "label": "Engagement" }]
       }
     }
   },
