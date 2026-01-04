@@ -370,12 +370,6 @@
         "location": "Riyadh, Saudi Arabia",
         "type": "Full-time",
         "description": "We're hiring a creative Social Media Manager to manage our clients' social media presence, create engaging content, and grow online communities."
-      },
-      {
-        "title": "Frontend Developer (React)",
-        "location": "Remote",
-        "type": "Contract",
-        "description": "Seeking a skilled React developer to help us build and maintain stunning, high-performance web applications. Experience with Tailwind CSS is essential."
       }
     ]
   },
@@ -481,16 +475,6 @@
         "quote": "Their SEO expertise turned our website into a lead generation machine.",
         "name": "Omar Khalid",
         "company": "Accurate System"
-      },
-      {
-        "quote": "Creative designs that perfectly captured our brand identity.",
-        "name": "Fatima Ahmed",
-        "company": "Caber Design"
-      },
-      {
-        "quote": "Social media campaigns that exploded our online engagement!",
-        "name": "Khaled Nasser",
-        "company": "Flexi Car Rental"
       }
     ]
   },
@@ -499,7 +483,6 @@
     "subtitle": "Explore our portfolio of successful projects across industries.",
     "viewCaseStudy": "View Case Study",
     "viewAll": "View All Case Studies",
-    "servicesIndicator": "{{count}} Services Provided",
     "moreServices": "+{{count}} more"
   },
   "caseStudies": {
