@@ -1,4 +1,9 @@
 {
+  "hero": {
+    "title": "Transform Your Business with Data-Driven Digital Marketing",
+    "subtitle": "Connect Grid delivers measurable growth through strategic SEO, PPC, social media management, and innovative web solutions. Partner with Riyadh's leading digital agency.",
+    "cta": "Start Your Free Strategy Session"
+  },
   "nav": {
     "services": "Services",
     "ourWork": "Our Work",
@@ -9,385 +14,218 @@
     "careers": "Careers",
     "contact": "Contact",
     "letsTalk": "Let's Talk",
-    "language": "العربية"
-  },
-  "hero": {
-    "title": "Driving Growth Through Digital Excellence",
-    "subtitle": "ConnectGrid is your strategic partner in navigating the digital landscape. We craft data-driven marketing solutions that deliver measurable results and accelerate your business growth.",
-    "cta": "Get a Free Consultation"
+    "language": "العربية",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service"
   },
   "services": {
-    "title": "Our Services",
-    "subtitle": "Comprehensive solutions to elevate your brand.",
+    "title": "Our Core Services",
+    "subtitle": "Comprehensive digital solutions designed to accelerate your business growth and maximize ROI",
+    "keyFeatures": "Key Features",
+    "ourProcess": "Our Process",
+    "benefits": "Key Benefits",
     "learnMore": "Learn More",
-    "grid": {
-      "digitalStrategy": "Digital Marketing Strategy",
-      "socialMedia": "Social Media Management",
-      "seo": "Search Engine Optimization (SEO)",
-      "ppc": "Pay-Per-Click Advertising (PPC)",
-      "contentMarketing": "Content Marketing",
-      "webDesign": "Web Design & Development"
-    }
-  },
-  "breadcrumbs": {
-    "home": "Home",
-    "caseStudies": "Case Studies"
-  },
-  "caseStudies": {
-    "listTitle": "Case Studies",
-    "listSubtitle": "Explore our portfolio of successful projects across various industries.",
-    "filterAll": "All",
-    "challenge": "The Challenge",
-    "solution": "Our Solution",
-    "results": "Key Results",
-    "servicesProvided": "Services Provided",
+    "listTitle": "Our Services",
+    "listSubtitle": "Explore our full range of expertise",
+    "full": {
+      "digitalmarketingstrategy": "Digital Marketing Strategy",
+      "socialmediamanagement": "Social Media Management",
+      "searchengineoptimization": "Search Engine Optimization (SEO)",
+      "payperclickadvertising": "Pay-Per-Click Advertising (PPC)",
+      "contentmarketing": "Content Marketing",
+      "emailmarketing": "Email Marketing",
+      "webdesigndevelopment": "Web Design & Development",
+      "brandidentitydesign": "Brand Identity & Design",
+      "analyticsreporting": "Analytics & Reporting",
+      "conversionrateoptimization": "Conversion Rate Optimization"
+    },
     "details": {
-      "elaf-dental-center": {
-        "title": "Elaf Dental Center Digital Growth Campaign",
-        "category": "Digital Marketing",
-        "challenge": "Elaf Dental Center struggled with low online visibility and inconsistent patient acquisition despite quality services.",
-        "solution": "We implemented a comprehensive digital marketing strategy including local SEO optimization, targeted Google Ads campaigns, and professional social media management.",
-        "services": ["SEO", "Social Media", "PPC"],
-        "results": {
-          "summary": "300% increase in monthly patient appointments",
-          "stats": [
-            "250% organic traffic growth",
-            "180% increase in appointment bookings",
-            "4.8⭐ Google rating improvement"
-          ]
-        }
-      },
-      "caber-design": {
-        "title": "Caber Design Brand Identity System",
-        "category": "Branding",
-        "challenge": "Caber Design needed a cohesive brand identity to stand out in competitive design market.",
-        "solution": "Complete brand identity creation including logo design, color palette, typography system, and brand guidelines.",
-        "services": ["Brand Identity & Design", "Graphic Design"],
-        "results": {
-          "summary": "Established strong professional brand presence",
-          "stats": [
-            "100% client satisfaction",
-            "Brand recognition increased 400%",
-            "New client acquisition up 150%"
-          ]
-        }
-      },
-      "arwad-branding": {
-        "title": "Arwad Complete Branding Package",
-        "category": "Branding",
-        "challenge": "Arwad lacked modern brand identity and professional visual communication.",
-        "solution": "Full branding solution with logo redesign, visual identity system, and marketing collateral design.",
-        "services": ["Brand Identity & Design", "Graphic Design"],
-        "results": {
-          "summary": "Transformed brand perception and market positioning",
-          "stats": [
-            "Brand awareness up 280%",
-            "Client conversion rate improved 120%",
-            "Professional image established"
-          ]
-        }
-      },
-      "accurate-system": {
-        "title": "Accurate System Tech Rebranding",
-        "category": "Technology",
-        "challenge": "Outdated branding not reflecting technological capabilities and market leadership.",
-        "solution": "Modern tech branding with futuristic design elements, website redesign, and digital presence overhaul.",
-        "services": ["Brand Identity & Design", "Web Design & Development"],
-        "results": {
-          "summary": "Positioned as market leader in technology solutions",
-          "stats": [
-            "Website traffic increased 340%",
-            "Lead generation up 220%",
-            "Brand authority established"
-          ]
-        }
-      },
-      "abu-al-ward-phone": {
-        "title": "Abu Al Ward Mobile Complete Digital Solution",
-        "category": "Retail",
-        "challenge": "Low online sales and poor local search visibility for mobile phone retail.",
-        "solution": "E-commerce website development, local SEO optimization, and social commerce strategy implementation.",
-        "services": ["Web Design & Development", "SEO", "Social Media"],
-        "results": {
-          "summary": "Transformed from local store to regional online leader",
-          "stats": [
-            "Online sales increased 450%",
-            "Google Maps ranking #1 locally",
-            "Social media followers +12K"
-          ]
-        }
-      },
-      "dr-ihab-elsharkawy": {
-        "title": "Dr. Ihab ElSharkawy Medical Branding",
-        "category": "Healthcare",
-        "challenge": "Needed professional medical branding and patient acquisition system.",
-        "solution": "Medical branding, professional website, and targeted healthcare digital marketing.",
-        "services": ["Brand Identity & Design", "Web Design & Development", "Digital Marketing"],
-        "results": {
-          "summary": "Established trusted medical authority presence",
-          "stats": [
-            "Patient appointments +290%",
-            "Website bookings implemented",
-            "Brand trust established"
-          ]
-        }
-      },
-      "devok-branding": {
-        "title": "Devok Software Complete Branding",
-        "category": "Technology",
-        "challenge": "Software company needed modern tech branding to attract enterprise clients.",
-        "solution": "Enterprise-level branding, website redesign, and B2B marketing materials.",
-        "services": ["Brand Identity & Design", "Web Design & Development"],
-        "results": {
-          "summary": "Attracted high-value enterprise clients",
-          "stats": [
-            "Enterprise contract value +500%",
-            "B2B lead quality improved dramatically",
-            "Market positioning achieved"
-          ]
-        }
-      },
-      "abo-ali-group": {
-        "title": "Abo Ali Group Corporate Rebranding",
-        "category": "Corporate",
-        "challenge": "Large conglomerate needed unified corporate identity across multiple sectors.",
-        "solution": "Master brand identity system with sub-brand guidelines and corporate communication materials.",
-        "services": ["Brand Identity & Design"],
-        "results": {
-          "summary": "Unified corporate identity across 7 business units",
-          "stats": [
-            "Brand consistency achieved 100%",
-            "Corporate recognition +350%",
-            "Internal brand adoption complete"
-          ]
-        }
-      },
-      "damcon-identity": {
-        "title": "Damcon Construction Identity System",
-        "category": "Construction",
-        "challenge": "Construction company needed professional identity for government tenders.",
-        "solution": "Industrial branding with strong, reliable identity system and tender documentation design.",
-        "services": ["Brand Identity & Design", "Graphic Design"],
-        "results": {
-          "summary": "Secured multiple government contracts",
-          "stats": [
-            "Government tender success rate +280%",
-            "Professional credibility established",
-            "Contract value increased significantly"
-          ]
-        }
-      },
-      "astiri-luxury": {
-        "title": "Astiri Luxury Brand Identity",
-        "category": "Luxury",
-        "challenge": "Luxury brand needed sophisticated identity to justify premium pricing.",
-        "solution": "High-end luxury branding with premium materials, packaging design, and visual system.",
-        "services": ["Brand Identity & Design"],
-        "results": {
-          "summary": "Premium pricing justified through superior branding",
-          "stats": [
-            "Average order value +420%",
-            "Luxury market positioning achieved",
-            "Brand exclusivity established"
-          ]
-        }
-      },
-      "bareq-pixel": {
-        "title": "Bareq Pixel Digital Agency Launch",
-        "category": "Digital Marketing",
-        "challenge": "New digital agency needed complete brand launch package.",
-        "solution": "Full digital agency branding, website, portfolio system, and launch campaign.",
-        "services": ["Brand Identity & Design", "Web Design & Development", "Digital Marketing"],
-        "results": {
-          "summary": "Successful agency launch with immediate client acquisition",
-          "stats": [
-            "12 clients acquired in first 3 months",
-            "Portfolio established immediately",
-            "Market presence achieved"
-          ]
-        }
-      },
-      "al-sebha-stones": {
-        "title": "Al Sebha Stones Industrial Branding",
-        "category": "Industrial",
-        "challenge": "Industrial materials company needed B2B branding for export markets.",
-        "solution": "Industrial B2B branding with product catalog, export materials, and corporate identity.",
-        "services": ["Brand Identity & Design"],
-        "results": {
-          "summary": "Export market penetration achieved",
-          "stats": [
-            "International inquiries +380%",
-            "B2B sales pipeline established",
-            "Export-ready branding complete"
-          ]
-        }
-      },
-      "wahj-al-shamal": {
-        "title": "Wahj Al Shamal Hospitality Branding",
-        "category": "Hospitality",
-        "challenge": "New hospitality business needed premium regional branding.",
-        "solution": "Cultural hospitality branding with authentic regional identity and marketing materials.",
-        "services": ["Brand Identity & Design"],
-        "results": {
-          "summary": "Established authentic regional hospitality brand",
-          "stats": [
-            "Opening fully booked",
-            "Regional brand recognition achieved",
-            "Premium positioning established"
-          ]
-        }
-      },
-      "al-tarek-industries": {
-        "title": "Al Tarek Industries Manufacturing Rebrand",
-        "category": "Manufacturing",
-        "challenge": "Manufacturing company needed modern industrial identity.",
-        "solution": "Industrial manufacturing branding with product line identity and B2B materials.",
-        "services": ["Brand Identity & Design"],
-        "results": {
-          "summary": "Modernized industrial presence established",
-          "stats": [
-            "Production capacity utilization +250%",
-            "New B2B contracts secured",
-            "Market share increased"
-          ]
-        }
-      },
-      "flexi-car-rental": {
-        "title": "Flexi Car Rental Digital Launch",
-        "category": "Transportation",
-        "challenge": "Car rental startup needed complete digital presence and booking system.",
-        "solution": "Online booking website, branding, local SEO, and digital marketing launch.",
-        "services": ["Web Design & Development", "SEO", "Digital Marketing"],
-        "results": {
-          "summary": "Successful digital launch with immediate bookings",
-          "stats": [
-            "300+ monthly bookings achieved",
-            "Local search dominance established",
-            "Digital-first rental model proven"
-          ]
-        }
-      },
-      "reem-al-sidra": {
-        "title": "Reem Al Sidra Real Estate Branding",
-        "category": "Real Estate",
-        "challenge": "Real estate developer needed luxury property branding.",
-        "solution": "Premium real estate branding, brochure design, and digital marketing materials.",
-        "services": ["Brand Identity & Design", "Digital Marketing"],
-        "results": {
-          "summary": "Luxury property positioning achieved",
-          "stats": [
-            "Sales velocity increased 320%",
-            "Premium pricing maintained",
-            "Target buyer profile acquired"
-          ]
-        }
-      },
-      "shifaa-medical-center": {
-        "title": "Shifaa Medical Center Digital Transformation",
-        "category": "Healthcare",
-        "challenge": "Medical center needed complete digital patient acquisition system.",
-        "solution": "Medical website, online booking, local SEO, and healthcare digital marketing.",
-        "services": ["Web Design & Development", "SEO", "Digital Marketing"],
-        "results": {
-          "summary": "Patient volume doubled through digital channels",
-          "stats": [
-            "Appointment bookings +410%",
-            "Local search #1 ranking",
-            "Digital patient acquisition system"
-          ]
-        }
-      },
-      "crepe-juice-branding": {
-        "title": "Crepe & Juice F&B Branding",
-        "category": "Food & Beverage",
-        "challenge": "Street food business needed appealing consumer branding.",
-        "solution": "Fun, appetizing F&B branding with menu design, packaging, and social media assets.",
-        "services": ["Brand Identity & Design", "Social Media"],
-        "results": {
-          "summary": "Customer traffic and social engagement exploded",
-          "stats": [
-            "Daily customers +560%",
-            "Instagram followers +18K",
-            "Brand became local favorite"
-          ]
-        }
+      "digital-marketing-strategy": {
+        "subtitle": "A roadmap for your digital dominance.",
+        "description": "We craft bespoke digital marketing strategies that align with your business goals, ensuring every marketing riyal spent contributes to your bottom line.",
+        "keyFeatures": ["Market Analysis", "Competitor Benchmarking", "Growth Roadmaps", "KPI Definition"],
+        "benefits": ["Aligned Efforts", "Higher ROI", "Competitive Edge"],
+        "process": [
+          { "title": "Discovery", "description": "Understanding objectives." },
+          { "title": "Strategy", "description": "Tailored action plan." }
+        ]
       }
     }
   },
-  "testimonials": {
-    "title": "What Our Clients Say",
-    "subtitle": "Trusted by businesses that demand results."
-  },
-  "portfolio": {
-    "title": "Our Recent Work",
-    "subtitle": "Explore how we've helped businesses like yours succeed.",
-    "viewCaseStudy": "View Case Study"
+  "footer": {
+    "description": "Connect Grid is a full-service digital marketing agency dedicated to helping businesses grow through data-driven strategies.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "address": "Saudi Arabia, Riyadh, Olaya",
+    "copyright": "© {{year}} Connect Grid. All rights reserved."
   },
   "cta": {
     "title": "Ready to Grow Your Business?",
-    "subtitle": "Let's build something great together. Contact us today to discuss your project and see how we can help you achieve your goals.",
+    "subtitle": "Let's build something great together. Contact us today to discuss your project.",
     "button": "Schedule a Call"
   },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with our expert team",
+    "formTitle": "Send us a message",
+    "formName": "Full Name",
+    "formEmail": "Email Address",
+    "formCompany": "Company (Optional)",
+    "formMessage": "Message",
+    "formNamePlaceholder": "e.g. John Doe",
+    "formEmailPlaceholder": "e.g. john@example.com",
+    "formCompanyPlaceholder": "e.g. Acme Corp",
+    "formMessagePlaceholder": "How can we help your business grow?",
+    "formSubmit": "Send Message",
+    "infoTitle": "Contact Details",
+    "followUs": "Follow Us",
+    "successMessage": "Thank you! Your message has been sent successfully.",
+    "errorMessage": "Sorry, something went wrong. Please try again later.",
+    "email": "Email",
+    "phone": "Phone",
+    "office": "Office"
+  },
   "blog": {
-    "title": "Blog",
-    "subtitle": "Insights, trends, and strategies from the world of digital marketing from the experts at Connect Grid.",
-    "by": "By",
-    "readMore": "Read More",
+    "title": "Our Blog",
+    "subtitle": "Insights, trends, and strategies from the digital world.",
     "share": "Share this post",
     "readTime": "min read",
+    "by": "By",
+    "readMore": "Read More",
     "posts": {
       "the-ultimate-guide-to-seo-in-2024": {
         "title": "The Ultimate Guide to SEO in 2024",
         "author": "Hassan ElSayed",
         "date": "2024-05-15",
-        "excerpt": "Search Engine Optimization is constantly evolving. In this guide, we break down the most critical ranking factors and strategies you need to know to dominate the SERPs in 2024.",
-        "content": [
-          "The digital landscape is in a perpetual state of flux, and SEO is no exception. What worked last year might not be as effective today. As we navigate 2024, understanding the core pillars of modern SEO is crucial for any business looking to increase its online visibility. This guide will walk you through the essential components of a successful SEO strategy.",
-          "First and foremost, user experience (UX) has become a cornerstone of SEO. Google's algorithm increasingly favors websites that provide a seamless, intuitive, and engaging experience for visitors. This includes fast loading times (Core Web Vitals), mobile-friendliness, and easy navigation. A user who enjoys their time on your site is more likely to stay longer, reducing bounce rates and signaling to search engines that your content is valuable.",
-          "Content remains king, but the kingdom has new rules. High-quality, in-depth, and authoritative content is non-negotiable. E-E-A-T (Experience, Expertise, Authoritativeness, and Trustworthiness) is a critical concept, especially for \"Your Money or Your Life\" (YMYL) topics. Your content must not only be well-written and relevant but also demonstrate a deep understanding of the subject matter, backed by credible sources and author credentials.",
-          "Finally, technical SEO forms the foundation upon which great content and UX can shine. This includes a logical site structure, clean URLs, proper use of header tags, schema markup for rich snippets, and an optimized robots.txt file. Without a solid technical foundation, even the best content may struggle to rank. By focusing on these three pillars—User Experience, High-Quality Content, and Technical SEO—you can build a robust strategy that stands the test of time and algorithm updates."
-        ]
+        "excerpt": "Search Engine Optimization is constantly evolving. Dominate the SERPs in 2024.",
+        "content": ["The digital landscape is in a perpetual state of flux, and SEO is no exception. What worked last year might not be as effective today. As we navigate 2024, understanding the core pillars of modern SEO is crucial for any business looking to increase its online visibility. This guide will walk you through the essential components of a successful SEO strategy."]
       },
       "5-social-media-trends-to-watch": {
         "title": "5 Social Media Trends Your Business Can't Ignore",
         "author": "Omar AlKhateb",
         "date": "2024-05-10",
-        "excerpt": "From the rise of AI-driven content to the dominance of short-form video, we explore the top 5 social media trends that will shape marketing strategies this year.",
-        "content": [
-          "Social media is a fast-paced world where trends can emerge and fade in the blink of an eye. For businesses, staying ahead of the curve is essential to maintaining relevance and effectively engaging with their audience. Here are five key trends that are defining the social media landscape this year.",
-          "1. The Dominance of Short-Form Video: Platforms like TikTok, Instagram Reels, and YouTube Shorts continue to capture user attention. These bite-sized videos are perfect for storytelling, tutorials, and behind-the-scenes content. Businesses that can create authentic and entertaining short-form video will have a significant advantage.",
-          "2. AI in Content Creation: Artificial intelligence is no longer a futuristic concept; it's a practical tool for social media managers. AI can help with generating content ideas, writing copy, creating images, and even analyzing performance data to suggest optimizations. Leveraging AI can save time and enhance creativity.",
-          "3. The Shift to Niche Communities: Users are increasingly seeking more meaningful connections in smaller, private communities (e.g., Discord servers, Facebook Groups). Brands that can foster or participate in these niche communities can build deeper relationships and brand loyalty.",
-          "4. Social Commerce is Maturing: The line between social media and e-commerce is blurring. In-app shopping features are becoming more sophisticated, allowing users to discover and purchase products without ever leaving the platform. A seamless social shopping experience is becoming a must-have.",
-          "5. Authenticity Over Everything: Polished, overly-produced content is losing its appeal. Today's consumers crave authenticity and transparency. Brands that showcase their human side, embrace user-generated content (UGC), and are not afraid to be real will resonate most with their audience."
-        ]
-      },
-      "ppc-vs-seo-which-is-right-for-you": {
-        "title": "PPC vs. SEO: Which Is Right for Your Business?",
-        "author": "Ahmed Hesham",
-        "date": "2024-05-01",
-        "excerpt": "A common dilemma for marketers is choosing between PPC and SEO. Both are powerful, but they serve different purposes. We break down the pros and cons to help you decide.",
-        "content": [
-          "When it comes to driving traffic from search engines, two primary strategies stand out: Pay-Per-Click (PPC) advertising and Search Engine Optimization (SEO). While both aim to increase your visibility on search engine results pages (SERPs), they operate very differently. Understanding their strengths and weaknesses is key to allocating your marketing budget effectively.",
-          "SEO is the practice of optimizing your website to rank higher in the organic (non-paid) search results. Its biggest advantage is its potential for long-term, sustainable traffic. Once you achieve high rankings for your target keywords, you can receive a steady stream of \"free\" traffic. SEO builds brand credibility and authority over time. However, it's a long game; it can take months, or even years, to see significant results, and it requires continuous effort to maintain rankings.",
-          "PPC, on the other hand, involves paying for ads to appear at the top of the search results. The most significant benefit of PPC is its speed. You can start driving targeted traffic to your website almost instantly. It offers a high degree of control and measurability; you can target specific demographics, track your return on investment (ROI) precisely, and A/B test ad copy and landing pages. The main drawback is the cost. The traffic stops as soon as you stop paying, and it can become expensive in competitive industries.",
-          "So, which is right for you? The answer is often \"both.\" A balanced digital marketing strategy frequently involves using PPC for immediate results and lead generation while simultaneously investing in a long-term SEO strategy to build organic authority and reduce reliance on paid ads over time. For a new business, PPC can provide the initial traction needed to get off the ground. For an established business, SEO might be the primary focus, with PPC used for specific campaigns or to target highly competitive keywords. Ultimately, the best approach depends on your budget, timeline, and business goals."
-        ]
+        "excerpt": "From the rise of AI-driven content to the dominance of short-form video.",
+        "content": ["Social media is a fast-paced world where trends can emerge and fade in the blink of an eye. For businesses, staying ahead of the curve is essential to maintaining relevance and effectively engaging with their audience. Here are five key trends that are defining the social media landscape this year."]
       }
     }
   },
   "careers": {
     "title": "Careers",
-    "subtitle": "Join the Connect Grid team. Explore current job openings and learn about our company culture.",
+    "subtitle": "Join the Connect Grid team. Explore current job openings.",
     "joinUsTitle": "Join Us",
-    "joinUsSubtitle": "We're always looking for talented individuals to join our growing team.",
-    "applyNow": "Apply Now"
+    "joinUsSubtitle": "We're always looking for talented individuals.",
+    "applyNow": "Apply Now",
+    "noOpenings": "No open positions at the moment. Please check back later!",
+    "openings": [
+      {
+        "title": "Digital Marketing Specialist",
+        "location": "Riyadh, Saudi Arabia",
+        "type": "Full-time",
+        "description": "Develop and optimize digital marketing campaigns across various platforms."
+      }
+    ]
   },
-  "footer": {
-    "description": "ConnectGrid is a full-service digital marketing agency dedicated to helping businesses grow.",
-    "quickLinks": "Quick Links",
-    "contactInfo": "Contact Info",
-    "address": "Saudi Arabia, Riyadh, Olaya",
-    "copyright": "© 2024 ConnectGrid. All rights reserved."
+  "packages": {
+    "pageTitle": "Social Media Marketing Packages",
+    "pageSubtitle": "Choose the perfect plan to elevate your brand presence.",
+    "specialOffer": {
+      "title": "Special Launch Offer",
+      "description": "Get 20% off on your first three months."
+    },
+    "items": [
+      {
+        "name": "Essential Start",
+        "badge": "Entry Level",
+        "price": "4,999",
+        "currency": "SAR",
+        "period": "/mo",
+        "description": "Perfect for small businesses starting their social journey.",
+        "features": ["2 Platforms", "12 Custom Posts", "Engagement Response"],
+        "commitment": { "title": "Quarterly", "total": "14,997 SAR", "insteadOf": "16,497 SAR", "save": "Save 1,500 SAR" },
+        "cta": "Get Started"
+      },
+      {
+        "name": "Growth Pro",
+        "badge": "Most Popular",
+        "price": "8,499",
+        "currency": "SAR",
+        "period": "/mo",
+        "description": "Advanced strategy for businesses ready to dominate.",
+        "features": ["4 Platforms", "24 Custom Posts", "Ads Monitoring"],
+        "commitment": { "title": "6-Month", "total": "22,197 SAR", "insteadOf": "25,497 SAR", "save": "Save 3,300 SAR" },
+        "cta": "Choose Pro"
+      }
+    ]
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "services": "Services",
+    "blog": "Blog",
+    "caseStudies": "Case Studies"
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Trusted by businesses that demand results.",
+    "items": [
+      { "quote": "Connect Grid transformed our digital presence!", "name": "Dr. Sarah Al-Mansour", "company": "Elaf Dental Center" }
+    ]
+  },
+  "portfolio": {
+    "title": "Related Projects",
+    "subtitle": "Explore our portfolio of successful projects.",
+    "viewCaseStudy": "View Case Study",
+    "viewAll": "View All Case Studies",
+    "moreServices": "+{{count}} more"
+  },
+  "caseStudies": {
+    "listTitle": "Case Studies",
+    "listSubtitle": "Browse through our portfolio of 18+ successful digital transformations.",
+    "filterAll": "All",
+    "noResults": "No case studies found.",
+    "clearFilters": "Clear Filters",
+    "challenge": "The Challenge",
+    "solution": "Our Solution",
+    "results": "Results",
+    "visitWebsite": "Visit Website",
+    "servicesProvided": "Services Provided",
+    "details": {
+      "elaf-dental-center": { "title": "Elaf Dental Center", "challenge": "Limited online visibility and low patient bookings.", "services": [{ "category": "Digital Marketing", "description": "Growth strategy and SEO." }], "results": { "summary": "300% growth in bookings." }, "stats": [{ "value": "300%", "label": "Growth" }] },
+      "caber-design": { "title": "Caber Design", "challenge": "Needed unique identity system.", "services": [{ "category": "Branding", "description": "Visual identity design." }], "results": { "summary": "Established as top studio." }, "stats": [{ "value": "400%", "label": "Recognition" }] },
+      "arwad-branding": { "title": "Arwad Group", "challenge": "Outdated heritage branding.", "services": [{ "category": "Branding", "description": "Master-brand redesign." }], "results": { "summary": "Unified brand perception." }, "stats": [{ "value": "280%", "label": "Awareness" }] },
+      "accurate-system": { "title": "Accurate System Tech", "challenge": "Outdated B2B presence.", "services": [{ "category": "Website", "description": "Performance portal." }], "results": { "summary": "220% increase in leads." }, "stats": [{ "value": "220%", "label": "Leads" }] },
+      "abu-al-ward-phone": { "title": "Abu Al Ward Mobile", "challenge": "Local store to E-commerce transition.", "services": [{ "category": "Website", "description": "E-commerce platform." }], "results": { "summary": "Ranked #1 for local mobile retail." }, "stats": [{ "value": "450%", "label": "Sales" }] },
+      "dr-ihab-elsharkawy": { "title": "Dr. Ihab ElSharkawy Clinic", "challenge": "Establishing medical authority.", "services": [{ "category": "Branding", "description": "Medical identity." }], "results": { "summary": "Streamlined patient bookings." }, "stats": [{ "value": "290%", "label": "Appts" }] },
+      "devok-branding": { "title": "Devok Software", "challenge": "Needed enterprise tech trust.", "services": [{ "category": "Branding", "description": "Visual language for tech." }], "results": { "summary": "Secured major gov contracts." }, "stats": [{ "value": "500%", "label": "Contracts" }] },
+      "abo-ali-group": { "title": "Abo Ali Group", "challenge": "Conglomerate identity unification.", "services": [{ "category": "Branding", "description": "Group identity system." }], "results": { "summary": "100% brand consistency." }, "stats": [{ "value": "350%", "label": "Recognition" }] },
+      "damcon-identity": { "title": "Damcon Construction", "challenge": "Government tender credibility.", "services": [{ "category": "Branding", "description": "Industrial brand system." }], "results": { "summary": "Increased tender success." }, "stats": [{ "value": "280%", "label": "Success" }] },
+      "astiri-luxury": { "title": "Astiri Perfumes", "challenge": "Premium market launch.", "services": [{ "category": "Branding", "description": "Luxury visual language." }], "results": { "summary": "Regional luxury leader." }, "stats": [{ "value": "420%", "label": "Orders" }] },
+      "bareq-pixel": { "title": "Bareq Pixel", "challenge": "Agency launch visibility.", "services": [{ "category": "Website", "description": "Interactive portfolio." }], "results": { "summary": "12 major clients in Q1." }, "stats": [{ "value": "12", "label": "Clients" }] },
+      "al-sebha-stones": { "title": "Al Sebha Stones", "challenge": "Export market B2B branding.", "services": [{ "category": "Branding", "description": "Export-ready identity." }], "results": { "summary": "Entered regional markets." }, "stats": [{ "value": "380%", "label": "Inquiries" }] },
+      "wahj-al-shamal": { "title": "Wahj Al Shamal Hospitality", "challenge": "Cultural hospitalty story.", "services": [{ "category": "Branding", "description": "Brand story & identity." }], "results": { "summary": "Full launch occupancy." }, "stats": [{ "value": "100%", "label": "Occupancy" }] },
+      "al-tarek-industries": { "title": "Al Tarek Food Industries", "challenge": "Traditional food production update.", "services": [{ "category": "Branding", "description": "Packaging redesign." }], "results": { "summary": "60% higher visibility." }, "stats": [{ "value": "250%", "label": "Capacity" }] },
+      "flexi-car-rental": { "title": "Flexi Car Rental", "challenge": "Digital-first rental automation.", "services": [{ "category": "Website", "description": "Automated booking system." }], "results": { "summary": "Top-rated local digital rental." }, "stats": [{ "value": "300+", "label": "Bookings" }] },
+      "reem-al-sidra": { "title": "Reem Al Sidra Real Estate", "challenge": "Luxury property marketing.", "services": [{ "category": "Branding", "description": "Property visual system." }], "results": { "summary": "Accelerated sales cycle." }, "stats": [{ "value": "320%", "label": "Velocity" }] },
+      "shifaa-medical-center": { "title": "Shifaa Medical Center", "challenge": "Medical center transformation.", "services": [{ "category": "Website", "description": "Health services portal." }], "results": { "summary": "Doubled patient volume." }, "stats": [{ "value": "410%", "label": "Bookings" }] },
+      "crepe-juice-branding": { "title": "Crepe & Juice", "challenge": "Street-food franchise branding.", "services": [{ "category": "Branding", "description": "Vibrant visual identity." }], "results": { "summary": "3 locations in one year." }, "stats": [{ "value": "560%", "label": "Engagement" }] }
+    }
+  },
+  "about": {
+    "pageTitle": "About Connect Grid",
+    "pageSubtitle": "Driving digital success through innovation and expertise",
+    "storyTitle": "Our Story",
+    "storyParagraph1": "Founded in Riyadh in 2020, helping local businesses thrive.",
+    "storyParagraph2": "Delivering measurable results through data-driven strategies.",
+    "clientsTitle": "Our Success Network",
+    "clientsSubtitle": "Join 20+ ambitious brands who've achieved growth with us",
+    "teamTitle": "Our Leadership Team",
+    "teamSubtitle": "Meet the experts powering your digital transformation",
+    "team": {
+      "members": [
+        { "name": "Mohammed Abu Khamseen", "title": "Founder & CEO", "bio": "Visionary strategist leading regional powerhouses." },
+        { "name": "Ahmed Hesham", "title": "Head of Operations", "bio": "Optimizing project delivery and operational excellence." },
+        { "name": "Hassan ElSayed", "title": "SEO Director", "bio": "Expert in search algorithms and organic growth." },
+        { "name": "Omar AlKhateb", "title": "Creative Director", "bio": "Leading social media and visual storytelling." }
+      ]
+    }
   }
 }

@@ -26,8 +26,8 @@ interface Package {
 }
 export function PackagesPage() {
   const { t, i18n } = useTranslation();
-  const isRtl = i18n.dir() === 'rtl';
-  const packages = (t('packages.items', { returnObjects: true }) || []) as Package[];
+  const rawPackages = t('packages.items', { returnObjects: true });
+  const packages = Array.isArray(rawPackages) ? (rawPackages as Package[]) : [];
   const schema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -38,15 +38,15 @@ export function PackagesPage() {
       "position": index + 1,
       "item": {
         "@type": "Product",
-        "name": pkg.name,
-        "description": pkg.description,
+        "name": pkg?.name || "Package",
+        "description": pkg?.description || "",
         "brand": {
           "@type": "Brand",
           "name": "Connect Grid"
         },
         "offers": {
           "@type": "Offer",
-          "price": pkg.price.replace(/[^0-9]/g, ''),
+          "price": (pkg?.price || "").replace(/[^0-9]/g, ''),
           "priceCurrency": "SAR",
           "availability": "https://schema.org/InStock"
         }
@@ -57,7 +57,7 @@ export function PackagesPage() {
     <>
       <Seo
         title="Social Media Marketing Packages Riyadh | Connect Grid"
-        description="Transparent pricing for professional social media management in Riyadh. Choose a plan that fits your growth goals, from essential starts to enterprise dominance."
+        description="Transparent pricing for professional social media management in Riyadh. Choose a plan that fits your growth goals."
         keywords="social media pricing Riyadh, marketing packages SA, instagram management cost, social media agency price"
         canonical="https://connectgrid.com/packages"
         schema={schema}
@@ -86,11 +86,12 @@ export function PackagesPage() {
           </motion.div>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
             {packages.map((pkg, index) => {
-              const isPopular = pkg.badge.includes('Popular') || pkg.badge.includes('طلباً');
-              const isValue = pkg.badge.includes('Value') || pkg.badge.includes('قيمة');
+              const isPopular = pkg.badge?.includes('Popular') || pkg.badge?.includes('طلباً');
+              const isValue = pkg.badge?.includes('Value') || pkg.badge?.includes('قيمة');
+              const features = Array.isArray(pkg.features) ? pkg.features : [];
               return (
                 <motion.div
-                  key={pkg.name}
+                  key={pkg.name || index}
                   initial={{ opacity: 0, y: 50 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.3 }}
@@ -127,8 +128,8 @@ export function PackagesPage() {
                     </CardHeader>
                     <CardContent className="flex-grow px-8">
                       <ul className="space-y-4">
-                        {pkg.features.map((feature) => (
-                          <li key={feature} className="flex items-start">
+                        {features.map((feature, fIdx) => (
+                          <li key={fIdx} className="flex items-start">
                             <div className="bg-primary/10 rounded-full p-1 mr-3 rtl:mr-0 rtl:ml-3 flex-shrink-0 mt-0.5">
                               <Check className="h-4 w-4 text-primary" />
                             </div>
@@ -144,20 +145,26 @@ export function PackagesPage() {
                       )}>
                         <Link to="/contact">{pkg.cta}</Link>
                       </Button>
-                      <div className="space-y-2 text-center">
-                        <p className="text-xs font-black uppercase tracking-widest text-muted-foreground">
-                          {pkg.commitment.title}
-                        </p>
-                        <div className="flex items-center justify-center gap-2 flex-wrap">
-                          <span className="text-sm font-bold text-foreground">{pkg.commitment.total}</span>
-                          <span className="text-xs text-muted-foreground line-through decoration-destructive/50">
-                            {pkg.commitment.insteadOf}
-                          </span>
+                      {pkg.commitment && (
+                        <div className="space-y-2 text-center">
+                          <p className="text-xs font-black uppercase tracking-widest text-muted-foreground">
+                            {pkg.commitment.title}
+                          </p>
+                          <div className="flex items-center justify-center gap-2 flex-wrap">
+                            <span className="text-sm font-bold text-foreground">{pkg.commitment.total}</span>
+                            {pkg.commitment.insteadOf && (
+                              <span className="text-xs text-muted-foreground line-through decoration-destructive/50">
+                                {pkg.commitment.insteadOf}
+                              </span>
+                            )}
+                          </div>
+                          {pkg.commitment.save && (
+                            <Badge variant="outline" className="border-green-500/30 text-green-600 bg-green-500/5 font-black text-[10px] uppercase px-3 py-1">
+                              {pkg.commitment.save}
+                            </Badge>
+                          )}
                         </div>
-                        <Badge variant="outline" className="border-green-500/30 text-green-600 bg-green-500/5 font-black text-[10px] uppercase px-3 py-1">
-                          {pkg.commitment.save}
-                        </Badge>
-                      </div>
+                      )}
                     </CardFooter>
                   </Card>
                 </motion.div>

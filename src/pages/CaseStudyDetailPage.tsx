@@ -10,7 +10,6 @@ import { Breadcrumbs } from '@/components/shared/Breadcrumbs';
 import { CASE_STUDIES_DETAILS } from '@/constants';
 import { Seo } from '@/components/shared/Seo';
 import { Target, Sparkles, BarChart2, ArrowLeft, ChevronRight, ExternalLink } from 'lucide-react';
-import { Logo } from '@/components/Logo';
 import { cn } from '@/lib/utils';
 export function CaseStudyDetailPage() {
   const { slug } = useParams<{ slug: string }>();
@@ -18,23 +17,31 @@ export function CaseStudyDetailPage() {
   const isRtl = i18n.dir() === 'rtl';
   const slugKey = slug?.toLowerCase() || '';
   const caseStudyStatic = CASE_STUDIES_DETAILS[slugKey];
-  const caseStudyTranslated = t(`caseStudies.details.${slugKey}`, { returnObjects: true }) as any;
-  if (!caseStudyStatic || !caseStudyTranslated || typeof caseStudyTranslated !== 'object') {
+  const rawTranslated = t(`caseStudies.details.${slugKey}`, { returnObjects: true });
+  const caseStudyTranslated = (typeof rawTranslated === 'object' && rawTranslated !== null && !Array.isArray(rawTranslated)) 
+    ? (rawTranslated as any) 
+    : null;
+  if (!caseStudyStatic || !caseStudyTranslated) {
     return <Navigate to="/case-studies" replace />;
   }
-  const services = caseStudyTranslated.services || [];
+  const services = Array.isArray(caseStudyTranslated.services) ? caseStudyTranslated.services : [];
+  const stats = Array.isArray(caseStudyTranslated.stats) ? caseStudyTranslated.stats : [];
   const relatedProjects = Object.entries(CASE_STUDIES_DETAILS)
     .filter(([s]) => s !== slugKey)
     .slice(0, 3)
-    .map(([s, d]) => ({
-      slug: s,
-      image: d.image,
-      translated: t(`caseStudies.details.${s}`, { returnObjects: true }) as any
-    }));
+    .map(([s, d]) => {
+      const rawRel = t(`caseStudies.details.${s}`, { returnObjects: true });
+      const translated = (typeof rawRel === 'object' && rawRel !== null) ? (rawRel as any) : { title: s };
+      return {
+        slug: s,
+        image: d.image,
+        translated
+      };
+    });
   const breadcrumbItems = [
     { label: t('breadcrumbs.home'), href: '/' },
     { label: t('breadcrumbs.caseStudies'), href: '/case-studies' },
-    { label: caseStudyTranslated.title },
+    { label: caseStudyTranslated.title || slugKey },
   ];
   return (
     <>
@@ -84,7 +91,6 @@ export function CaseStudyDetailPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-20">
           <div className="lg:col-span-2 space-y-16">
-            {/* Core Challenge Card */}
             <Card className="border-none shadow-soft rounded-3xl overflow-hidden bg-muted/30 dark:bg-card/30">
               <CardHeader className="p-8 pb-0">
                 <div className="flex items-center gap-4 mb-4">
@@ -100,55 +106,55 @@ export function CaseStudyDetailPage() {
                 </p>
               </CardContent>
             </Card>
-            {/* Service Deliverables Tabs */}
-            <section className="space-y-8">
-              <h2 className="text-3xl font-bold flex items-center gap-3">
-                <Sparkles className="h-8 w-8 text-primary" />
-                {t('caseStudies.solution')}
-              </h2>
-              <Tabs defaultValue={services[0]?.category} className="w-full">
-                <div className="flex justify-center mb-8 overflow-x-auto pb-2">
-                  <TabsList className="bg-muted/50 p-1 h-auto rounded-full">
+            {services.length > 0 && (
+              <section className="space-y-8">
+                <h2 className="text-3xl font-bold flex items-center gap-3">
+                  <Sparkles className="h-8 w-8 text-primary" />
+                  {t('caseStudies.solution')}
+                </h2>
+                <Tabs defaultValue={services[0]?.category} className="w-full">
+                  <div className="flex justify-center mb-8 overflow-x-auto pb-2">
+                    <TabsList className="bg-muted/50 p-1 h-auto rounded-full">
+                      {services.map((service: any) => (
+                        <TabsTrigger
+                          key={service.category}
+                          value={service.category}
+                          className="rounded-full px-8 py-3 data-[state=active]:bg-primary data-[state=active]:text-white transition-all font-bold text-sm"
+                        >
+                          {service.category}
+                        </TabsTrigger>
+                      ))}
+                    </TabsList>
+                  </div>
+                  <AnimatePresence mode="popLayout">
                     {services.map((service: any) => (
-                      <TabsTrigger 
-                        key={service.category} 
-                        value={service.category}
-                        className="rounded-full px-8 py-3 data-[state=active]:bg-primary data-[state=active]:text-white transition-all font-bold text-sm"
-                      >
-                        {service.category}
-                      </TabsTrigger>
+                      <TabsContent key={service.category} value={service.category}>
+                        <motion.div
+                          initial={{ opacity: 0, y: 10 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          exit={{ opacity: 0, y: -10 }}
+                          transition={{ duration: 0.3 }}
+                          className="bg-card border rounded-3xl p-8 md:p-12 shadow-sm"
+                        >
+                          <h3 className="text-2xl font-bold mb-6 text-primary">{service.category}</h3>
+                          <p className="text-lg text-muted-foreground leading-relaxed mb-8">
+                            {service.description}
+                          </p>
+                          {service.website && (
+                            <Button asChild className="rounded-full px-8 h-12 font-bold shadow-lg hover:shadow-xl transition-all">
+                              <a href={service.website} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
+                                {t('caseStudies.visitWebsite')} <ExternalLink className="h-4 w-4" />
+                              </a>
+                            </Button>
+                          )}
+                        </motion.div>
+                      </TabsContent>
                     ))}
-                  </TabsList>
-                </div>
-                <AnimatePresence mode="popLayout">
-                  {services.map((service: any) => (
-                    <TabsContent key={service.category} value={service.category}>
-                      <motion.div
-                        initial={{ opacity: 0, y: 10 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        exit={{ opacity: 0, y: -10 }}
-                        transition={{ duration: 0.3 }}
-                        className="bg-card border rounded-3xl p-8 md:p-12 shadow-sm"
-                      >
-                        <h3 className="text-2xl font-bold mb-6 text-primary">{service.category}</h3>
-                        <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-                          {service.description}
-                        </p>
-                        {service.website && (
-                          <Button asChild className="rounded-full px-8 h-12 font-bold shadow-lg hover:shadow-xl transition-all">
-                            <a href={service.website} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
-                              {t('caseStudies.visitWebsite')} <ExternalLink className="h-4 w-4" />
-                            </a>
-                          </Button>
-                        )}
-                      </motion.div>
-                    </TabsContent>
-                  ))}
-                </AnimatePresence>
-              </Tabs>
-            </section>
+                  </AnimatePresence>
+                </Tabs>
+              </section>
+            )}
           </div>
-          {/* Sidebar */}
           <aside className="lg:col-span-1">
             <div className="sticky top-28 space-y-8">
               <Card className="border-none bg-text-primary dark:bg-card text-white dark:text-foreground rounded-3xl overflow-hidden shadow-glass">
@@ -163,7 +169,7 @@ export function CaseStudyDetailPage() {
                     "{caseStudyTranslated.results?.summary || ''}"
                   </p>
                   <div className="grid grid-cols-1 gap-6">
-                    {caseStudyTranslated.stats?.map((stat: any, idx: number) => (
+                    {stats.map((stat: any, idx: number) => (
                       <motion.div
                         key={idx}
                         initial={{ opacity: 0, x: 20 }}
@@ -210,7 +216,6 @@ export function CaseStudyDetailPage() {
           </aside>
         </div>
       </div>
-      {/* Related Projects Section */}
       <section className="bg-muted/50 dark:bg-background/50 py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between mb-12">
@@ -232,15 +237,15 @@ export function CaseStudyDetailPage() {
                   <div className="relative aspect-video rounded-3xl overflow-hidden mb-6 shadow-soft">
                     <img
                       src={item.image}
-                      alt={item.translated.title}
+                      alt={item.translated?.title}
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                       loading="lazy"
                     />
                     <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all" />
                   </div>
-                  <h4 className="font-bold text-xl group-hover:text-primary transition-colors mb-2">{item.translated.title}</h4>
+                  <h4 className="font-bold text-xl group-hover:text-primary transition-colors mb-2">{item.translated?.title}</h4>
                   <p className="text-sm text-muted-foreground uppercase tracking-wider font-bold">
-                    {item.translated.services?.[0]?.category || 'Project'}
+                    {Array.isArray(item.translated?.services) ? item.translated.services[0]?.category : 'Project'}
                   </p>
                 </Link>
               </motion.div>

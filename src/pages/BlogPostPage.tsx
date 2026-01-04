@@ -21,16 +21,24 @@ export function BlogPostPage() {
   const { t } = useTranslation();
   const sanitizedSlug = slug?.toLowerCase().trim() || "";
   const postStatic = sanitizedSlug ? BLOG_POSTS[sanitizedSlug as BlogPostKey] : undefined;
-  const postData = t(`blog.posts.${sanitizedSlug}`, { returnObjects: true }) as BlogPostData;
+  // Safely get translation object
+  const rawData = t(`blog.posts.${sanitizedSlug}`, { returnObjects: true });
+  const postData = (typeof rawData === 'object' && rawData !== null && !Array.isArray(rawData)) 
+    ? (rawData as BlogPostData) 
+    : null;
   // Redirect only if both the static record and the localized data are missing or empty
-  if (!postStatic && (!postData || typeof postData !== 'object' || !postData.title)) {
+  if (!postStatic && (!postData || !postData.title)) {
     return <Navigate to="/blog" replace />;
   }
   const title = postData?.title || postStatic?.title || "";
   const author = postData?.author || postStatic?.author || "";
   const date = postData?.date || postStatic?.date || "";
   const excerpt = postData?.excerpt || postStatic?.excerpt || "";
-  const content = postData?.content || postStatic?.content || [];
+  const content = Array.isArray(postData?.content) 
+    ? postData.content 
+    : Array.isArray(postStatic?.content) 
+      ? postStatic.content 
+      : [];
   const readTime = postStatic?.readTime || "5 min";
   const image = postStatic?.image || "https://images.unsplash.com/photo-1554415707-6e8cfc93fe23?q=80&w=2070&auto=format&fit=crop";
   const breadcrumbItems = [
@@ -97,7 +105,7 @@ export function BlogPostPage() {
               </div>
               <div className="flex items-center gap-2">
                 <Calendar className="h-4 w-4" />
-                <span>{new Date(date).toLocaleDateString()}</span>
+                <span>{date ? new Date(date).toLocaleDateString() : ""}</span>
               </div>
               <div className="flex items-center gap-2">
                 <Clock className="h-4 w-4" />
