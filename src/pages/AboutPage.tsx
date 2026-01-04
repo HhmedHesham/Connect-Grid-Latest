@@ -1,10 +1,18 @@
+import React from 'react';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
+import { Link } from 'react-router-dom';
 import { Seo } from '@/components/shared/Seo';
 import { PageHeader } from '@/components/shared/PageHeader';
 import { TEAM_MEMBERS, CLIENT_LOGOS } from '@/constants';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+} from "@/components/ui/carousel";
+import Autoplay from "embla-carousel-autoplay";
 interface TeamMemberTranslation {
   name: string;
   title: string;
@@ -12,22 +20,11 @@ interface TeamMemberTranslation {
 }
 export function AboutPage() {
   const { t } = useTranslation();
-  // Robust selector for team members array from translations
   const rawTeam = t('about.team.members', { returnObjects: true });
   const teamMembersContent = Array.isArray(rawTeam) ? (rawTeam as TeamMemberTranslation[]) : [];
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.1,
-      },
-    },
-  };
-  const itemVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: { opacity: 1, y: 0 },
-  };
+  const autoplayPlugin = React.useRef(
+    Autoplay({ delay: 2500, stopOnInteraction: false })
+  );
   return (
     <>
       <Seo
@@ -74,32 +71,52 @@ export function AboutPage() {
           </div>
         </div>
       </section>
-      {/* Clients Section - Updated with squared portfolio assets */}
-      <section className="py-16 md:py-24 bg-muted/30 dark:bg-muted/5">
+      {/* Clients Carousel Section */}
+      <section className="py-16 md:py-24 bg-muted/30 dark:bg-muted/5 overflow-hidden">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-text-primary dark:text-white">{t('about.clientsTitle', 'Our Trusted Clients')}</h2>
-            <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">{t('about.clientsSubtitle', "Join 20+ ambitious brands who've achieved growth with us")}</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-text-primary dark:text-white">
+              {t('about.clientsTitle', 'Our Success Network')}
+            </h2>
+            <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+              {t('about.clientsSubtitle', "Click to explore success stories from our diverse portfolio of 18+ industry leaders.")}
+            </p>
           </div>
-          <motion.div
-            variants={containerVariants}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center"
+          <Carousel
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            plugins={[autoplayPlugin.current]}
+            className="w-full"
           >
-            {CLIENT_LOGOS.map((client, index) => (
-              <motion.div key={index} variants={itemVariants} className="group">
-                <div className="bg-white dark:bg-card p-4 rounded-xl border border-transparent group-hover:border-primary/20 transition-all duration-300 group-hover:shadow-lg flex items-center justify-center grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 h-28 w-full overflow-hidden">
-                  <img 
-                    src={client.logo} 
-                    alt={client.name} 
-                    className="max-h-full max-w-full object-contain transform group-hover:scale-110 transition-transform duration-500" 
-                  />
-                </div>
-              </motion.div>
-            ))}
-          </motion.div>
+            <CarouselContent className="-ml-4">
+              {CLIENT_LOGOS.map((client) => (
+                <CarouselItem key={client.slug} className="pl-4 basis-1/2 sm:basis-1/3 md:basis-1/4 lg:basis-1/6">
+                  <motion.div
+                    whileHover={{ scale: 1.1 }}
+                    className="p-1"
+                  >
+                    <Link 
+                      to={`/case-studies/${client.slug}`}
+                      className="group block"
+                    >
+                      <div className="bg-white dark:bg-card aspect-[3/2] rounded-2xl border border-transparent shadow-soft group-hover:shadow-glow group-hover:border-primary/20 transition-all duration-500 flex items-center justify-center p-6 overflow-hidden">
+                        <img
+                          src={client.logo}
+                          alt={client.name}
+                          className="max-h-full max-w-full object-contain grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500 transform"
+                        />
+                      </div>
+                      <p className="mt-4 text-center text-xs font-bold text-muted-foreground group-hover:text-primary transition-colors opacity-0 group-hover:opacity-100 uppercase tracking-widest">
+                        {client.name}
+                      </p>
+                    </Link>
+                  </motion.div>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+          </Carousel>
         </div>
       </section>
       {/* Team Section */}

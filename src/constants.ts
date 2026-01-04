@@ -151,12 +151,24 @@ export const BLOG_POSTS: Record<string, any> = {
   },
 };
 export const CLIENT_LOGOS = [
-  { name: "Elaf Dental Center", logo: "https://i.ibb.co/4g9whMzF/Elaf-Dental-Aesthetic-Center.webp" },
-  { name: "Accurate System", logo: "https://i.ibb.co/bRB9Cd71/Accurate-Systems.webp" },
-  { name: "Caber Design", logo: "https://i.ibb.co/h190Z86b/Caber.webp" },
-  { name: "Dr. Ihab Elsharkawy", logo: "https://i.ibb.co/BVb3KMcY/Dr-Ihab-Elsharkawy.webp" },
-  { name: "Abu Al Ward Phone", logo: "https://i.ibb.co/XwkHNNK/Abu-elward-Phone.webp" },
-  { name: "Shifaa Medical Center", logo: "https://i.ibb.co/svjkDR4V/Shifaa-Medical-Center.webp" },
+  { name: "Elaf Dental Center", slug: "elaf-dental-center", logo: "https://i.ibb.co/4g9whMzF/Elaf-Dental-Aesthetic-Center.webp" },
+  { name: "Accurate System", slug: "accurate-system", logo: "https://i.ibb.co/bRB9Cd71/Accurate-Systems.webp" },
+  { name: "Caber Design", slug: "caber-design", logo: "https://i.ibb.co/h190Z86b/Caber.webp" },
+  { name: "Dr. Ihab Elsharkawy", slug: "dr-ihab-elsharkawy", logo: "https://i.ibb.co/BVb3KMcY/Dr-Ihab-Elsharkawy.webp" },
+  { name: "Abu Al Ward Phone", slug: "abu-al-ward-phone", logo: "https://i.ibb.co/XwkHNNK/Abu-elward-Phone.webp" },
+  { name: "Shifaa Medical Center", slug: "shifaa-medical-center", logo: "https://i.ibb.co/svjkDR4V/Shifaa-Medical-Center.webp" },
+  { name: "Devok Software", slug: "devok-branding", logo: "https://i.ibb.co/hJ3jYSM1/Devok.webp" },
+  { name: "Abo Ali Group", slug: "abo-ali-group", logo: "https://i.ibb.co/NgqNZ6k2/Abo-Ali-Group.webp" },
+  { name: "Damcon Construction", slug: "damcon-identity", logo: "https://i.ibb.co/VcDNV4KQ/Damcon.webp" },
+  { name: "Astiri Luxury", slug: "astiri-luxury", logo: "https://i.ibb.co/XkX61btT/Astiri.webp" },
+  { name: "Bareq Pixel", slug: "bareq-pixel", logo: "https://i.ibb.co/7tKNSWbs/Bareq-Pixel.webp" },
+  { name: "Al Sebha Stones", slug: "al-sebha-stones", logo: "https://i.ibb.co/0pWSjBpM/Al-Sebha-Stones.webp" },
+  { name: "Wahj Al Shamal", slug: "wahj-al-shamal", logo: "https://i.ibb.co/bR130G8J/Wahj-Al-Shamal.webp" },
+  { name: "Al Tarek Industries", slug: "al-tarek-industries", logo: "https://i.ibb.co/gb6Qgg0r/Al-Tarek-Food-Industries.webp" },
+  { name: "Flexi Car Rental", slug: "flexi-car-rental", logo: "https://i.ibb.co/RpGk4qwg/Flexi-Car.webp" },
+  { name: "Reem Al Sidra", slug: "reem-al-sidra", logo: "https://i.ibb.co/xS061Kd8/Reem-Al-Sidra.webp" },
+  { name: "Arwad Branding", slug: "arwad-branding", logo: "https://i.ibb.co/5XrwjT5F/Arwad.webp" },
+  { name: "Crepe & Juice", slug: "crepe-juice-branding", logo: "https://i.ibb.co/HpD08y5M/Crepe-Juice.webp" }
 ];
 export const TEAM_MEMBERS = [
   { name: "Mohammed Abu Khamseen", avatar: "https://i.pravatar.cc/150?img=11" },
