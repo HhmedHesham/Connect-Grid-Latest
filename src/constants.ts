@@ -123,9 +123,9 @@ export const CASE_STUDIES_DETAILS: Record<string, { image: string }> = {
 };
 export const SOCIAL_LINKS = {
   linkedin: "https://www.linkedin.com/company/connect-grid/",
-  facebook: "#",
-  instagram: "#",
-  x: "#",
+  facebook: "https://www.facebook.com/profile.php?id=61569420844747",
+  instagram: "https://www.instagram.com/connectgrid_/",
+  x: "https://x.com/connectgrid_",
 };
 export const BLOG_POSTS: Record<string, any> = {
   'the-ultimate-guide-to-seo-in-2024': {

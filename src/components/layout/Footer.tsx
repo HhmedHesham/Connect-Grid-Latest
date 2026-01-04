@@ -9,7 +9,7 @@ import { cn } from '@/lib/utils';
 export function Footer() {
   const { t } = useTranslation();
   const location = useLocation();
-  const currentYear = new Date().getFullYear();
+  const year = new Date().getFullYear();
   const getIsActive = (href: string) => {
     const [path, hash] = href.split('#');
     const isHome = path === '/' || path === '';
@@ -99,7 +99,7 @@ export function Footer() {
           </div>
           <div className="space-y-4">
             <h3 className="font-bold text-foreground mb-6 uppercase tracking-wider text-xs">{t('nav.letsTalk')}</h3>
-            <p className="text-xs text-muted-foreground">{t('cta.subtitle')}</p>
+            <p className="text-xs text-muted-foreground leading-relaxed">{t('cta.subtitle')}</p>
             <Link to="/contact">
               <button className="mt-2 text-sm font-bold text-primary hover:underline">
                 {t('contact.title')} →
@@ -108,7 +108,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-12 pt-8 border-t flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-foreground">
-          <p>{t('footer.copyright', { year: currentYear })}</p>
+          <p>{t('footer.copyright', { year })}</p>
           <div className="flex gap-6">
             <Link to="/privacy-policy" className="hover:text-primary">{t('nav.privacyPolicy')}</Link>
             <Link to="/terms-of-service" className="hover:text-primary">{t('nav.termsOfService')}</Link>
