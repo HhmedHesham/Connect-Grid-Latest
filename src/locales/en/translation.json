@@ -398,8 +398,8 @@
         "commitment": {
           "title": "Quarterly Commitment",
           "total": "14,997 SAR",
-          "insteadOf": "16,000 SAR",
-          "save": "Save 1,003 SAR"
+          "insteadOf": "16,497 SAR",
+          "save": "Save 1,500 SAR"
         },
         "cta": "Get Started"
       },
@@ -419,10 +419,10 @@
           "Paid Ads Setup & Monitoring"
         ],
         "commitment": {
-          "title": "6-Month Commitment",
-          "total": "50,994 SAR",
-          "insteadOf": "55,000 SAR",
-          "save": "Save 4,006 SAR"
+          "title": "Quarterly Commitment",
+          "total": "22,197 SAR",
+          "insteadOf": "25,497 SAR",
+          "save": "Save 3,300 SAR"
         },
         "cta": "Choose Pro"
       },
@@ -442,10 +442,10 @@
           "Dedicated Account Manager"
         ],
         "commitment": {
-          "title": "Annual Commitment",
-          "total": "179,988 SAR",
-          "insteadOf": "200,000 SAR",
-          "save": "Save 20,012 SAR"
+          "title": "Quarterly Commitment",
+          "total": "39,894 SAR",
+          "insteadOf": "45,894 SAR",
+          "save": "Save 6,000 SAR"
         },
         "cta": "Contact for Quote"
       }
