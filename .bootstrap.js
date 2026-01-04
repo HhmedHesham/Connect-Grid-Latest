@@ -84,7 +84,7 @@ function runSetupCommands() {
     "bun add -D @types/react-router-hash-link",
     "bun add react-router-hash-link",
     "bun add @emailjs/browser",
-    "bun add react-i18next",
+    "bun add react-i18next i18next react-router-hash-link",
     "bun add react-helmet-async",
     "bun add embla-carousel-autoplay",
     "bun add i18next",
