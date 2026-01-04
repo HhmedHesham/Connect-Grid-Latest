@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import { useParams, Navigate, Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
@@ -18,26 +18,35 @@ export function CaseStudyDetailPage() {
   const slugKey = slug?.toLowerCase() || '';
   const caseStudyStatic = CASE_STUDIES_DETAILS[slugKey];
   const rawTranslated = t(`caseStudies.details.${slugKey}`, { returnObjects: true });
-  const caseStudyTranslated = (typeof rawTranslated === 'object' && rawTranslated !== null && !Array.isArray(rawTranslated)) 
-    ? (rawTranslated as any) 
+  const caseStudyTranslated = (typeof rawTranslated === 'object' && rawTranslated !== null && !Array.isArray(rawTranslated))
+    ? (rawTranslated as any)
     : null;
   if (!caseStudyStatic || !caseStudyTranslated) {
     return <Navigate to="/case-studies" replace />;
   }
   const services = Array.isArray(caseStudyTranslated.services) ? caseStudyTranslated.services : [];
   const stats = Array.isArray(caseStudyTranslated.stats) ? caseStudyTranslated.stats : [];
-  const relatedProjects = Object.entries(CASE_STUDIES_DETAILS)
-    .filter(([s]) => s !== slugKey)
-    .slice(0, 3)
-    .map(([s, d]) => {
-      const rawRel = t(`caseStudies.details.${s}`, { returnObjects: true });
-      const translated = (typeof rawRel === 'object' && rawRel !== null) ? (rawRel as any) : { title: s };
-      return {
-        slug: s,
-        image: d.image,
-        translated
-      };
-    });
+  const summary = caseStudyTranslated.results?.summary;
+  // Dynamic Related Projects logic based on shared categories
+  const relatedProjects = useMemo(() => {
+    const currentCategories = services.map((s: any) => s.category);
+    return Object.entries(CASE_STUDIES_DETAILS)
+      .filter(([key]) => key !== slugKey)
+      .map(([key, data]) => {
+        const relTrans = t(`caseStudies.details.${key}`, { returnObjects: true }) as any;
+        const relServices = Array.isArray(relTrans?.services) ? relTrans.services : [];
+        const hasCommonCategory = relServices.some((rs: any) => currentCategories.includes(rs.category));
+        return {
+          slug: key,
+          image: data.image,
+          title: relTrans?.title || key,
+          category: relServices[0]?.category || 'Project',
+          relevance: hasCommonCategory ? 1 : 0
+        };
+      })
+      .sort((a, b) => b.relevance - a.relevance)
+      .slice(0, 3);
+  }, [slugKey, services, t]);
   const breadcrumbItems = [
     { label: t('breadcrumbs.home'), href: '/' },
     { label: t('breadcrumbs.caseStudies'), href: '/case-studies' },
@@ -51,7 +60,6 @@ export function CaseStudyDetailPage() {
         image={caseStudyStatic.image}
         type="article"
       />
-      {/* Hero Section */}
       <section className="relative h-[60vh] md:h-[70vh] flex items-center overflow-hidden">
         <motion.div
           initial={{ scale: 1.1 }}
@@ -65,7 +73,7 @@ export function CaseStudyDetailPage() {
             className="w-full h-full object-cover"
             loading="eager"
           />
-          <div className="absolute inset-0 bg-black/70 backdrop-blur-[2px]" />
+          <div className="absolute inset-0 bg-black/75 backdrop-blur-[1px]" />
         </motion.div>
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10 text-white">
           <div className="max-w-4xl">
@@ -87,7 +95,6 @@ export function CaseStudyDetailPage() {
           </div>
         </div>
       </section>
-      {/* Main Content */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-20">
           <div className="lg:col-span-2 space-y-16">
@@ -113,13 +120,13 @@ export function CaseStudyDetailPage() {
                   {t('caseStudies.solution')}
                 </h2>
                 <Tabs defaultValue={services[0]?.category} className="w-full">
-                  <div className="flex justify-center mb-8 overflow-x-auto pb-2">
+                  <div className="flex justify-center mb-8 overflow-x-auto pb-2 scrollbar-hide">
                     <TabsList className="bg-muted/50 p-1 h-auto rounded-full">
                       {services.map((service: any) => (
                         <TabsTrigger
                           key={service.category}
                           value={service.category}
-                          className="rounded-full px-8 py-3 data-[state=active]:bg-primary data-[state=active]:text-white transition-all font-bold text-sm"
+                          className="rounded-full px-6 md:px-8 py-3 data-[state=active]:bg-primary data-[state=active]:text-white transition-all font-bold text-sm"
                         >
                           {service.category}
                         </TabsTrigger>
@@ -141,7 +148,7 @@ export function CaseStudyDetailPage() {
                             {service.description}
                           </p>
                           {service.website && (
-                            <Button asChild className="rounded-full px-8 h-12 font-bold shadow-lg hover:shadow-xl transition-all">
+                            <Button asChild className="rounded-full px-8 h-12 font-bold shadow-lg">
                               <a href={service.website} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
                                 {t('caseStudies.visitWebsite')} <ExternalLink className="h-4 w-4" />
                               </a>
@@ -165,9 +172,11 @@ export function CaseStudyDetailPage() {
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-8 space-y-10">
-                  <p className="text-lg font-medium leading-relaxed italic border-l-2 border-primary-light pl-4 rtl:border-l-0 rtl:border-r-2 rtl:pr-4">
-                    "{caseStudyTranslated.results?.summary || ''}"
-                  </p>
+                  {summary && (
+                    <p className="text-lg font-medium leading-relaxed italic border-l-2 border-primary-light pl-4 rtl:border-l-0 rtl:border-r-2 rtl:pr-4">
+                      "{summary}"
+                    </p>
+                  )}
                   <div className="grid grid-cols-1 gap-6">
                     {stats.map((stat: any, idx: number) => (
                       <motion.div
@@ -183,33 +192,25 @@ export function CaseStudyDetailPage() {
                       </motion.div>
                     ))}
                   </div>
-                  <div className="pt-8 border-t border-white/10">
-                    <h4 className="text-xs font-black uppercase tracking-widest text-primary-light mb-4">
-                      {t('caseStudies.servicesProvided')}
-                    </h4>
-                    <div className="flex flex-wrap gap-2">
-                      {services.map((service: any) => (
-                        <Badge key={service.category} variant="secondary" className="bg-white/10 text-white border-none px-4 py-1">
-                          {service.category}
-                        </Badge>
-                      ))}
-                    </div>
-                  </div>
                 </CardContent>
               </Card>
               <div className="bg-gradient-primary rounded-3xl p-10 text-white shadow-glow relative overflow-hidden group">
-                <div className="relative z-10">
-                  <h3 className="text-2xl font-bold mb-4">{t('cta.title')}</h3>
-                  <p className="text-blue-50 text-sm mb-8 leading-relaxed">{t('cta.subtitle')}</p>
-                  <Link to="/contact">
-                    <Button className="w-full bg-white text-primary hover:bg-gray-100 rounded-full font-bold h-14 text-lg shadow-lg">
-                      {t('nav.letsTalk')}
-                    </Button>
-                  </Link>
-                </div>
+                <h3 className="text-2xl font-bold mb-4 relative z-10">{t('cta.title')}</h3>
+                <p className="text-blue-50 text-sm mb-8 leading-relaxed relative z-10">{t('cta.subtitle')}</p>
+                <Link to="/contact" className="relative z-10">
+                  <Button className="w-full bg-white text-primary hover:bg-gray-100 rounded-full font-bold h-14 text-lg">
+                    {t('nav.letsTalk')}
+                  </Button>
+                </Link>
               </div>
-              <Link to="/case-studies" className="flex items-center justify-center gap-2 text-muted-foreground hover:text-primary transition-colors font-bold group">
-                <ArrowLeft className={cn("h-5 w-5 transition-transform group-hover:-translate-x-1", isRtl && "rotate-180 group-hover:translate-x-1")} />
+              <Link 
+                to="/case-studies" 
+                className="flex items-center justify-center gap-2 text-muted-foreground hover:text-primary transition-colors font-bold group"
+              >
+                <ArrowLeft className={cn(
+                  "h-5 w-5 transition-transform", 
+                  isRtl ? "rotate-180 group-hover:translate-x-1" : "group-hover:-translate-x-1"
+                )} />
                 {t('breadcrumbs.caseStudies')}
               </Link>
             </div>
@@ -233,19 +234,19 @@ export function CaseStudyDetailPage() {
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.1 }}
               >
-                <Link to={`/case-studies/${item.slug}`} className="group block">
+                <Link to={`/case-studies/${item.slug}`} className="group block h-full">
                   <div className="relative aspect-video rounded-3xl overflow-hidden mb-6 shadow-soft">
                     <img
                       src={item.image}
-                      alt={item.translated?.title}
+                      alt={item.title}
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                       loading="lazy"
                     />
                     <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all" />
                   </div>
-                  <h4 className="font-bold text-xl group-hover:text-primary transition-colors mb-2">{item.translated?.title}</h4>
+                  <h4 className="font-bold text-xl group-hover:text-primary transition-colors mb-2">{item.title}</h4>
                   <p className="text-sm text-muted-foreground uppercase tracking-wider font-bold">
-                    {Array.isArray(item.translated?.services) ? item.translated.services[0]?.category : 'Project'}
+                    {item.category}
                   </p>
                 </Link>
               </motion.div>

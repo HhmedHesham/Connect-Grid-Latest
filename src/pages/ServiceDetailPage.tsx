@@ -22,15 +22,21 @@ interface ServiceDetails {
 export function ServiceDetailPage() {
   const { slug } = useParams<{ slug: string }>();
   const { t, i18n } = useTranslation();
-  const isRtl = i18n.dir() === 'rtl';
   const serviceMeta = SERVICES.find(s => s.slug === slug);
   const detailsKey = `services.details.${slug}`;
-  const serviceData = t(detailsKey, { returnObjects: true }) as ServiceDetails;
-  // Ensure service exists in static list and has details in translation
-  if (!serviceMeta || typeof serviceData !== 'object' || !serviceData.description || serviceData.description === detailsKey) {
+  const rawData = t(detailsKey, { returnObjects: true });
+  // Defensive check for object structure
+  const serviceData = (typeof rawData === 'object' && rawData !== null && !Array.isArray(rawData)) 
+    ? (rawData as ServiceDetails) 
+    : null;
+  if (!serviceMeta || !serviceData || !serviceData.description || serviceData.description === detailsKey) {
     return <Navigate to="/services" replace />;
   }
-  const serviceTitle = t(`services.full.${serviceMeta.slug.replace(/-/g, '')}`);
+  // Safe array fallbacks
+  const keyFeatures = Array.isArray(serviceData.keyFeatures) ? serviceData.keyFeatures : [];
+  const benefits = Array.isArray(serviceData.benefits) ? serviceData.benefits : [];
+  const processSteps = Array.isArray(serviceData.process) ? serviceData.process : [];
+  const serviceTitle = t(`services.full.${serviceMeta.slug.replace(/-/g, '')}`) || serviceMeta.name || slug || "";
   const breadcrumbItems = [
     { label: t('breadcrumbs.home'), href: '/' },
     { label: t('breadcrumbs.services'), href: '/services' },
@@ -44,9 +50,7 @@ export function ServiceDetailPage() {
     visible: {
       opacity: 1,
       x: 0,
-      transition: {
-        duration: 0.6,
-      },
+      transition: { duration: 0.6 },
     },
   };
   return (
@@ -74,14 +78,16 @@ export function ServiceDetailPage() {
             >
               {serviceTitle}
             </motion.h1>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.1 }}
-              className="mt-6 text-xl md:text-2xl text-primary font-medium"
-            >
-              {serviceData.subtitle}
-            </motion.p>
+            {serviceData.subtitle && (
+              <motion.p
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.1 }}
+                className="mt-6 text-xl md:text-2xl text-primary font-medium"
+              >
+                {serviceData.subtitle}
+              </motion.p>
+            )}
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -96,102 +102,106 @@ export function ServiceDetailPage() {
       <div className="py-16 md:py-24 bg-background">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16">
           <main className="lg:col-span-2 space-y-20">
-            {/* Features */}
-            <section>
-              <h2 className="text-3xl font-bold mb-10 border-l-4 border-primary pl-4 rtl:border-l-0 rtl:border-r-4 rtl:pr-4">
-                {t('services.keyFeatures')}
-              </h2>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
-                {serviceData.keyFeatures.map((feature, index) => (
-                  <motion.div
-                    key={index}
-                    initial={{ opacity: 0, x: -10 }}
-                    whileInView={{ opacity: 1, x: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: index * 0.1 }}
-                    className="flex items-start gap-4 p-4 rounded-xl bg-muted/30 hover:bg-muted/50 transition-colors"
-                  >
-                    <CheckCircle className="h-6 w-6 text-primary flex-shrink-0 mt-0.5" />
-                    <p className="text-muted-foreground font-medium">{feature}</p>
-                  </motion.div>
-                ))}
-              </div>
-            </section>
-            {/* Process */}
-            <section>
-              <h2 className="text-3xl font-bold mb-16 text-center">{t('services.ourProcess')}</h2>
-              <div className="relative space-y-12">
-                <div className="absolute left-1/2 -translate-x-1/2 top-0 w-px h-full bg-border hidden md:block" />
-                {serviceData.process.map((step, index) => {
-                  const isRight = index % 2 !== 0;
-                  return (
+            {keyFeatures.length > 0 && (
+              <section>
+                <h2 className="text-3xl font-bold mb-10 border-l-4 border-primary pl-4 rtl:border-l-0 rtl:border-r-4 rtl:pr-4">
+                  {t('services.keyFeatures')}
+                </h2>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                  {keyFeatures.map((feature, index) => (
                     <motion.div
                       key={index}
-                      custom={isRight}
-                      initial="hidden"
-                      whileInView="visible"
-                      viewport={{ once: true, amount: 0.5 }}
-                      variants={timelineItemVariants}
-                      className={cn(
-                        "relative flex flex-col md:flex-row items-center gap-8",
-                        isRight ? "md:flex-row-reverse" : ""
-                      )}
+                      initial={{ opacity: 0, x: -10 }}
+                      whileInView={{ opacity: 1, x: 0 }}
+                      viewport={{ once: true }}
+                      transition={{ delay: index * 0.1 }}
+                      className="flex items-start gap-4 p-4 rounded-xl bg-muted/30 hover:bg-muted/50 transition-colors"
                     >
-                      <div className="md:w-1/2">
-                        <Card className="shadow-soft hover:shadow-lg transition-all border-primary/10">
-                          <CardHeader>
-                            <CardTitle className="text-xl flex items-center gap-3">
-                              <span className="md:hidden flex h-8 w-8 items-center justify-center rounded-full bg-primary text-white text-sm">
-                                {index + 1}
-                              </span>
-                              {step.title}
-                            </CardTitle>
-                          </CardHeader>
-                          <CardContent>
-                            <p className="text-muted-foreground leading-relaxed">{step.description}</p>
-                          </CardContent>
-                        </Card>
-                      </div>
-                      <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 h-10 w-10 items-center justify-center rounded-full bg-primary text-white font-bold z-10 border-4 border-background">
-                        {index + 1}
-                      </div>
-                      <div className="md:w-1/2" />
+                      <CheckCircle className="h-6 w-6 text-primary flex-shrink-0 mt-0.5" />
+                      <p className="text-muted-foreground font-medium">{feature}</p>
                     </motion.div>
-                  );
-                })}
-              </div>
-            </section>
+                  ))}
+                </div>
+              </section>
+            )}
+            {processSteps.length > 0 && (
+              <section>
+                <h2 className="text-3xl font-bold mb-16 text-center">{t('services.ourProcess')}</h2>
+                <div className="relative space-y-12">
+                  <div className="absolute left-1/2 -translate-x-1/2 top-0 w-px h-full bg-border hidden md:block" />
+                  {processSteps.map((step, index) => {
+                    const isRight = index % 2 !== 0;
+                    return (
+                      <motion.div
+                        key={index}
+                        custom={isRight}
+                        initial="hidden"
+                        whileInView="visible"
+                        viewport={{ once: true, amount: 0.5 }}
+                        variants={timelineItemVariants}
+                        className={cn(
+                          "relative flex flex-col md:flex-row items-center gap-8",
+                          isRight ? "md:flex-row-reverse" : ""
+                        )}
+                      >
+                        <div className="md:w-1/2">
+                          <Card className="shadow-soft hover:shadow-lg transition-all border-primary/10">
+                            <CardHeader>
+                              <CardTitle className="text-xl flex items-center gap-3">
+                                <span className="md:hidden flex h-8 w-8 items-center justify-center rounded-full bg-primary text-white text-sm">
+                                  {index + 1}
+                                </span>
+                                {step.title}
+                              </CardTitle>
+                            </CardHeader>
+                            <CardContent>
+                              <p className="text-muted-foreground leading-relaxed">{step.description}</p>
+                            </CardContent>
+                          </Card>
+                        </div>
+                        <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 h-10 w-10 items-center justify-center rounded-full bg-primary text-white font-bold z-10 border-4 border-background">
+                          {index + 1}
+                        </div>
+                        <div className="md:w-1/2" />
+                      </motion.div>
+                    );
+                  })}
+                </div>
+              </section>
+            )}
           </main>
           <aside className="lg:col-span-1">
             <div className="sticky top-28 space-y-8">
-              <Card className="bg-primary text-white border-none shadow-glow">
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-3 text-2xl">
-                    <Zap className="h-8 w-8" />
-                    {t('services.benefits')}
-                  </CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <ul className="space-y-6">
-                    {serviceData.benefits.map((benefit, index) => (
-                      <motion.li
-                        key={index}
-                        initial={{ opacity: 0, x: 20 }}
-                        whileInView={{ opacity: 1, x: 0 }}
-                        transition={{ delay: index * 0.1 }}
-                        className="flex items-start gap-3"
-                      >
-                        <CheckCircle className="h-5 w-5 text-blue-200 flex-shrink-0 mt-1" />
-                        <span className="font-medium">{benefit}</span>
-                      </motion.li>
-                    ))}
-                  </ul>
-                </CardContent>
-              </Card>
+              {benefits.length > 0 && (
+                <Card className="bg-primary text-white border-none shadow-glow">
+                  <CardHeader>
+                    <CardTitle className="flex items-center gap-3 text-2xl">
+                      <Zap className="h-8 w-8" />
+                      {t('services.benefits')}
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <ul className="space-y-6">
+                      {benefits.map((benefit, index) => (
+                        <motion.li
+                          key={index}
+                          initial={{ opacity: 0, x: 20 }}
+                          whileInView={{ opacity: 1, x: 0 }}
+                          transition={{ delay: index * 0.1 }}
+                          className="flex items-start gap-3"
+                        >
+                          <CheckCircle className="h-5 w-5 text-blue-200 flex-shrink-0 mt-1" />
+                          <span className="font-medium">{benefit}</span>
+                        </motion.li>
+                      ))}
+                    </ul>
+                  </CardContent>
+                </Card>
+              )}
               <div className="bg-muted p-8 rounded-2xl border-2 border-dashed border-border text-center">
                 <h3 className="font-bold text-xl mb-4">{t('cta.title')}</h3>
                 <p className="text-sm text-muted-foreground mb-6">{t('cta.subtitle')}</p>
-                <Button asChild className="w-full rounded-full h-12 font-bold bg-primary hover:bg-primary-dark">
+                <Button asChild className="w-full rounded-full h-12 font-bold bg-primary hover:bg-primary-dark shadow-md">
                   <a href="/contact">{t('nav.letsTalk')}</a>
                 </Button>
               </div>
