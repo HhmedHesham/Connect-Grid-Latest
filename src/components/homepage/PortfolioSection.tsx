@@ -29,8 +29,9 @@ export function PortfolioSection() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {PORTFOLIO_ITEMS.map((item, index) => {
             const translated = t(`caseStudies.details.${item.slug}`, { returnObjects: true }) as any;
-            const serviceCount = translated?.services?.length || 0;
-            const primaryCategory = translated?.services?.[0]?.category;
+            const services = Array.isArray(translated?.services) ? translated.services : [];
+            const visibleServices = services.slice(0, 3);
+            const extraCount = services.length - 3;
             return (
               <motion.div
                 key={item.slug}
@@ -49,16 +50,19 @@ export function PortfolioSection() {
                         loading="lazy"
                       />
                       <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500" />
-                      <div className="absolute top-4 left-4 rtl:right-4 rtl:left-auto flex gap-2">
-                        {primaryCategory && (
-                          <Badge className="bg-white/90 backdrop-blur text-[10px] uppercase tracking-widest font-black text-primary border-none">
-                            {primaryCategory}
+                      <div className="absolute top-4 left-4 rtl:right-4 rtl:left-auto flex flex-wrap gap-1.5 max-w-[90%]">
+                        {visibleServices.map((service: any, sIdx: number) => (
+                          <Badge 
+                            key={sIdx}
+                            className="bg-white/95 backdrop-blur text-[10px] uppercase tracking-wider font-bold text-primary border-none px-2 py-0.5 whitespace-nowrap"
+                          >
+                            {service.category}
                           </Badge>
-                        )}
-                        {serviceCount > 1 && (
-                          <Badge className="bg-primary/90 text-white border-none text-[10px] uppercase tracking-widest font-black flex items-center gap-1">
-                            <Layers className="h-3 w-3" />
-                            <span className="leading-none">{serviceCount}</span>
+                        ))}
+                        {extraCount > 0 && (
+                          <Badge className="bg-primary/90 text-white border-none text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 whitespace-nowrap flex items-center gap-1">
+                            <Layers className="h-2.5 w-2.5" />
+                            +{extraCount}
                           </Badge>
                         )}
                       </div>
@@ -67,11 +71,6 @@ export function PortfolioSection() {
                       <h3 className="text-xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
                         {translated?.title || item.title}
                       </h3>
-                      {serviceCount > 1 && (
-                        <p className="text-xs text-muted-foreground font-medium mb-4 flex items-center gap-1">
-                          {t('portfolio.moreServices', { count: serviceCount - 1 })}
-                        </p>
-                      )}
                       <div className="mt-auto pt-6 border-t flex items-center justify-between">
                         <Link to={item.link} className="w-full">
                           <Button

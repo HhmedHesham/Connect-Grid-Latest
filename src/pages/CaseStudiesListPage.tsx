@@ -17,7 +17,6 @@ export function CaseStudiesListPage() {
   const caseStudies = useMemo(() => {
     return Object.entries(CASE_STUDIES_DETAILS).map(([slug, data]) => {
       const translated = t(`caseStudies.details.${slug}`, { returnObjects: true });
-      // Safety check: if translated is a string, it means the key was returned because object is missing
       const studyData = (typeof translated === 'object' && translated !== null) ? translated as any : {};
       return {
         slug,
@@ -78,8 +77,8 @@ export function CaseStudiesListPage() {
           >
             <AnimatePresence mode="popLayout">
               {filteredStudies.map((item, index) => {
-                const primaryCategory = item.services[0]?.category;
-                const hasMore = item.services.length > 1;
+                const visibleServices = item.services.slice(0, 3);
+                const extraCount = item.services.length - 3;
                 return (
                   <motion.div
                     key={item.slug}
@@ -98,16 +97,19 @@ export function CaseStudiesListPage() {
                             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                           />
                           <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500" />
-                          <div className="absolute top-4 left-4 rtl:right-4 rtl:left-auto flex gap-2 items-center">
-                            {primaryCategory && (
-                              <Badge className="bg-white/90 backdrop-blur text-[10px] uppercase tracking-widest font-black text-primary border-none">
-                                {primaryCategory}
+                          <div className="absolute top-4 left-4 rtl:right-4 rtl:left-auto flex flex-wrap gap-1.5 max-w-[90%]">
+                            {visibleServices.map((service: any, sIdx: number) => (
+                              <Badge 
+                                key={sIdx}
+                                className="bg-white/95 backdrop-blur text-[10px] uppercase tracking-wider font-bold text-primary border-none px-2 py-0.5 whitespace-nowrap"
+                              >
+                                {service.category}
                               </Badge>
-                            )}
-                            {hasMore && (
-                              <Badge variant="secondary" className="bg-primary/90 text-white border-none text-[10px] uppercase tracking-widest font-black flex items-center gap-1">
-                                <Layers className="h-3 w-3" />
-                                {item.services.length}
+                            ))}
+                            {extraCount > 0 && (
+                              <Badge className="bg-primary/90 text-white border-none text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 whitespace-nowrap flex items-center gap-1">
+                                <Layers className="h-2.5 w-2.5" />
+                                +{extraCount}
                               </Badge>
                             )}
                           </div>

@@ -14,7 +14,7 @@
     "careers": "Careers",
     "contact": "Contact",
     "letsTalk": "Let's Talk",
-    "language": "العربية",
+    "language": "ا��عربية",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service"
   },
@@ -192,7 +192,7 @@
     "subtitle": "Explore our portfolio of successful projects.",
     "viewCaseStudy": "View Case Study",
     "viewAll": "View All Case Studies",
-    "moreServices": "+{{count}} more"
+    "moreServices": "+{{count}} Services"
   },
   "caseStudies": {
     "listTitle": "Case Studies",
@@ -206,12 +206,43 @@
     "servicesProvided": "Services Provided",
     "visitWebsite": "Visit Website",
     "details": {
-      "elaf-dental-center": { "title": "Elaf Dental Center", "challenge": "Limited online visibility and low patient bookings.", "services": [{ "category": "Digital Marketing", "description": "Growth strategy and SEO." }], "results": { "summary": "300% growth in bookings." }, "stats": [{ "value": "300%", "label": "Growth" }] },
+      "elaf-dental-center": { 
+        "title": "Elaf Dental Center", 
+        "challenge": "Limited online visibility and low patient bookings.", 
+        "services": [
+          { "category": "SEO", "description": "Search Engine Optimization for local Riyadh dominance." },
+          { "category": "PPC", "description": "Strategic ad campaigns to drive immediate patient flow." },
+          { "category": "Social Media", "description": "Engaging content for aesthetic patient awareness." },
+          { "category": "Strategy", "description": "Long-term growth roadmap." }
+        ], 
+        "results": { "summary": "300% growth in bookings." }, 
+        "stats": [{ "value": "300%", "label": "Growth" }] 
+      },
       "caber-design": { "title": "Caber Design", "challenge": "Needed unique identity system.", "services": [{ "category": "Branding", "description": "Visual identity design." }], "results": { "summary": "Established as top studio." }, "stats": [{ "value": "400%", "label": "Recognition" }] },
       "arwad-branding": { "title": "Arwad Group", "challenge": "Outdated heritage branding.", "services": [{ "category": "Branding", "description": "Master-brand redesign." }], "results": { "summary": "Unified brand perception." }, "stats": [{ "value": "280%", "label": "Awareness" }] },
-      "accurate-system": { "title": "Accurate System Tech", "challenge": "Outdated B2B presence.", "services": [{ "category": "Website", "description": "Performance portal." }], "results": { "summary": "220% increase in leads." }, "stats": [{ "value": "220%", "label": "Leads" }] },
+      "accurate-system": { 
+        "title": "Accurate System Tech", 
+        "challenge": "Outdated B2B presence.", 
+        "services": [
+          { "category": "Web Dev", "description": "Performance-first enterprise portal." },
+          { "category": "UI/UX", "description": "Modern user interface for B2B users." },
+          { "category": "Strategy", "description": "Digital-first transformation consulting." }
+        ], 
+        "results": { "summary": "220% increase in leads." }, 
+        "stats": [{ "value": "220%", "label": "Leads" }] 
+      },
       "abu-al-ward-phone": { "title": "Abu Al Ward Mobile", "challenge": "Local store to E-commerce transition.", "services": [{ "category": "Website", "description": "E-commerce platform." }], "results": { "summary": "Ranked #1 for local mobile retail." }, "stats": [{ "value": "450%", "label": "Sales" }] },
-      "dr-ihab-elsharkawy": { "title": "Dr. Ihab ElSharkawy Clinic", "challenge": "Establishing medical authority.", "services": [{ "category": "Branding", "description": "Medical identity." }], "results": { "summary": "Streamlined patient bookings." }, "stats": [{ "value": "290%", "label": "Appts" }] },
+      "dr-ihab-elsharkawy": { 
+        "title": "Dr. Ihab ElSharkawy Clinic", 
+        "challenge": "Establishing medical authority.", 
+        "services": [
+          { "category": "Branding", "description": "Professional medical visual identity." },
+          { "category": "Web Design", "description": "Conversion-focused landing pages." },
+          { "category": "Social Media", "description": "Authority-building medical content." }
+        ], 
+        "results": { "summary": "Streamlined patient bookings." }, 
+        "stats": [{ "value": "290%", "label": "Appts" }] 
+      },
       "devok-branding": { "title": "Devok Software", "challenge": "Needed enterprise tech trust.", "services": [{ "category": "Branding", "description": "Visual language for tech." }], "results": { "summary": "Secured major gov contracts." }, "stats": [{ "value": "500%", "label": "Contracts" }] },
       "abo-ali-group": { "title": "Abo Ali Group", "challenge": "Conglomerate identity unification.", "services": [{ "category": "Branding", "description": "Group identity system." }], "results": { "summary": "100% brand consistency." }, "stats": [{ "value": "350%", "label": "Recognition" }] },
       "damcon-identity": { "title": "Damcon Construction", "challenge": "Government tender credibility.", "services": [{ "category": "Branding", "description": "Industrial brand system." }], "results": { "summary": "Increased tender success." }, "stats": [{ "value": "280%", "label": "Success" }] },
