@@ -11,16 +11,19 @@ import { Badge } from '@/components/ui/badge';
 import { CASE_STUDIES_DETAILS } from '@/constants';
 import { cn } from '@/lib/utils';
 export function CaseStudiesListPage() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [activeFilter, setActiveFilter] = useState('All');
+  const isRtl = i18n.dir() === 'rtl';
   const caseStudies = useMemo(() => {
     return Object.entries(CASE_STUDIES_DETAILS).map(([slug, data]) => {
-      const translated = t(`caseStudies.details.${slug}`, { returnObjects: true }) as any;
+      const translated = t(`caseStudies.details.${slug}`, { returnObjects: true });
+      // Safety check: if translated is a string, it means the key was returned because object is missing
+      const studyData = (typeof translated === 'object' && translated !== null) ? translated as any : {};
       return {
         slug,
         image: data.image,
-        translated: translated,
-        services: translated?.services || []
+        translated: studyData,
+        services: Array.isArray(studyData.services) ? studyData.services : []
       };
     });
   }, [t]);
@@ -35,7 +38,7 @@ export function CaseStudiesListPage() {
   }, [caseStudies]);
   const filteredStudies = useMemo(() => {
     if (activeFilter === 'All') return caseStudies;
-    return caseStudies.filter(cs => 
+    return caseStudies.filter(cs =>
       cs.services.some((s: any) => s.category === activeFilter)
     );
   }, [activeFilter, caseStudies]);
@@ -91,7 +94,7 @@ export function CaseStudiesListPage() {
                         <div className="relative aspect-video overflow-hidden">
                           <img
                             src={item.image}
-                            alt={item.translated.title}
+                            alt={item.translated?.title || item.slug}
                             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                           />
                           <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500" />
@@ -111,10 +114,10 @@ export function CaseStudiesListPage() {
                         </div>
                         <div className="p-8 flex-grow flex flex-col">
                           <h3 className="text-xl font-bold text-foreground group-hover:text-primary transition-colors duration-300 line-clamp-1">
-                            {item.translated.title}
+                            {item.translated?.title || item.slug}
                           </h3>
                           <p className="text-muted-foreground mt-4 text-sm line-clamp-2 leading-relaxed">
-                            {item.translated.challenge}
+                            {item.translated?.challenge || ""}
                           </p>
                           <div className="mt-auto pt-6 border-t flex items-center justify-between">
                             <Link to={`/case-studies/${item.slug}`} className="w-full">
@@ -123,7 +126,7 @@ export function CaseStudiesListPage() {
                                 className="w-full justify-between p-0 h-auto font-bold text-primary hover:bg-transparent group-hover:gap-4 transition-all"
                               >
                                 {t('portfolio.viewCaseStudy')}
-                                <ArrowRight className="ml-2 h-5 w-5 rtl:mr-2 rtl:ml-0 transition-transform group-hover:translate-x-2 rtl:rotate-180 rtl:group-hover:-translate-x-2" />
+                                <ArrowRight className={cn("h-5 w-5 transition-transform group-hover:translate-x-2 rtl:rotate-180 rtl:group-hover:-translate-x-2")} />
                               </Button>
                             </Link>
                           </div>
