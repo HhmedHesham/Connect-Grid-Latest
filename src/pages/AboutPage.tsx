@@ -78,8 +78,8 @@ export function AboutPage() {
       <section className="py-16 md:py-24 bg-muted/30 dark:bg-muted/5">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-text-primary dark:text-white">{t('about.clientsTitle')}</h2>
-            <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">{t('about.clientsSubtitle')}</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-text-primary dark:text-white">{t('about.clientsTitle', 'Our Trusted Clients')}</h2>
+            <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">{t('about.clientsSubtitle', "Join 20+ ambitious brands who've achieved growth with us")}</p>
           </div>
           <motion.div
             variants={containerVariants}

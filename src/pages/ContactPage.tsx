@@ -188,7 +188,7 @@ export function ContactPage() {
                       <Mail className="h-6 w-6" aria-hidden="true" />
                     </div>
                     <div>
-                      <h3 className="font-bold text-foreground">Email</h3>
+                      <h3 className="font-bold text-foreground">{t('contact.email')}</h3>
                       <a href={`mailto:${CONTACT_DETAILS.email}`} className="text-muted-foreground hover:text-primary transition-colors">{CONTACT_DETAILS.email}</a>
                     </div>
                   </CardContent>
@@ -199,7 +199,7 @@ export function ContactPage() {
                       <Phone className="h-6 w-6" aria-hidden="true" />
                     </div>
                     <div>
-                      <h3 className="font-bold text-foreground">Phone</h3>
+                      <h3 className="font-bold text-foreground">{t('contact.phone')}</h3>
                       <a href={`tel:${CONTACT_DETAILS.phone}`} className="text-muted-foreground hover:text-primary transition-colors">{CONTACT_DETAILS.phoneFormatted}</a>
                     </div>
                   </CardContent>
@@ -210,7 +210,7 @@ export function ContactPage() {
                       <MapPin className="h-6 w-6" aria-hidden="true" />
                     </div>
                     <div>
-                      <h3 className="font-bold text-foreground">Office</h3>
+                      <h3 className="font-bold text-foreground">{t('contact.office')}</h3>
                       <p className="text-muted-foreground">{CONTACT_DETAILS.address}</p>
                     </div>
                   </CardContent>

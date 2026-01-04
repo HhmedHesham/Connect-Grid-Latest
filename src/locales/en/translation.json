@@ -14,7 +14,7 @@
     "careers": "Careers",
     "contact": "Contact",
     "letsTalk": "Let's Talk",
-    "language": "العربية",
+    "language": "ا��عربية",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service"
   },
@@ -300,7 +300,10 @@
     "infoTitle": "Contact Details",
     "followUs": "Follow Us",
     "successMessage": "Thank you! Your message has been sent successfully. We will get back to you soon.",
-    "errorMessage": "Sorry, something went wrong. Please try again later."
+    "errorMessage": "Sorry, something went wrong. Please try again later.",
+    "email": "Email",
+    "phone": "Phone",
+    "office": "Office"
   },
   "blog": {
     "title": "Our Blog",
