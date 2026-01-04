@@ -68,7 +68,80 @@
     "share": "Share this post",
     "readTime": "min read",
     "by": "By",
-    "readMore": "Read More"
+    "readMore": "Read More",
+    "posts": {
+      "the-ultimate-guide-to-seo-in-2024": {
+        "title": "The Ultimate Guide to SEO in 2024",
+        "author": "Hassan ElSayed",
+        "date": "2024-05-15",
+        "excerpt": "Search Engine Optimization is constantly evolving. In this guide, we break down the most critical ranking factors and strategies you need to know to dominate the SERPs in 2024.",
+        "content": [
+          "The digital landscape is in a perpetual state of flux, and SEO is no exception. What worked last year might not be as effective today. As we navigate 2024, understanding the core pillars of modern SEO is crucial for any business looking to increase its online visibility.",
+          "First and foremost, user experience (UX) has become a cornerstone of SEO. Google's algorithm increasingly favors websites that provide a seamless, intuitive, and engaging experience for visitors. This includes fast loading times, mobile-friendliness, and easy navigation.",
+          "Content remains king, but the kingdom has new rules. High-quality, in-depth, and authoritative content is non-negotiable. E-E-A-T (Experience, Expertise, Authoritativeness, and Trustworthiness) is a critical concept, especially for YMYL topics.",
+          "Finally, technical SEO forms the foundation upon which great content and UX can shine. This includes a logical site structure, clean URLs, proper use of header tags, and schema markup."
+        ]
+      },
+      "5-social-media-trends-to-watch": {
+        "title": "5 Social Media Trends to Watch",
+        "author": "Omar AlKhateb",
+        "date": "2024-05-10",
+        "excerpt": "From the rise of AI-driven content to the dominance of short-form video, we explore the top 5 social media trends.",
+        "content": [
+          "Social media is a fast-paced world where trends emerge and fade in the blink of an eye. For businesses, staying ahead of the curve is essential to maintaining relevance.",
+          "1. The Dominance of Short-Form Video: Platforms like TikTok and Reels continue to capture user attention with bite-sized, entertaining content.",
+          "2. AI in Content Creation: Artificial intelligence is becoming a practical tool for generating content ideas, writing copy, and analyzing performance data.",
+          "3. The Shift to Niche Communities: Users are seeking more meaningful connections in smaller, private communities rather than broad public platforms.",
+          "4. Social Commerce: In-app shopping features are becoming more sophisticated, allowing discovery and purchase without leaving the platform.",
+          "5. Authenticity: Polished, overly-produced content is losing its appeal compared to transparent, human-centric storytelling."
+        ]
+      },
+      "ppc-vs-seo-which-is-right-for-you": {
+        "title": "PPC vs. SEO: Which Is Right for You?",
+        "author": "Ahmed Hesham",
+        "date": "2024-05-01",
+        "excerpt": "A common dilemma for marketers is choosing between PPC and SEO. Both are powerful, but they serve different purposes.",
+        "content": [
+          "When it comes to driving traffic from search engines, two primary strategies stand out: Pay-Per-Click (PPC) advertising and Search Engine Optimization (SEO). Understanding their strengths is key to budget allocation.",
+          "SEO offers long-term, sustainable traffic and builds brand credibility. However, it requires continuous effort and time to see significant results.",
+          "PPC provides immediate speed and high control over targeting and measurement. The drawback is that traffic stops the moment you stop paying.",
+          "A balanced digital marketing strategy frequently involves using PPC for immediate results while simultaneously investing in a long-term SEO strategy to reduce reliance on paid ads over time."
+        ]
+      }
+    }
+  },
+  "careers": {
+    "title": "Careers",
+    "subtitle": "Join the Connect Grid team. Explore current job openings and learn about our company culture.",
+    "joinUsTitle": "Join Us",
+    "joinUsSubtitle": "We're always looking for talented individuals to join our growing team.",
+    "applyNow": "Apply Now",
+    "openings": [
+      {
+        "title": "Digital Marketing Specialist",
+        "location": "Riyadh, Saudi Arabia",
+        "type": "Full-time",
+        "description": "We are looking for a data-driven Digital Marketing Specialist to develop, implement, track, and optimize our digital marketing campaigns across all channels."
+      },
+      {
+        "title": "SEO Analyst",
+        "location": "Remote",
+        "type": "Full-time",
+        "description": "Join our team as an SEO Analyst to manage all search engine optimization activities, including content strategy, link building, and keyword research."
+      },
+      {
+        "title": "Social Media Manager",
+        "location": "Riyadh, Saudi Arabia",
+        "type": "Full-time",
+        "description": "We're hiring a creative Social Media Manager to manage our clients' social media presence, create engaging content, and grow online communities."
+      },
+      {
+        "title": "Frontend Developer (React)",
+        "location": "Remote",
+        "type": "Contract",
+        "description": "Seeking a skilled React developer to help us build and maintain stunning, high-performance web applications. Experience with Tailwind CSS is essential."
+      }
+    ]
   },
   "breadcrumbs": {
     "home": "Home",
@@ -117,7 +190,7 @@
   },
   "caseStudies": {
     "listTitle": "Case Studies",
-    "listSubtitle": "Browse through our portfolio of 18+ successful digital transformations, branding excellence, and marketing growth stories.",
+    "listSubtitle": "Browse through our portfolio of 18+ successful digital transformations.",
     "filterAll": "All",
     "noResults": "No case studies found.",
     "clearFilters": "Clear Filters",
@@ -131,488 +204,26 @@
         "title": "Elaf Dental Center",
         "challenge": "Limited online visibility and low patient bookings in a competitive Riyadh market.",
         "services": [
-          {
-            "category": "Digital Marketing",
-            "description": "Comprehensive digital growth strategy focusing on SEO and patient acquisition channels."
-          },
-          {
-            "category": "Graphic Design",
-            "description": "Social media assets and educational infographics for clinical authority."
-          }
+          { "category": "Digital Marketing", "description": "Comprehensive digital growth strategy focusing on SEO and patient acquisition." },
+          { "category": "Graphic Design", "description": "Social media assets and educational infographics." }
         ],
-        "results": {
-          "summary": "Transformed digital presence and drove 300% growth in patient bookings within 6 months!"
-        },
+        "results": { "summary": "300% growth in patient bookings within 6 months." },
         "stats": [
-          {"value": "300%", "label": "Booking Growth"},
-          {"value": "12K", "label": "Monthly Visitors"},
-          {"value": "85%", "label": "Conversion Rate"}
-        ]
-      },
-      "accurate-system": {
-        "title": "Accurate System",
-        "challenge": "Outdated B2B interface and poor search visibility for enterprise tech solutions.",
-        "services": [
-          {
-            "category": "Website",
-            "description": "Modern enterprise portal with custom CRM integration.",
-            "website": "https://accuratesystems.com.sa"
-          },
-          {
-            "category": "Digital Marketing",
-            "description": "B2B lead generation via LinkedIn and Google Search."
-          },
-          {
-            "category": "Graphic Design",
-            "description": "Software UI assets and technical documentation design."
-          }
-        ],
-        "results": {
-          "summary": "Turned website into a lead generation machine through expert SEO."
-        },
-        "stats": [
-          {"value": "450%", "label": "Organic Traffic"},
-          {"value": "127", "label": "New Leads/Month"},
-          {"value": "1st", "label": "Google Ranking"}
-        ]
-      },
-      "dr-ihab-elsharkawy": {
-        "title": "Dr. Ihab ElSharkawy",
-        "challenge": "The need for a unified professional identity across digital and physical touchpoints.",
-        "services": [
-          {
-            "category": "Website",
-            "description": "Dynamic medical portal with real-time booking integration.",
-            "website": "https://ihabsharkawy.com"
-          },
-          {
-            "category": "Digital Marketing",
-            "description": "Localized search strategy and social media management."
-          },
-          {
-            "category": "Branding",
-            "description": "Premium medical identity including stationery and interior signage."
-          },
-          {
-            "category": "Graphic Design",
-            "description": "Patient care guides and aesthetic marketing materials."
-          }
-        ],
-        "results": {
-          "summary": "Established premium medical brand positioning across all touchpoints."
-        },
-        "stats": [
-          {"value": "175%", "label": "Patient Inquiries"},
-          {"value": "100%", "label": "Brand Recognition"},
-          {"value": "5x", "label": "Referral Rate"}
-        ]
-      },
-      "flexi-car-rental": {
-        "title": "Flexi Car Rental",
-        "challenge": "Legacy booking system causing friction and lost revenue.",
-        "services": [
-          {
-            "category": "Website",
-            "description": "Seamless fleet management and online booking engine.",
-            "website": "https://flexicar.sa"
-          },
-          {
-            "category": "Branding",
-            "description": "Modernized car rental identity for the Saudi market."
-          },
-          {
-            "category": "Graphic Design",
-            "description": "Promotional banners and fleet wrap designs."
-          }
-        ],
-        "results": {
-          "summary": "Exploded online engagement through social media and website optimization."
-        },
-        "stats": [
-          {"value": "280%", "label": "Booking Increase"},
-          {"value": "24/7", "label": "Online Bookings"},
-          {"value": "4.9/5", "label": "User Rating"}
-        ]
-      },
-      "abu-al-ward-phone": {
-        "title": "Abu Al Ward Phone",
-        "challenge": "Brand awareness for a new retail chain in a saturated electronics market.",
-        "services": [
-          {
-            "category": "Digital Marketing",
-            "description": "Hyper-local social media campaigns and influencer partnerships."
-          },
-          {
-            "category": "Graphic Design",
-            "description": "Product launch materials and retail store environmental graphics."
-          }
-        ],
-        "results": {
-          "summary": "200% market penetration growth in first quarter."
-        },
-        "stats": [
-          {"value": "200%", "label": "Market Growth"},
-          {"value": "50K", "label": "Units Sold"},
-          {"value": "4.7/5", "label": "Rating"}
-        ]
-      },
-      "al-sebha-stones": {
-        "title": "Al Sebha Stones",
-        "challenge": "Transitioning a traditional marble supplier to a modern B2B digital environment.",
-        "services": [
-          {
-            "category": "Website",
-            "description": "Product catalog website with custom material selection tool.",
-            "website": "https://alsebhastones.com"
-          },
-          {
-            "category": "Digital Marketing",
-            "description": "Global B2B SEO targeting construction and interior design firms."
-          }
-        ],
-        "results": {
-          "summary": "Positioned as premium marble supplier in GCC market."
-        },
-        "stats": [
-          {"value": "275%", "label": "Project Inquiries"},
-          {"value": "42", "label": "New Architect Clients"},
-          {"value": "SAR 18M", "label": "Annual Contracts"}
-        ]
-      },
-      "wahj-al-shamal": {
-        "title": "Wahj Al Shamal Real Estate",
-        "challenge": "Real estate marketing that failed to showcase property luxury and scale.",
-        "services": [
-          {
-            "category": "Website",
-            "description": "High-conversion property listing platform with virtual tour integration.",
-            "website": "https://wahjalshamal.com"
-          },
-          {
-            "category": "Branding",
-            "description": "Luxurious corporate identity reflecting Riyadh's northern growth."
-          }
-        ],
-        "results": {
-          "summary": "Drove 200+ property sales through digital marketing platform."
-        },
-        "stats": [
-          {"value": "200+", "label": "Properties Sold"},
-          {"value": "1.2K", "label": "Qualified Leads"},
-          {"value": "87%", "label": "Conversion Rate"}
-        ]
-      },
-      "caber-design": {
-        "title": "Caber Design",
-        "challenge": "Lack of visual consistency across digital advertising.",
-        "services": [
-          {
-            "category": "Graphic Design",
-            "description": "Complete suite of marketing assets for high-end interior design campaigns."
-          }
-        ],
-        "results": {
-          "summary": "Creative designs that perfectly captured our brand identity."
-        },
-        "stats": [
-          {"value": "67%", "label": "Engagement Increase"},
-          {"value": "200K", "label": "Brand Impressions"},
-          {"value": "95%", "label": "Client Satisfaction"}
-        ]
-      },
-      "arwad-branding": {
-        "title": "Arwad Branding",
-        "challenge": "Heritage brand needing a modern visual refresh.",
-        "services": [
-          {
-            "category": "Graphic Design",
-            "description": "Modernized brand guidelines and print-ready marketing materials."
-          }
-        ],
-        "results": {
-          "summary": "450% sales increase and Best Brand Identity Award 2024."
-        },
-        "stats": [
-          {"value": "450%", "label": "Sales Growth"},
-          {"value": "75K", "label": "Followers"},
-          {"value": "1", "label": "Design Award"}
-        ]
-      },
-      "devok-branding": {
-        "title": "Devok Tech Startup",
-        "challenge": "New tech entrant needing investor-ready branding.",
-        "services": [
-          {
-            "category": "Branding",
-            "description": "Silicon Valley-standard startup identity and investor pitch decks."
-          }
-        ],
-        "results": {
-          "summary": "Secured $2M funding round and 50K users in first year."
-        },
-        "stats": [
-          {"value": "200%", "label": "Funding Raised"},
-          {"value": "50K", "label": "Users Acquired"},
-          {"value": "4.9/5", "label": "Rating"}
-        ]
-      },
-      "abo-ali-group": {
-        "title": "Abo Ali Group",
-        "challenge": "Diversified conglomerate lacking a unified master brand.",
-        "services": [
-          {
-            "category": "Branding",
-            "description": "Master brand architecture for multiple business divisions."
-          }
-        ],
-        "results": {
-          "summary": "Established modern corporate identity across 5 business divisions."
-        },
-        "stats": [
-          {"value": "320%", "label": "Brand Recognition"},
-          {"value": "18K", "label": "LinkedIn Followers"},
-          {"value": "97%", "label": "Stakeholder Approval"}
-        ]
-      },
-      "damcon-identity": {
-        "title": "Damcon Construction",
-        "challenge": "Industrial brand needing to signal government-level reliability.",
-        "services": [
-          {
-            "category": "Branding",
-            "description": "Industrial identity focused on safety, quality, and heritage."
-          }
-        ],
-        "results": {
-          "summary": "Secured 12 major government contracts within first year."
-        },
-        "stats": [
-          {"value": "12", "label": "New Contracts"},
-          {"value": "SAR 45M", "label": "Revenue Growth"},
-          {"value": "89%", "label": "Bid Success Rate"}
-        ]
-      },
-      "astiri-luxury": {
-        "title": "Astiri Luxury Perfumes",
-        "challenge": "Luxury perfume brand needing sophisticated market positioning.",
-        "services": [
-          {
-            "category": "Branding",
-            "description": "Sophisticated luxury identity system for premium retail."
-          }
-        ],
-        "results": {
-          "summary": "Elevated luxury perfume line to compete with international brands."
-        },
-        "stats": [
-          {"value": "450%", "label": "Sales Growth"},
-          {"value": "28K", "label": "Instagram Followers"},
-          {"value": "4.9/5", "label": "Customer Rating"}
-        ]
-      },
-      "bareq-pixel": {
-        "title": "Bareq Pixel",
-        "challenge": "Agency branding that failed to showcase technical depth.",
-        "services": [
-          {
-            "category": "Branding",
-            "description": "Dynamic digital agency identity with multi-platform guidelines."
-          }
-        ],
-        "results": {
-          "summary": "Transformed agency website into lead generation powerhouse."
-        },
-        "stats": [
-          {"value": "680%", "label": "Organic Traffic"},
-          {"value": "94", "label": "Leads/Month"},
-          {"value": "2nd", "label": "Google Ranking"}
-        ]
-      },
-      "al-tarek-industries": {
-        "title": "Al Tarek Industries",
-        "challenge": "Manufacturer needing specialized digital visibility.",
-        "services": [
-          {
-            "category": "Digital Marketing",
-            "description": "B2B industrial search strategy and trade portal management."
-          }
-        ],
-        "results": {
-          "summary": "Established international manufacturing brand presence."
-        },
-        "stats": [
-          {"value": "5", "label": "New Export Markets"},
-          {"value": "380%", "label": "Export Revenue"},
-          {"value": "92%", "label": "Certification Compliance"}
-        ]
-      },
-      "reem-al-sidra": {
-        "title": "Reem Al Sidra",
-        "challenge": "Traditional food supplier needing a premium brand refresh.",
-        "services": [
-          {
-            "category": "Branding",
-            "description": "High-end food branding and premium retail packaging design."
-          }
-        ],
-        "results": {
-          "summary": "Secured EU and GCC distribution contracts."
-        },
-        "stats": [
-          {"value": "6", "label": "New Distribution Markets"},
-          {"value": "2.4M", "label": "KG Exported"},
-          {"value": "4.8/5", "label": "Buyer Rating"}
-        ]
-      },
-      "shifaa-medical-center": {
-        "title": "Shifaa Medical Center",
-        "challenge": "Medical practice with outdated and clinical branding.",
-        "services": [
-          {
-            "category": "Branding",
-            "description": "Warm, trust-focused medical identity for patients and families."
-          }
-        ],
-        "results": {
-          "summary": "Built trust and authority through cohesive medical branding."
-        },
-        "stats": [
-          {"value": "240%", "label": "Appointment Growth"},
-          {"value": "92%", "label": "Patient Retention"},
-          {"value": "15K", "label": "Social Followers"}
-        ]
-      },
-      "crepe-juice-branding": {
-        "title": "Crepe Juice Branding",
-        "challenge": "F&B brand needing vibrant energy to attract youthful customers.",
-        "services": [
-          {
-            "category": "Branding",
-            "description": "Vibrant and youthful F&B brand system and menu design."
-          }
-        ],
-        "results": {
-          "summary": "Created irresistible brand identity for premium beverage launch."
-        },
-        "stats": [
-          {"value": "50K", "label": "Units Sold"},
-          {"value": "350%", "label": "Social Engagement"},
-          {"value": "4.8/5", "label": "Customer Rating"}
+          { "value": "300%", "label": "Booking Growth" },
+          { "value": "12K", "label": "Monthly Visitors" }
         ]
       }
     }
-  },
-  "packages": {
-    "pageTitle": "Social Media Packages",
-    "pageSubtitle": "Transparent pricing for professional social media growth plans",
-    "specialOffer": {
-      "title": "Limited Time: Save 30% on Annual Plans!",
-      "description": "Choose monthly or commit annually for massive savings. No contracts, cancel anytime."
-    },
-    "items": [
-      {
-        "name": "Starter Plan",
-        "badge": "",
-        "price": "999",
-        "currency": "SAR",
-        "period": "/mo",
-        "description": "Ideal for startups testing social media",
-        "features": [
-          "1 Platform (Instagram or TikTok)",
-          "12 Posts/Month",
-          "Basic Analytics",
-          "Monthly Report",
-          "Community Management"
-        ],
-        "commitment": {
-          "title": "Flexible Monthly",
-          "total": "SAR 999/mo",
-          "insteadOf": "SAR 1,499",
-          "save": "Save SAR 500/mo (33%)"
-        },
-        "cta": "Start Now"
-      },
-      {
-        "name": "Professional Plan",
-        "badge": "Most Popular",
-        "price": "1,999",
-        "currency": "SAR",
-        "period": "/mo",
-        "description": "Perfect for growing businesses",
-        "features": [
-          "2 Platforms",
-          "30 Posts/Month",
-          "Advanced Analytics",
-          "Content Calendar",
-          "Bi-Weekly Strategy Calls",
-          "A/B Testing"
-        ],
-        "commitment": {
-          "title": "3 Months Min",
-          "total": "SAR 5,497 (3mo)",
-          "insteadOf": "SAR 8,997",
-          "save": "Save SAR 3,500 (39%)"
-        },
-        "cta": "Choose Professional"
-      },
-      {
-        "name": "Enterprise Plan",
-        "badge": "Best Value",
-        "price": "3,999",
-        "currency": "SAR",
-        "period": "/mo",
-        "description": "Complete social media domination",
-        "features": [
-          "All Platforms",
-          "Unlimited Posts",
-          "Full Analytics Suite",
-          "Dedicated Manager",
-          "Custom Campaigns",
-          "Priority Support"
-        ],
-        "commitment": {
-          "title": "6 Months Min",
-          "total": "SAR 21,994 (6mo)",
-          "insteadOf": "SAR 35,994",
-          "save": "Save SAR 14,000 (39%)"
-        },
-        "cta": "Go Enterprise"
-      }
-    ]
   },
   "about": {
     "pageTitle": "About Connect Grid",
     "pageSubtitle": "Driving digital success through innovation and expertise",
     "storyTitle": "Our Story",
-    "storyParagraph1": "Founded in Riyadh in 2020, Connect Grid started as a passion project to help local businesses thrive in the digital age. From humble beginnings, we've grown into a full-service agency serving clients across Saudi Arabia and the GCC.",
-    "storyParagraph2": "Our mission is simple: deliver measurable results through data-driven strategies and creative excellence. With a team of 20+ specialists, we handle everything from strategy to execution.",
+    "storyParagraph1": "Founded in Riyadh in 2020, Connect Grid started as a passion project to help local businesses thrive in the digital age.",
+    "storyParagraph2": "Our mission is simple: deliver measurable results through data-driven strategies and creative excellence.",
     "clientsTitle": "Trusted Partners",
-    "clientsSubtitle": "Join 50+ ambitious brands who've achieved 3x growth with us",
+    "clientsSubtitle": "Join 50+ ambitious brands who've achieved growth with us",
     "teamTitle": "Our Leadership Team",
     "teamSubtitle": "Meet the experts powering your digital transformation"
-  },
-  "team": {
-    "members": [
-      {
-        "name": "Hisham Ar-Rassy",
-        "title": "CEO & Founder",
-        "bio": "Visionary leader with 10+ years in digital marketing. Transformed 50+ Saudi brands through data-driven growth strategies. Passionate about empowering local businesses in the digital age."
-      },
-      {
-        "name": "Ahmed Hesham",
-        "title": "Chief Operations Officer",
-        "bio": "Operations expert ensuring flawless project delivery. 8+ years scaling digital agencies across MENA. Master of process optimization and client success metrics."
-      },
-      {
-        "name": "Hassan ElSayed",
-        "title": "Marketing Director",
-        "bio": "Digital marketing strategist behind 300%+ ROI campaigns. SEO, PPC, and social media specialist with proven track records in competitive Saudi markets."
-      },
-      {
-        "name": "Omar AlKhateb",
-        "title": "Creative Director",
-        "bio": "Award-winning designer creating brand identities that convert. 12+ years crafting visual experiences for luxury, tech, and healthcare sectors across GCC."
-      }
-    ]
   }
 }

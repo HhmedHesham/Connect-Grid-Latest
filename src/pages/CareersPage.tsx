@@ -1,18 +1,26 @@
+import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { PageHeader } from '@/components/shared/PageHeader';
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { CAREER_OPENINGS } from '@/constants';
-import { MapPin, Briefcase } from 'lucide-react';
+import { MapPin, Briefcase, Send } from 'lucide-react';
+import { CONTACT_DETAILS } from '@/constants';
+interface JobOpening {
+  title: string;
+  location: string;
+  type: string;
+  description: string;
+}
 export function CareersPage() {
   const { t } = useTranslation();
+  const openings = t('careers.openings', { returnObjects: true }) as JobOpening[];
   return (
     <>
       <Helmet>
-        <title>Careers | Connect Grid</title>
-        <meta name="description" content="Join the Connect Grid team. Explore current job openings and learn about our company culture." />
+        <title>{t('careers.title')} | Connect Grid</title>
+        <meta name="description" content={t('careers.subtitle')} />
       </Helmet>
       <PageHeader
         title={t('careers.title')}
@@ -20,42 +28,60 @@ export function CareersPage() {
       />
       <section className="py-16 md:py-24 bg-background">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-text-primary dark:text-white">{t('careers.joinUsTitle')}</h2>
-            <p className="mt-4 text-lg text-muted-foreground">{t('careers.joinUsSubtitle')}</p>
+          <div className="text-center mb-16">
+            <motion.h2 
+              initial={{ opacity: 0, y: 10 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="text-3xl md:text-4xl font-bold text-text-primary dark:text-white"
+            >
+              {t('careers.joinUsTitle')}
+            </motion.h2>
+            <motion.p 
+              initial={{ opacity: 0, y: 10 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1 }}
+              className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto"
+            >
+              {t('careers.joinUsSubtitle')}
+            </motion.p>
           </div>
-          <div className="max-w-4xl mx-auto space-y-8">
-            {CAREER_OPENINGS.map((job, index) => (
+          <div className="max-w-4xl mx-auto space-y-6">
+            {Array.isArray(openings) && openings.map((job, index) => (
               <motion.div
                 key={index}
-                initial={{ opacity: 0, x: -50 }}
-                whileInView={{ opacity: 1, x: 0 }}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
               >
-                <Card className="hover:shadow-lg transition-shadow duration-300">
-                  <CardHeader className="grid grid-cols-1 md:grid-cols-3 items-start gap-4">
-                    <div className="md:col-span-2">
-                      <CardTitle>{job.title}</CardTitle>
-                      <div className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted-foreground mt-2">
-                        <div className="flex items-center gap-1.5">
-                          <MapPin className="h-4 w-4" />
+                <Card className="hover:shadow-xl transition-all duration-300 border-none bg-muted/30 dark:bg-card/30">
+                  <CardHeader className="flex flex-col md:flex-row md:items-center justify-between gap-6 p-8 pb-4">
+                    <div className="space-y-3">
+                      <CardTitle className="text-2xl font-bold">{job.title}</CardTitle>
+                      <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground">
+                        <div className="flex items-center gap-2">
+                          <MapPin className="h-4 w-4 text-primary" />
                           <span>{job.location}</span>
                         </div>
-                        <div className="flex items-center gap-1.5">
-                          <Briefcase className="h-4 w-4" />
+                        <div className="flex items-center gap-2">
+                          <Briefcase className="h-4 w-4 text-primary" />
                           <span>{job.type}</span>
                         </div>
                       </div>
                     </div>
-                    <div className="md:text-right">
-                      <Button asChild>
-                        <a href="mailto:info@connect-grid.com">{t('careers.applyNow')}</a>
-                      </Button>
-                    </div>
+                    <Button asChild size="lg" className="rounded-full px-8 shadow-md hover:shadow-lg transition-all">
+                      <a href={`mailto:${CONTACT_DETAILS.email}?subject=Job Application: ${job.title}`}>
+                        {t('careers.applyNow')}
+                        <Send className="ml-2 h-4 w-4 rtl:mr-2 rtl:ml-0" />
+                      </a>
+                    </Button>
                   </CardHeader>
-                  <CardContent>
-                    <CardDescription>{job.description}</CardDescription>
+                  <CardContent className="px-8 pb-8 pt-2">
+                    <CardDescription className="text-base text-muted-foreground leading-relaxed">
+                      {job.description}
+                    </CardDescription>
                   </CardContent>
                 </Card>
               </motion.div>
