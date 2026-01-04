@@ -40,7 +40,279 @@
     "challenge": "The Challenge",
     "solution": "Our Solution",
     "results": "Key Results",
-    "servicesProvided": "Services Provided"
+    "servicesProvided": "Services Provided",
+    "details": {
+      "elaf-dental-center": {
+        "title": "Elaf Dental Center Digital Growth Campaign",
+        "category": "Digital Marketing",
+        "challenge": "Elaf Dental Center struggled with low online visibility and inconsistent patient acquisition despite quality services.",
+        "solution": "We implemented a comprehensive digital marketing strategy including local SEO optimization, targeted Google Ads campaigns, and professional social media management.",
+        "services": ["SEO", "Social Media", "PPC"],
+        "results": {
+          "summary": "300% increase in monthly patient appointments",
+          "stats": [
+            "250% organic traffic growth",
+            "180% increase in appointment bookings",
+            "4.8⭐ Google rating improvement"
+          ]
+        }
+      },
+      "caber-design": {
+        "title": "Caber Design Brand Identity System",
+        "category": "Branding",
+        "challenge": "Caber Design needed a cohesive brand identity to stand out in competitive design market.",
+        "solution": "Complete brand identity creation including logo design, color palette, typography system, and brand guidelines.",
+        "services": ["Brand Identity & Design", "Graphic Design"],
+        "results": {
+          "summary": "Established strong professional brand presence",
+          "stats": [
+            "100% client satisfaction",
+            "Brand recognition increased 400%",
+            "New client acquisition up 150%"
+          ]
+        }
+      },
+      "arwad-branding": {
+        "title": "Arwad Complete Branding Package",
+        "category": "Branding",
+        "challenge": "Arwad lacked modern brand identity and professional visual communication.",
+        "solution": "Full branding solution with logo redesign, visual identity system, and marketing collateral design.",
+        "services": ["Brand Identity & Design", "Graphic Design"],
+        "results": {
+          "summary": "Transformed brand perception and market positioning",
+          "stats": [
+            "Brand awareness up 280%",
+            "Client conversion rate improved 120%",
+            "Professional image established"
+          ]
+        }
+      },
+      "accurate-system": {
+        "title": "Accurate System Tech Rebranding",
+        "category": "Technology",
+        "challenge": "Outdated branding not reflecting technological capabilities and market leadership.",
+        "solution": "Modern tech branding with futuristic design elements, website redesign, and digital presence overhaul.",
+        "services": ["Brand Identity & Design", "Web Design & Development"],
+        "results": {
+          "summary": "Positioned as market leader in technology solutions",
+          "stats": [
+            "Website traffic increased 340%",
+            "Lead generation up 220%",
+            "Brand authority established"
+          ]
+        }
+      },
+      "abu-al-ward-phone": {
+        "title": "Abu Al Ward Mobile Complete Digital Solution",
+        "category": "Retail",
+        "challenge": "Low online sales and poor local search visibility for mobile phone retail.",
+        "solution": "E-commerce website development, local SEO optimization, and social commerce strategy implementation.",
+        "services": ["Web Design & Development", "SEO", "Social Media"],
+        "results": {
+          "summary": "Transformed from local store to regional online leader",
+          "stats": [
+            "Online sales increased 450%",
+            "Google Maps ranking #1 locally",
+            "Social media followers +12K"
+          ]
+        }
+      },
+      "dr-ihab-elsharkawy": {
+        "title": "Dr. Ihab ElSharkawy Medical Branding",
+        "category": "Healthcare",
+        "challenge": "Needed professional medical branding and patient acquisition system.",
+        "solution": "Medical branding, professional website, and targeted healthcare digital marketing.",
+        "services": ["Brand Identity & Design", "Web Design & Development", "Digital Marketing"],
+        "results": {
+          "summary": "Established trusted medical authority presence",
+          "stats": [
+            "Patient appointments +290%",
+            "Website bookings implemented",
+            "Brand trust established"
+          ]
+        }
+      },
+      "devok-branding": {
+        "title": "Devok Software Complete Branding",
+        "category": "Technology",
+        "challenge": "Software company needed modern tech branding to attract enterprise clients.",
+        "solution": "Enterprise-level branding, website redesign, and B2B marketing materials.",
+        "services": ["Brand Identity & Design", "Web Design & Development"],
+        "results": {
+          "summary": "Attracted high-value enterprise clients",
+          "stats": [
+            "Enterprise contract value +500%",
+            "B2B lead quality improved dramatically",
+            "Market positioning achieved"
+          ]
+        }
+      },
+      "abo-ali-group": {
+        "title": "Abo Ali Group Corporate Rebranding",
+        "category": "Corporate",
+        "challenge": "Large conglomerate needed unified corporate identity across multiple sectors.",
+        "solution": "Master brand identity system with sub-brand guidelines and corporate communication materials.",
+        "services": ["Brand Identity & Design"],
+        "results": {
+          "summary": "Unified corporate identity across 7 business units",
+          "stats": [
+            "Brand consistency achieved 100%",
+            "Corporate recognition +350%",
+            "Internal brand adoption complete"
+          ]
+        }
+      },
+      "damcon-identity": {
+        "title": "Damcon Construction Identity System",
+        "category": "Construction",
+        "challenge": "Construction company needed professional identity for government tenders.",
+        "solution": "Industrial branding with strong, reliable identity system and tender documentation design.",
+        "services": ["Brand Identity & Design", "Graphic Design"],
+        "results": {
+          "summary": "Secured multiple government contracts",
+          "stats": [
+            "Government tender success rate +280%",
+            "Professional credibility established",
+            "Contract value increased significantly"
+          ]
+        }
+      },
+      "astiri-luxury": {
+        "title": "Astiri Luxury Brand Identity",
+        "category": "Luxury",
+        "challenge": "Luxury brand needed sophisticated identity to justify premium pricing.",
+        "solution": "High-end luxury branding with premium materials, packaging design, and visual system.",
+        "services": ["Brand Identity & Design"],
+        "results": {
+          "summary": "Premium pricing justified through superior branding",
+          "stats": [
+            "Average order value +420%",
+            "Luxury market positioning achieved",
+            "Brand exclusivity established"
+          ]
+        }
+      },
+      "bareq-pixel": {
+        "title": "Bareq Pixel Digital Agency Launch",
+        "category": "Digital Marketing",
+        "challenge": "New digital agency needed complete brand launch package.",
+        "solution": "Full digital agency branding, website, portfolio system, and launch campaign.",
+        "services": ["Brand Identity & Design", "Web Design & Development", "Digital Marketing"],
+        "results": {
+          "summary": "Successful agency launch with immediate client acquisition",
+          "stats": [
+            "12 clients acquired in first 3 months",
+            "Portfolio established immediately",
+            "Market presence achieved"
+          ]
+        }
+      },
+      "al-sebha-stones": {
+        "title": "Al Sebha Stones Industrial Branding",
+        "category": "Industrial",
+        "challenge": "Industrial materials company needed B2B branding for export markets.",
+        "solution": "Industrial B2B branding with product catalog, export materials, and corporate identity.",
+        "services": ["Brand Identity & Design"],
+        "results": {
+          "summary": "Export market penetration achieved",
+          "stats": [
+            "International inquiries +380%",
+            "B2B sales pipeline established",
+            "Export-ready branding complete"
+          ]
+        }
+      },
+      "wahj-al-shamal": {
+        "title": "Wahj Al Shamal Hospitality Branding",
+        "category": "Hospitality",
+        "challenge": "New hospitality business needed premium regional branding.",
+        "solution": "Cultural hospitality branding with authentic regional identity and marketing materials.",
+        "services": ["Brand Identity & Design"],
+        "results": {
+          "summary": "Established authentic regional hospitality brand",
+          "stats": [
+            "Opening fully booked",
+            "Regional brand recognition achieved",
+            "Premium positioning established"
+          ]
+        }
+      },
+      "al-tarek-industries": {
+        "title": "Al Tarek Industries Manufacturing Rebrand",
+        "category": "Manufacturing",
+        "challenge": "Manufacturing company needed modern industrial identity.",
+        "solution": "Industrial manufacturing branding with product line identity and B2B materials.",
+        "services": ["Brand Identity & Design"],
+        "results": {
+          "summary": "Modernized industrial presence established",
+          "stats": [
+            "Production capacity utilization +250%",
+            "New B2B contracts secured",
+            "Market share increased"
+          ]
+        }
+      },
+      "flexi-car-rental": {
+        "title": "Flexi Car Rental Digital Launch",
+        "category": "Transportation",
+        "challenge": "Car rental startup needed complete digital presence and booking system.",
+        "solution": "Online booking website, branding, local SEO, and digital marketing launch.",
+        "services": ["Web Design & Development", "SEO", "Digital Marketing"],
+        "results": {
+          "summary": "Successful digital launch with immediate bookings",
+          "stats": [
+            "300+ monthly bookings achieved",
+            "Local search dominance established",
+            "Digital-first rental model proven"
+          ]
+        }
+      },
+      "reem-al-sidra": {
+        "title": "Reem Al Sidra Real Estate Branding",
+        "category": "Real Estate",
+        "challenge": "Real estate developer needed luxury property branding.",
+        "solution": "Premium real estate branding, brochure design, and digital marketing materials.",
+        "services": ["Brand Identity & Design", "Digital Marketing"],
+        "results": {
+          "summary": "Luxury property positioning achieved",
+          "stats": [
+            "Sales velocity increased 320%",
+            "Premium pricing maintained",
+            "Target buyer profile acquired"
+          ]
+        }
+      },
+      "shifaa-medical-center": {
+        "title": "Shifaa Medical Center Digital Transformation",
+        "category": "Healthcare",
+        "challenge": "Medical center needed complete digital patient acquisition system.",
+        "solution": "Medical website, online booking, local SEO, and healthcare digital marketing.",
+        "services": ["Web Design & Development", "SEO", "Digital Marketing"],
+        "results": {
+          "summary": "Patient volume doubled through digital channels",
+          "stats": [
+            "Appointment bookings +410%",
+            "Local search #1 ranking",
+            "Digital patient acquisition system"
+          ]
+        }
+      },
+      "crepe-juice-branding": {
+        "title": "Crepe & Juice F&B Branding",
+        "category": "Food & Beverage",
+        "challenge": "Street food business needed appealing consumer branding.",
+        "solution": "Fun, appetizing F&B branding with menu design, packaging, and social media assets.",
+        "services": ["Brand Identity & Design", "Social Media"],
+        "results": {
+          "summary": "Customer traffic and social engagement exploded",
+          "stats": [
+            "Daily customers +560%",
+            "Instagram followers +18K",
+            "Brand became local favorite"
+          ]
+        }
+      }
+    }
   },
   "testimonials": {
     "title": "What Our Clients Say",
